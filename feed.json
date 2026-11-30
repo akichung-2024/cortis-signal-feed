@@ -1,17 +1,137 @@
 {
-  "updatedAt": "2026-11-29T19:16:10.384949+00:00",
+  "updatedAt": "2026-11-30T01:27:03.286786+00:00",
   "status": "ok",
   "count": 80,
   "items": [
     {
+      "id": "5618915b0306f2766592",
+      "title": "에이티즈, K-브랜드지수 보이그룹 부문 첫 정상 … BTS·코르티스 제쳐 - 워크투데이",
+      "description": "에이티즈, K-브랜드지수 보이그룹 부문 첫 정상 … BTS·코르티스 제쳐 워크투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJdlJsOHIwbm52NWRNZTlOZ0llZXZ6R3F3SWRITjlEMDFFU2pDTGNJRVBQOEFRNEdxUkZDMmExeTk5dlRsb2x6TzBtREpvRzVUdHlkT0FxcnN2YzNpcTFTdXVCS0RZNFlDdExwdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJdlJsOHIwbm52NWRNZTlOZ0llZXZ6R3F3SWRITjlEMDFFU2pDTGNJRVBQOEFRNEdxUkZDMmExeTk5dlRsb2x6TzBtREpvRzVUdHlkT0FxcnN2YzNpcTFTdXVCS0RZNFlDdExwdw?oc=5",
+      "source": "워크투데이",
+      "publishedAt": "2026-11-30T00:19:26+00:00",
+      "date": "2026-11-30T00:19:26+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "9dce080fbdb17baf3181",
+      "title": "코르티스, 일본 후지TV ‘2026 FNS 가요제’ 참석 차 출국 [포토엔HD] - 뉴스엔",
+      "description": "코르티스, 일본 후지TV ‘2026 FNS 가요제’ 참석 차 출국 [포토엔HD] 뉴스엔",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VNTlnQWlhVzdLUzNlbk1jU2dHWkFWOUxfVEVIeldSYUhmT2Ruckk2cUh0VXR6M0tLbGpqWDA5bjZzY3pHZHlQVlF0Tk9abDc2blV2SnlkTW5UcUN0Z214eDF4b2h0LWU2cUNrQU5LSVRmWFpfcTVTM1hDdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9VNTlnQWlhVzdLUzNlbk1jU2dHWkFWOUxfVEVIeldSYUhmT2Ruckk2cUh0VXR6M0tLbGpqWDA5bjZzY3pHZHlQVlF0Tk9abDc2blV2SnlkTW5UcUN0Z214eDF4b2h0LWU2cUNrQU5LSVRmWFpfcTVTM1hDdw?oc=5",
+      "source": "뉴스엔",
+      "publishedAt": "2026-11-29T22:08:22+00:00",
+      "date": "2026-11-29T22:08:22+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "4fb44e6e65c9cd03ff7b",
+      "title": "코르티스, 日 ‘FNS 가요제’ 출국…연말까지 이어지는 글로벌 광폭 행보(출국)[뉴스엔TV] - 뉴스엔",
+      "description": "코르티스, 日 ‘FNS 가요제’ 출국…연말까지 이어지는 글로벌 광폭 행보(출국)[뉴스엔TV] 뉴스엔",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJdllkdUJ4eXZSTVBXSG02YWlmUkxmdmtmRzdFd1owc3NBaGZ4T1E1LU9MdTdBOVJDYVU3VmdxemsxR2NBVFpGMjA3QXhoU2pzQ1V2YlpKTmpZMnhfMXBtMWVkWTY5SWtf?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJdllkdUJ4eXZSTVBXSG02YWlmUkxmdmtmRzdFd1owc3NBaGZ4T1E1LU9MdTdBOVJDYVU3VmdxemsxR2NBVFpGMjA3QXhoU2pzQ1V2YlpKTmpZMnhfMXBtMWVkWTY5SWtf?oc=5",
+      "source": "뉴스엔",
+      "publishedAt": "2026-11-29T22:07:09+00:00",
+      "date": "2026-11-29T22:07:09+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "5de06b9ed120485ce018",
+      "title": "[현장영상] \"공항 런웨이\"...코르티스, 패션 아이콘 - 디스패치",
+      "description": "[현장영상] \"공항 런웨이\"...코르티스, 패션 아이콘 디스패치",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9nSmtLRnJvWXFPWld5QTVNZy1FcW1mblVVQW9iaTV5T1plTGs5ck5JOTVsdEZXbjdQMnZYLWxUNElZLTRPSkw2NVdR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9nSmtLRnJvWXFPWld5QTVNZy1FcW1mblVVQW9iaTV5T1plTGs5ck5JOTVsdEZXbjdQMnZYLWxUNElZLTRPSkw2NVdR?oc=5",
+      "source": "디스패치",
+      "publishedAt": "2026-11-29T21:55:00+00:00",
+      "date": "2026-11-29T21:55:00+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "f342ea7d95169df3edf9",
+      "title": "코르티스 성현, ‘귀가 펄럭~’ [포토엔HD] - 뉴스엔",
+      "description": "코르티스 성현, ‘귀가 펄럭~’ [포토엔HD] 뉴스엔",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydVZzWThWcnpZaUUyYlhIRkxiQjRIazdlV3VNWEFYRFdPd0hyU3Q4d2lsRVRFQ2RDMGNyQzNvZjNNWktQYm5fVjE5bW5uQnByTkZ6WkRZNGRxMFd4anB2Wi01NDhSWlNr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydVZzWThWcnpZaUUyYlhIRkxiQjRIazdlV3VNWEFYRFdPd0hyU3Q4d2lsRVRFQ2RDMGNyQzNvZjNNWktQYm5fVjE5bW5uQnByTkZ6WkRZNGRxMFd4anB2Wi01NDhSWlNr?oc=5",
+      "source": "뉴스엔",
+      "publishedAt": "2026-11-29T21:47:54+00:00",
+      "date": "2026-11-29T21:47:54+00:00",
+      "member": "SEONGHYEON",
+      "members": [
+        "SEONGHYEON"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "420e8857952cfca6f858",
+      "title": "코르티스 '잘 다녀올게요~' [★영상] - 스타뉴스",
+      "description": "코르티스 '잘 다녀올게요~' [★영상] 스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XZGJzYVdfZUhhTG02VmpvNWVJUVlIYXk0bUhjYVF2Tm41aGpZdV9zeUN0M19ISjcxRjltN0R3cFAxTHJBQjhveC1XUzVDY0sxaGFRZHlqTF9CWFdDVEI4Q29Lc1BWY3QzNDVGOUhPSDBOYjE4?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XZGJzYVdfZUhhTG02VmpvNWVJUVlIYXk0bUhjYVF2Tm41aGpZdV9zeUN0M19ISjcxRjltN0R3cFAxTHJBQjhveC1XUzVDY0sxaGFRZHlqTF9CWFdDVEI4Q29Lc1BWY3QzNDVGOUhPSDBOYjE4?oc=5",
+      "source": "스타뉴스",
+      "publishedAt": "2026-11-29T21:44:20+00:00",
+      "date": "2026-11-29T21:44:20+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "bf23bbc09096ebe433a1",
+      "title": "코르티스 건호, 치명적인 눈빛 [포토엔HD] - 뉴스엔",
+      "description": "코르티스 건호, 치명적인 눈빛 [포토엔HD] 뉴스엔",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5saHRqWjd3bUVudjhHb091NHNyeWhGcWp0UTJZelRnYWZ1THVXek1Bd3VGYm51czg4T2swSzFlMFRRWm93d2tIcExmNTYtNTVSTU96RjR2QnAzanZlVjA3Z2w1QTRyMEti?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5saHRqWjd3bUVudjhHb091NHNyeWhGcWp0UTJZelRnYWZ1THVXek1Bd3VGYm51czg4T2swSzFlMFRRWm93d2tIcExmNTYtNTVSTU96RjR2QnAzanZlVjA3Z2w1QTRyMEti?oc=5",
+      "source": "뉴스엔",
+      "publishedAt": "2026-11-29T21:38:03+00:00",
+      "date": "2026-11-29T21:38:03+00:00",
+      "member": "KEONHO",
+      "members": [
+        "KEONHO"
+      ],
+      "category": "NEWS"
+    },
+    {
       "id": "1bef08e20ac0cb9c877f",
       "title": "[LIVE] '코르티스' departure ‘GMP’ airport - RNX tv - RNX뉴스",
       "description": "[LIVE] '코르티스' departure ‘GMP’ airport - RNX tv RNX뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrcWdzNnJlSG1zcFRaX1BoR0tHV2ZsSktJQ3d0bktBVjUxYzY4YV9xbzBGYmVoZHV6T3lKN0V1RTR0bko3OWt6SWczYm14MjNTbWM5RlFOMlZlNHBSRmd0cUlB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBrcWdzNnJlSG1zcFRaX1BoR0tHV2ZsSktJQ3d0bktBVjUxYzY4YV9xbzBGYmVoZHV6T3lKN0V1RTR0bko3OWt6SWczYm14MjNTbWM5RlFOMlZlNHBSRmd0cUlB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sU3lURHhjMkVBWWpUdXRGazBRaHZDVFIzNXVnd09BY3VhWmxaSlg1eUFPWGd3N0FTaXBORTJkTWo3d2N5bUJ5SFRpVEd2SVRXaEJvTGEzTlFHcW5qb21aRWNHVQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sU3lURHhjMkVBWWpUdXRGazBRaHZDVFIzNXVnd09BY3VhWmxaSlg1eUFPWGd3N0FTaXBORTJkTWo3d2N5bUJ5SFRpVEd2SVRXaEJvTGEzTlFHcW5qb21aRWNHVQ?oc=5",
       "source": "RNX뉴스",
       "publishedAt": "2026-11-29T19:11:23+00:00",
       "date": "2026-11-29T19:11:23+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "55ceb9815d084714b3ba",
+      "title": "[영상] 코르티스, 강렬한 아우라 넘쳐! - Howl.Link",
+      "description": "[영상] 코르티스, 강렬한 아우라 넘쳐! Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HUTl6aTF1STRxSGh4QUFqY0xXS3F1eWV6VUVwdFBDMW01aks4aThkb243eFk3YjA3ZGMw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HUTl6aTF1STRxSGh4QUFqY0xXS3F1eWV6VUVwdFBDMW01aks4aThkb243eFk3YjA3ZGMw?oc=5",
+      "source": "Howl.Link",
+      "publishedAt": "2026-11-29T19:09:01+00:00",
+      "date": "2026-11-29T19:09:01+00:00",
       "member": "GROUP",
       "members": [
         "GROUP"
@@ -184,6 +304,21 @@
       "category": "NEWS"
     },
     {
+      "id": "1707d873c746772e3ae6",
+      "title": "コルティスの反骨精神あふれるスタイル - Vietnam.vn",
+      "description": "コルティスの反骨精神あふれるスタイル Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MdDZobFY4S2ZqeVZ5LTVEVFJBR3pNOFM5d0tyWE4tcHcxRXh0SDNDU0xhc25ac3ZlTjI3ZlJnS21jNDN4anNCVi12ajRyQUViU0s0b0kwUkZneTNsVTVYMjJGMVNSTGc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MdDZobFY4S2ZqeVZ5LTVEVFJBR3pNOFM5d0tyWE4tcHcxRXh0SDNDU0xhc25ac3ZlTjI3ZlJnS21jNDN4anNCVi12ajRyQUViU0s0b0kwUkZneTNsVTVYMjJGMVNSTGc?oc=5",
+      "source": "Vietnam.vn",
+      "publishedAt": "2026-11-28T03:29:39+00:00",
+      "date": "2026-11-28T03:29:39+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
       "id": "9ead8846c4feeb2cdea7",
       "title": "코르티스의 반항적인 스타일 - Vietnam.vn",
       "description": "코르티스의 반항적인 스타일 Vietnam.vn",
@@ -349,6 +484,21 @@
       "category": "NEWS"
     },
     {
+      "id": "fca23a15b5949d9f8692",
+      "title": "코르티스, 데뷔 전 10대 시절 기록…내달 포토북 발매 - 동아일보",
+      "description": "코르티스, 데뷔 전 10대 시절 기록…내달 포토북 발매 동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NY1poY0FtbUEtLV9uQ0pjVUdQMklieHl5T1drdm9HSHoxdU9ja3ZveGp4WXVnQVVNdHlrWV91T29qSHNLbVlOclJaWnNDZHNZMjhqaEhCQUd5SjIyXzM2Z0VXTmhGY1kxTElNbkl1d0VoNnlpRXfSAWZBVV95cUxPcVdYNHhybkxDM0p4d3JXOVBEbVdrR3BqcGlBLXJvREpEOTZEZXNkTFh1YzdPa19PeUxNbFB4QTV0TDNORkdrZTVlaGVjNGFkeFhHRzF2djljWUFsLWFCWVlUSkNYdVE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NY1poY0FtbUEtLV9uQ0pjVUdQMklieHl5T1drdm9HSHoxdU9ja3ZveGp4WXVnQVVNdHlrWV91T29qSHNLbVlOclJaWnNDZHNZMjhqaEhCQUd5SjIyXzM2Z0VXTmhGY1kxTElNbkl1d0VoNnlpRXfSAWZBVV95cUxPcVdYNHhybkxDM0p4d3JXOVBEbVdrR3BqcGlBLXJvREpEOTZEZXNkTFh1YzdPa19PeUxNbFB4QTV0TDNORkdrZTVlaGVjNGFkeFhHRzF2djljWUFsLWFCWVlUSkNYdVE?oc=5",
+      "source": "동아일보",
+      "publishedAt": "2026-11-27T05:07:20+00:00",
+      "date": "2026-11-27T05:07:20+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
       "id": "41772379d2fc05ac336b",
       "title": "데뷔 전 10대 시절 미공개 컷..코르티스, 568쪽 포토북 발매 - 머니투데이 - 머니투데이",
       "description": "데뷔 전 10대 시절 미공개 컷..코르티스, 568쪽 포토북 발매 - 머니투데이 머니투데이",
@@ -357,21 +507,6 @@
       "source": "머니투데이",
       "publishedAt": "2026-11-27T05:02:38+00:00",
       "date": "2026-11-27T05:02:38+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "fca23a15b5949d9f8692",
-      "title": "코르티스, 데뷔 전 10대 시절 기록…내달 포토북 발매 - 뉴시스",
-      "description": "코르티스, 데뷔 전 10대 시절 기록…내달 포토북 발매 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tVDUyQjdRTGpUMERpRUJLYTNMLWF4TEp5ZXJHaGpFMTN3T3Jod3lES2JJbEtOemhHVE5DS01JVVBQcG1NbUtjZnppWmJtbVJMcmJhYmJaV1pLWldrOVpmVdIBeEFVX3lxTE5VbmljU3BiRy1nS1lUOUduLTJDZjREWEZXdVVsLXhSRURfSEtoOXA0SGpCd0U1NmFtelZoOGFvOWdaR0czekdsZjhKdktmWEhHX0V3WUJvWXpSRm1yQU16djMzbzNGcG1PLUZIdm5ZT29OUU5HWWhKYw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tVDUyQjdRTGpUMERpRUJLYTNMLWF4TEp5ZXJHaGpFMTN3T3Jod3lES2JJbEtOemhHVE5DS01JVVBQcG1NbUtjZnppWmJtbVJMcmJhYmJaV1pLWldrOVpmVdIBeEFVX3lxTE5VbmljU3BiRy1nS1lUOUduLTJDZjREWEZXdVVsLXhSRURfSEtoOXA0SGpCd0U1NmFtelZoOGFvOWdaR0czekdsZjhKdktmWEhHX0V3WUJvWXpSRm1yQU16djMzbzNGcG1PLUZIdm5ZT29OUU5HWWhKYw?oc=5",
-      "source": "뉴시스",
-      "publishedAt": "2026-11-27T04:55:16+00:00",
-      "date": "2026-11-27T04:55:16+00:00",
       "member": "GROUP",
       "members": [
         "GROUP"
@@ -1062,141 +1197,6 @@
       "source": "MHN스포츠",
       "publishedAt": "2026-11-25T23:32:43+00:00",
       "date": "2026-11-25T23:32:43+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "79e3d1a9bce96ba5dbff",
-      "title": "데뷔 전 기록 꺼낸 코르티스, ‘영 크리에이터 크루’ 출발점 공유 - 스포츠동아",
-      "description": "데뷔 전 기록 꺼낸 코르티스, ‘영 크리에이터 크루’ 출발점 공유 스포츠동아",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNaUM0RFFoSjJucWhmdWN3eFZORU9hMjVzZUpiUnFKa3ZiT1JERDNZaW5CLU5tdkNnWjdZU0t4cUJLZUI1TWZ0NkQ0Tk1zZXNfSGZIanhxWVN6ODRUeV9Cc3dQVjB1Z1lwUUt2aFVB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNaUM0RFFoSjJucWhmdWN3eFZORU9hMjVzZUpiUnFKa3ZiT1JERDNZaW5CLU5tdkNnWjdZU0t4cUJLZUI1TWZ0NkQ0Tk1zZXNfSGZIanhxWVN6ODRUeV9Cc3dQVjB1Z1lwUUt2aFVB?oc=5",
-      "source": "스포츠동아",
-      "publishedAt": "2026-11-25T23:30:58+00:00",
-      "date": "2026-11-25T23:30:58+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "031bbf91043bf0c1d91c",
-      "title": "코르티스, 코어 1주년 기념…'조이라이드', 필름 공개 - 디스패치",
-      "description": "코르티스, 코어 1주년 기념…'조이라이드', 필름 공개 디스패치",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ZM0lLVHhBdThUU1F3QXhyYmVoZ1Q5YXAyVDVVWW81czlwSGEtMFVJTzZaU1NzaVFqeXZqaHlMNDNma2QxX01YMlZB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1ZM0lLVHhBdThUU1F3QXhyYmVoZ1Q5YXAyVDVVWW81czlwSGEtMFVJTzZaU1NzaVFqeXZqaHlMNDNma2QxX01YMlZB?oc=5",
-      "source": "디스패치",
-      "publishedAt": "2026-11-25T23:18:00+00:00",
-      "date": "2026-11-25T23:18:00+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "63d560726b74583098fd",
-      "title": "コルティス、ENHYPEN、IVE、ILLITら豪華グループが集結！ 「2026 MAMA AWARDS」のレッドカーペット15選 - Yahoo!ニュース",
-      "description": "コルティス、ENHYPEN、IVE、ILLITら豪華グループが集結！ 「2026 MAMA AWARDS」のレッドカーペット15選 Yahoo!ニュース",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MblE2RFpDQUtSY1ZWUmxyejNMZi1HMkdwOUYtX0ZPQzVLYmYyU2wtSzd0VHJGRW5BbTc4cGdLcUluNWJvMTNlOUM5S3FoOHhuUHJmQnc0WnlIOGpFYnY0eEYxTG5rTlZaSUkxdWlGNzVRbG9YYUxHa0FzZFNDWUU?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1MblE2RFpDQUtSY1ZWUmxyejNMZi1HMkdwOUYtX0ZPQzVLYmYyU2wtSzd0VHJGRW5BbTc4cGdLcUluNWJvMTNlOUM5S3FoOHhuUHJmQnc0WnlIOGpFYnY0eEYxTG5rTlZaSUkxdWlGNzVRbG9YYUxHa0FzZFNDWUU?oc=5",
-      "source": "Yahoo!ニュース",
-      "publishedAt": "2026-11-25T23:11:03+00:00",
-      "date": "2026-11-25T23:11:03+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "d4e0a23f90682f39d57a",
-      "title": "[문화 이슈] 코르티스, 직접 찍은 ‘JoyRide’ 스케치 필름 공개 - 비욘드포스트",
-      "description": "[문화 이슈] 코르티스, 직접 찍은 ‘JoyRide’ 스케치 필름 공개 비욘드포스트",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwbjVZR0NqMVRxLXR4emNPRjh0a2ZMMWJRLWVmcHptcVdDU0hveHJZNUxYRWlYbzA3SDdtU09ZZlR3VGJQNDNqS0hOcnhQc3pySkxLUm5BUC14Q1lmZTQteEVLR0FXUW9DQWlObG9TbzdRNDBfYUxwT0I3ZU0?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAwbjVZR0NqMVRxLXR4emNPRjh0a2ZMMWJRLWVmcHptcVdDU0hveHJZNUxYRWlYbzA3SDdtU09ZZlR3VGJQNDNqS0hOcnhQc3pySkxLUm5BUC14Q1lmZTQteEVLR0FXUW9DQWlObG9TbzdRNDBfYUxwT0I3ZU0?oc=5",
-      "source": "비욘드포스트",
-      "publishedAt": "2026-11-25T22:34:04+00:00",
-      "date": "2026-11-25T22:34:04+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "393dd83dd7946fa860ce",
-      "title": "'COER 1st Anniversary' 코르티스, 직접 찍은 'JoyRide' 스케치 필름 공개..팬덤 '코어' 1주년 기념 - 스타뉴스",
-      "description": "'COER 1st Anniversary' 코르티스, 직접 찍은 'JoyRide' 스케치 필름 공개..팬덤 '코어' 1주년 기념 스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XSzFqWmxPMmplejRrM0p2LTlDbGc4dVZmOEtpdDdwOWZOVWhmczBYWnZpNzJpbHV5RnJvRGQ4Y3l2MlpsOC1HSTgwbVozbUo2ZlJLejJ2Vi0xMkItNE1ualJ1R1RiUzlkNW0xQkxMWVpvVUJK?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XSzFqWmxPMmplejRrM0p2LTlDbGc4dVZmOEtpdDdwOWZOVWhmczBYWnZpNzJpbHV5RnJvRGQ4Y3l2MlpsOC1HSTgwbVozbUo2ZlJLejJ2Vi0xMkItNE1ualJ1R1RiUzlkNW0xQkxMWVpvVUJK?oc=5",
-      "source": "스타뉴스",
-      "publishedAt": "2026-11-25T22:20:21+00:00",
-      "date": "2026-11-25T22:20:21+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "544bc3021fc275f0d3ce",
-      "title": "'COER 1st Anniversary' コルティス、自ら撮影した「JoyRide」スケッチフィルムを公開..ファンダム「コア」1周年記念 - 스타뉴스",
-      "description": "'COER 1st Anniversary' コルティス、自ら撮影した「JoyRide」スケッチフィルムを公開..ファンダム「コア」1周年記念 스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2ODBOdkUxekJXWVJVWXNNNUxEUXZBVFpnQW1KNmVJcGY3cGJaWVFUUjczdU5fRm5mV3B1c2ZIUEtyc0JnbkNtSjAyVVM1aDczUkNaR3V1bXFjWEJDVHkybWFzcWU5MGVOMDB4c1F5RFNmdmYxZE9pYw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA2ODBOdkUxekJXWVJVWXNNNUxEUXZBVFpnQW1KNmVJcGY3cGJaWVFUUjczdU5fRm5mV3B1c2ZIUEtyc0JnbkNtSjAyVVM1aDczUkNaR3V1bXFjWEJDVHkybWFzcWU5MGVOMDB4c1F5RFNmdmYxZE9pYw?oc=5",
-      "source": "스타뉴스",
-      "publishedAt": "2026-11-25T22:20:21+00:00",
-      "date": "2026-11-25T22:20:21+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "d61577967a9d5b8a604b",
-      "title": "코르티스, 팬덤 1주년 선물 준비했다…연습생 시절 LA 추억 깜짝 공개 - 뉴스엔",
-      "description": "코르티스, 팬덤 1주년 선물 준비했다…연습생 시절 LA 추억 깜짝 공개 뉴스엔",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44MG1QUldCUkhncHVodzh6czJGOTFoMF9XVm53cC12YjRveEFyQy1KcC02R0lrMnJ2UzQyTkM5SHZjUFJkcnRjTERoVGppY1B3RG9XUHNEa1FiRnlsM1VsWDZuQjRKbFRi?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE44MG1QUldCUkhncHVodzh6czJGOTFoMF9XVm53cC12YjRveEFyQy1KcC02R0lrMnJ2UzQyTkM5SHZjUFJkcnRjTERoVGppY1B3RG9XUHNEa1FiRnlsM1VsWDZuQjRKbFRi?oc=5",
-      "source": "뉴스엔",
-      "publishedAt": "2026-11-25T22:17:57+00:00",
-      "date": "2026-11-25T22:17:57+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "a37e2e12c1175c980888",
-      "title": "빅뱅·코르티스·엔하이픈, '2026 MAMA' 글로벌 검색량 급증…구글 트렌드 분석 - 싱글리스트",
-      "description": "빅뱅·코르티스·엔하이픈, '2026 MAMA' 글로벌 검색량 급증…구글 트렌드 분석 싱글리스트",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3amNENjZDUkZwMDVBNHZ4cFNGUlBBRUY1dDVObGEtcG50ckZBTXZ1UGd6R01wYmFuYmVaUExSUkRGVWlJOVJ4RkVSY1RtOFBxWE1yN2RSa3M0WXhnV2d1RktoTTdPZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3amNENjZDUkZwMDVBNHZ4cFNGUlBBRUY1dDVObGEtcG50ckZBTXZ1UGd6R01wYmFuYmVaUExSUkRGVWlJOVJ4RkVSY1RtOFBxWE1yN2RSa3M0WXhnV2d1RktoTTdPZw?oc=5",
-      "source": "싱글리스트",
-      "publishedAt": "2026-11-25T22:16:10+00:00",
-      "date": "2026-11-25T22:16:10+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "c08b6699683e5d9b15ed",
-      "title": "코르티스, 코어 1주년 영상 공개 - www.bntnews.co.kr",
-      "description": "코르티스, 코어 1주년 영상 공개 www.bntnews.co.kr",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhc2tGRlRVbzhmdmVES3dhUVk0TWpKYXpHQVRUeVlrVjloRl9MaHoyNm4xSTZFNnJTWXE1a3k3MHhLLWJJUWxvcFlXNktreXdJSU9PX056U0RDZzREVUFZX0ZwT1g?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBhc2tGRlRVbzhmdmVES3dhUVk0TWpKYXpHQVRUeVlrVjloRl9MaHoyNm4xSTZFNnJTWXE1a3k3MHhLLWJJUWxvcFlXNktreXdJSU9PX056U0RDZzREVUFZX0ZwT1g?oc=5",
-      "source": "www.bntnews.co.kr",
-      "publishedAt": "2026-11-25T22:06:26+00:00",
-      "date": "2026-11-25T22:06:26+00:00",
       "member": "GROUP",
       "members": [
         "GROUP"
