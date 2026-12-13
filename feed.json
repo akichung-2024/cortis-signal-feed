@@ -1,8 +1,83 @@
 {
-  "updatedAt": "2026-12-12T11:10:12.603792+00:00",
+  "updatedAt": "2026-12-13T02:57:33.582147+00:00",
   "status": "ok",
   "count": 80,
   "items": [
+    {
+      "id": "cc6ec5f9ca5d1282ad40",
+      "title": "Spotify韓国年末決算、今年の新曲1位はCORTIS「REDRED」 - KORIT",
+      "description": "Spotify韓国年末決算、今年の新曲1位はCORTIS「REDRED」 KORIT",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ES0o4S1BaU1J1aFNXYW14dDQ2bEZ5MnRHMlJMcTJJYkVwSDhlZFRJUUdVd3dvcjZUbmtGcUpXWTdCQ1REVWVZa1czeDExWVJjSHgxVWpISGsxaGQwQkF1dWdRQkV6dVhrZHRaOEllN0RtaG11ZUE?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ES0o4S1BaU1J1aFNXYW14dDQ2bEZ5MnRHMlJMcTJJYkVwSDhlZFRJUUdVd3dvcjZUbmtGcUpXWTdCQ1REVWVZa1czeDExWVJjSHgxVWpISGsxaGQwQkF1dWdRQkV6dVhrZHRaOEllN0RtaG11ZUE?oc=5",
+      "source": "KORIT",
+      "publishedAt": "2026-12-13T01:25:18+00:00",
+      "date": "2026-12-13T01:25:18+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "24aa299dbf271b0f5a38",
+      "title": "CORTIS Dominates Japan’s Year-End Music Shows One After Another... Strength in Its Second Year Since Debut - 스포츠조선",
+      "description": "CORTIS Dominates Japan’s Year-End Music Shows One After Another... Strength in Its Second Year Since Debut 스포츠조선",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CbWhhQkphOTZ0QU9hb2Y3alBEa0gxdWNjajhiQzRSaERGY1lTdnRRN1FXckp6TU5UMmxUeTdSU29PbVNIQUd1Z2RTRHVUMEl0bnFoWEN2TXJIa2tjOUlpeWxWaDJ5cEVIZ3FPLUx1X1hFbnJzNHMxTnFFTFdhQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9CbWhhQkphOTZ0QU9hb2Y3alBEa0gxdWNjajhiQzRSaERGY1lTdnRRN1FXckp6TU5UMmxUeTdSU29PbVNIQUd1Z2RTRHVUMEl0bnFoWEN2TXJIa2tjOUlpeWxWaDJ5cEVIZ3FPLUx1X1hFbnJzNHMxTnFFTFdhQQ?oc=5",
+      "source": "스포츠조선",
+      "publishedAt": "2026-12-13T00:33:24+00:00",
+      "date": "2026-12-13T00:33:24+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "dfc2feef8ff82b152601",
+      "title": "[공식]코르티스, 日 연말 음악방송 잇달아 접수…데뷔 2년 차의 저력 - 스포츠조선",
+      "description": "[공식]코르티스, 日 연말 음악방송 잇달아 접수…데뷔 2년 차의 저력 스포츠조선",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY1piM2NYalJnZUFTeExhZzNsaWR3S1JMZmpaeDMxMVhqSG84dmJ2a284R3kzTWNqMDBDb0dtNTJVSExRamt5OWppT1NmZHFLdzlnM01fSHR4c1Bzb2dkV18wenBMb05DekZhQnBWTW03dEszLXJRQ0xRaFROTUFvaEZZbnQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY1piM2NYalJnZUFTeExhZzNsaWR3S1JMZmpaeDMxMVhqSG84dmJ2a284R3kzTWNqMDBDb0dtNTJVSExRamt5OWppT1NmZHFLdzlnM01fSHR4c1Bzb2dkV18wenBMb05DekZhQnBWTW03dEszLXJRQ0xRaFROTUFvaEZZbnQ?oc=5",
+      "source": "스포츠조선",
+      "publishedAt": "2026-12-13T00:32:24+00:00",
+      "date": "2026-12-13T00:32:24+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "65ae0185cde4fc816dbd",
+      "title": "코르티스 주훈 ‘노트북은 한 손에 들고’[포토엔HD] - 뉴스엔",
+      "description": "코르티스 주훈 ‘노트북은 한 손에 들고’[포토엔HD] 뉴스엔",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9faWxiMGFuMnZpVUc1Q1FCcXkzbWRoMHBBeDAwR3NKTllZc2lubkNoSkNFWHlIbENYbGxqR0JTa1BkVXQ4MW5SSWoxbndnRmo2aDhxMWtnQWVmX3gzcjhfRVpkWHBNQXFoLWpNSThzNi1JZzYyQjFZbzVKZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9faWxiMGFuMnZpVUc1Q1FCcXkzbWRoMHBBeDAwR3NKTllZc2lubkNoSkNFWHlIbENYbGxqR0JTa1BkVXQ4MW5SSWoxbndnRmo2aDhxMWtnQWVmX3gzcjhfRVpkWHBNQXFoLWpNSThzNi1JZzYyQjFZbzVKZw?oc=5",
+      "source": "뉴스엔",
+      "publishedAt": "2026-12-12T13:08:36+00:00",
+      "date": "2026-12-12T13:08:36+00:00",
+      "member": "JUHOON",
+      "members": [
+        "JUHOON"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "58db51e07a4670e9574b",
+      "title": "코르티스 성현 ‘볼에 별 스티커'[엑's HD포토] - 엑스포츠뉴스",
+      "description": "코르티스 성현 ‘볼에 별 스티커'[엑's HD포토] 엑스포츠뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jM00tR3kyV25NRHBQeFpfRjhTNjY5b3g3M1FKZXhJWmRiMkxnN2YyOXlpMy1YbnI2d01rb2pyWU5nQkJ3SFE3SmozZlhpcFdlV3NyQg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jM00tR3kyV25NRHBQeFpfRjhTNjY5b3g3M1FKZXhJWmRiMkxnN2YyOXlpMy1YbnI2d01rb2pyWU5nQkJ3SFE3SmozZlhpcFdlV3NyQg?oc=5",
+      "source": "엑스포츠뉴스",
+      "publishedAt": "2026-12-12T12:31:25+00:00",
+      "date": "2026-12-12T12:31:25+00:00",
+      "member": "SEONGHYEON",
+      "members": [
+        "SEONGHYEON"
+      ],
+      "category": "NEWS"
+    },
     {
       "id": "139bc48771f7f660fb17",
       "title": "코르티스, 등장부터 시선강탈(출국)[뉴스엔TV] - 뉴스엔",
@@ -65,11 +140,11 @@
     },
     {
       "id": "ad9e038ad6dd9e5b4e0a",
-      "title": "코르티스, 日 연말 대표방송 연달아 출격…현지 러브콜 쏟아진다 - OSEN",
-      "description": "코르티스, 日 연말 대표방송 연달아 출격…현지 러브콜 쏟아진다 OSEN",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VblpkeHpnS3JVX25rWDNTUGlNclJna1o1VDFDd0p0SkJfN0JsajFYdXBURkNFUzBnT0pTalZNLWcwcFB3NEZQeW4tSWZ2WUZVYlRr?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VblpkeHpnS3JVX25rWDNTUGlNclJna1o1VDFDd0p0SkJfN0JsajFYdXBURkNFUzBnT0pTalZNLWcwcFB3NEZQeW4tSWZ2WUZVYlRr?oc=5",
-      "source": "OSEN",
+      "title": "코르티스, 日 연말 대표방송 연달아 출격…현지 러브콜 쏟아진다 - 미주중앙일보",
+      "description": "코르티스, 日 연말 대표방송 연달아 출격…현지 러브콜 쏟아진다 미주중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sNFpTMlkyTmVUZDdETlBKZnB2WDd0VFE4ZGtmcjZQZHVLa0kyUFJTdUJvbzJRNjgwenVROTViT0txQUdyeUJIZXJDNGFON21DZWpqZEUzRjVVNEliTUJNMEFB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sNFpTMlkyTmVUZDdETlBKZnB2WDd0VFE4ZGtmcjZQZHVLa0kyUFJTdUJvbzJRNjgwenVROTViT0txQUdyeUJIZXJDNGFON21DZWpqZEUzRjVVNEliTUJNMEFB?oc=5",
+      "source": "미주중앙일보",
       "publishedAt": "2026-12-12T08:09:00+00:00",
       "date": "2026-12-12T08:09:00+00:00",
       "member": "GROUP",
@@ -82,8 +157,8 @@
       "id": "ed250ef78ac109394769",
       "title": "[영상] 코르티스, 시선 가득 멋짐 넘친다 - RNX뉴스",
       "description": "[영상] 코르티스, 시선 가득 멋짐 넘친다 RNX뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NYVNEOG1JZFdXWDdabmROaHB1Q3hlc1ctbFYwN3JPdlVJeDA2Wl9UX1l0UFAwQURZT202VzFPaXY3ZEROMGZOSlhEb1ZNdDF1cDZEbzNacTVZNFhncVB1RVdn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NYVNEOG1JZFdXWDdabmROaHB1Q3hlc1ctbFYwN3JPdlVJeDA2Wl9UX1l0UFAwQURZT202VzFPaXY3ZEROMGZOSlhEb1ZNdDF1cDZEbzNacTVZNFhncVB1RVdn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JbEZpN3VJVXZxLUNmbTVkcUJKR1RxRFdtTkwtUVN2TUl3V1FzVC1HUzJQWjNGclVWbDM2RlJmRWUtUGNrcW9acnY0WFpUVDJYMHVHUC04WmM2Uk42cXM5c3N6VQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5JbEZpN3VJVXZxLUNmbTVkcUJKR1RxRFdtTkwtUVN2TUl3V1FzVC1HUzJQWjNGclVWbDM2RlJmRWUtUGNrcW9acnY0WFpUVDJYMHVHUC04WmM2Uk42cXM5c3N6VQ?oc=5",
       "source": "RNX뉴스",
       "publishedAt": "2026-12-12T06:55:52+00:00",
       "date": "2026-12-12T06:55:52+00:00",
@@ -260,6 +335,21 @@
       "category": "NEWS"
     },
     {
+      "id": "00b8251fd7aa317077a9",
+      "title": "[사진]코르티스 주훈, 앞머리로 얼굴 가린채 - OSEN",
+      "description": "[사진]코르티스 주훈, 앞머리로 얼굴 가린채 OSEN",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Fa0p6c3Y2Vnc5Nm5udVFiLU45TGJRdVFXSkVSWDBOWW9WMHVTQ2hEeEJ5V3Zkc0lUR0R3aEtkUjBNNWpjM2QzalJXTmtiUm4weWNj?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Fa0p6c3Y2Vnc5Nm5udVFiLU45TGJRdVFXSkVSWDBOWW9WMHVTQ2hEeEJ5V3Zkc0lUR0R3aEtkUjBNNWpjM2QzalJXTmtiUm4weWNj?oc=5",
+      "source": "OSEN",
+      "publishedAt": "2026-12-12T06:18:00+00:00",
+      "date": "2026-12-12T06:18:00+00:00",
+      "member": "JUHOON",
+      "members": [
+        "JUHOON"
+      ],
+      "category": "NEWS"
+    },
+    {
       "id": "ea99cc667cd211bb264d",
       "title": "[사진]코르티스 주훈, 맥북 손에 들고 - OSEN",
       "description": "[사진]코르티스 주훈, 맥북 손에 들고 OSEN",
@@ -286,6 +376,21 @@
       "member": "KEONHO",
       "members": [
         "KEONHO"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "d1aec5f022bacabd7086",
+      "title": "[사진]코르티스, 카리스마 - OSEN",
+      "description": "[사진]코르티스, 카리스마 OSEN",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3Wk9GLVQ1b0ZobWxKYkJWYzFpV1g1WU4tQkF1ZFpmX2hLVlptN3BnX0NDNnhHYi1vWXZPSFBBcmFxQm1xUWxoMmRQWXZsQUItdzFF?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3Wk9GLVQ1b0ZobWxKYkJWYzFpV1g1WU4tQkF1ZFpmX2hLVlptN3BnX0NDNnhHYi1vWXZPSFBBcmFxQm1xUWxoMmRQWXZsQUItdzFF?oc=5",
+      "source": "OSEN",
+      "publishedAt": "2026-12-12T06:17:00+00:00",
+      "date": "2026-12-12T06:17:00+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
       ],
       "category": "NEWS"
     },
@@ -470,6 +575,21 @@
       "category": "NEWS"
     },
     {
+      "id": "ffc170a541e713b6caba",
+      "title": "[포토] 코르티스 '4인 4색 힙한 공항패션' - 싱글리스트",
+      "description": "[포토] 코르티스 '4인 4색 힙한 공항패션' 싱글리스트",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQUUNLMnF0VzAyVTdDcjZEa0dXXzZ2TlI3Z3JCUzhNRFBTRHljN0xJblZubUloeU8zT3QzVFVzSjN3ZUZ3bGJuWDZPbkljcEZ0cWtYemh2VE52RFZ0WDVyQ09taGxvdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQUUNLMnF0VzAyVTdDcjZEa0dXXzZ2TlI3Z3JCUzhNRFBTRHljN0xJblZubUloeU8zT3QzVFVzSjN3ZUZ3bGJuWDZPbkljcEZ0cWtYemh2VE52RFZ0WDVyQ09taGxvdw?oc=5",
+      "source": "싱글리스트",
+      "publishedAt": "2026-12-12T06:00:12+00:00",
+      "date": "2026-12-12T06:00:12+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
       "id": "7d94f90a99a940caa61c",
       "title": "[포토]코르티스 건호, 마스크에 더 돋보이는 깊은 눈빛 - 일간스포츠",
       "description": "[포토]코르티스 건호, 마스크에 더 돋보이는 깊은 눈빛 일간스포츠",
@@ -613,21 +733,6 @@
       "source": "브레이크뉴스",
       "publishedAt": "2026-12-11T23:28:00+00:00",
       "date": "2026-12-11T23:28:00+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "25d2908b7f6b09eb906e",
-      "title": "코르티스, 日 '연간 뮤직 어워드'·'일본 레코드 대상' 출연 - 싱글리스트",
-      "description": "코르티스, 日 '연간 뮤직 어워드'·'일본 레코드 대상' 출연 싱글리스트",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51dVJfMmxNenlvdzdQQV9sSkpDOGJybm5pUlc2VHg3WUJCdFdxa2lGREt0b2NldEFFa3Yya2F1V01zTWZnX2tsR1hEWGM2YWMyaEhKWjVhU3lROTFlZHRmNW0xdTZxdw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51dVJfMmxNenlvdzdQQV9sSkpDOGJybm5pUlc2VHg3WUJCdFdxa2lGREt0b2NldEFFa3Yya2F1V01zTWZnX2tsR1hEWGM2YWMyaEhKWjVhU3lROTFlZHRmNW0xdTZxdw?oc=5",
-      "source": "싱글리스트",
-      "publishedAt": "2026-12-11T23:06:52+00:00",
-      "date": "2026-12-11T23:06:52+00:00",
       "member": "GROUP",
       "members": [
         "GROUP"
@@ -938,8 +1043,8 @@
       "id": "b1f11ff3d850329be1cb",
       "title": "CORTIS sets 5-year K-pop boy group record with 20 million TikTok followers - Chosunbiz",
       "description": "CORTIS sets 5-year K-pop boy group record with 20 million TikTok followers Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObWJEMlVKaV91U2RLMjRQV01HOUNRcFZxSEtBT1JYaGhOX0JJUkRNbUQ4TWxrVnF0X2xESS0zdVVXUDI4YVZtRklqMFVYYUdobTRyZ2ZkcTA4STl4WEMxb1F1c1pOVTY4VTJ1ZTdvYjhMUnozZXNIcGpqRDh1NlhKNEtIMjFhd05S0gGcAUFVX3lxTE1aUlM4WGE1ZnV0N2gtUGxURnNfZHhLYmRpZEVTT3F4NnR4NXZZOWJKZnN2YUFXZE9mVnVORkdIRzFNV1FFZzZoVzA0bEgwSnZHQTdHdllITmFiTlF3TTh0SWlpWVIwcjNGTjVFaFI5YkxNYXZUcXRUcHVHbXF5VVN0ay1mSmp1NmRSVXJvRWVHRmRaRG1LNGpfZVh2Tg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObWJEMlVKaV91U2RLMjRQV01HOUNRcFZxSEtBT1JYaGhOX0JJUkRNbUQ4TWxrVnF0X2xESS0zdVVXUDI4YVZtRklqMFVYYUdobTRyZ2ZkcTA4STl4WEMxb1F1c1pOVTY4VTJ1ZTdvYjhMUnozZXNIcGpqRDh1NlhKNEtIMjFhd05S0gGcAUFVX3lxTE1aUlM4WGE1ZnV0N2gtUGxURnNfZHhLYmRpZEVTT3F4NnR4NXZZOWJKZnN2YUFXZE9mVnVORkdIRzFNV1FFZzZoVzA0bEgwSnZHQTdHdllITmFiTlF3TTh0SWlpWVIwcjNGTjVFaFI5YkxNYXZUcXRUcHVHbXF5VVN0ay1mSmp1NmRSVXJvRWVHRmRaRG1LNGpfZVh2Tg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWlJTOFhhNWZ1dDdoLVBsVEZzX2R4S2JkaWRFU09xeDZ0eDV2WTliSmZzdmFBV2RPZlZ1TkZHSEcxTVdRRWc2aFcwNGxIMEp2R0E3R3ZZSE5hYk5Rd004dElpaVlSMHIzRk41RWhSOWJMTWF2VHF0VHB1R21xeVVTdGstZkpqdTZkUlVyb0VlR0ZkWkRtSzRqX2VYdk7SAZwBQVVfeXFMTVpSUzhYYTVmdXQ3aC1QbFRGc19keEtiZGlkRVNPcXg2dHg1dlk5Ykpmc3ZhQVdkT2ZWdU5GR0hHMU1XUUVnNmhXMDRsSDBKdkdBN0d2WUhOYWJOUXdNOHRJaWlZUjByM0ZONUVoUjliTE1hdlRxdFRwdUdtcXlVU3RrLWZKanU2ZFJVcm9FZUdGZFpEbUs0al9lWHZO?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWlJTOFhhNWZ1dDdoLVBsVEZzX2R4S2JkaWRFU09xeDZ0eDV2WTliSmZzdmFBV2RPZlZ1TkZHSEcxTVdRRWc2aFcwNGxIMEp2R0E3R3ZZSE5hYk5Rd004dElpaVlSMHIzRk41RWhSOWJMTWF2VHF0VHB1R21xeVVTdGstZkpqdTZkUlVyb0VlR0ZkWkRtSzRqX2VYdk7SAZwBQVVfeXFMTVpSUzhYYTVmdXQ3aC1QbFRGc19keEtiZGlkRVNPcXg2dHg1dlk5Ykpmc3ZhQVdkT2ZWdU5GR0hHMU1XUUVnNmhXMDRsSDBKdkdBN0d2WUhOYWJOUXdNOHRJaWlZUjByM0ZONUVoUjliTE1hdlRxdFRwdUdtcXlVU3RrLWZKanU2ZFJVcm9FZUdGZFpEbUs0al9lWHZO?oc=5",
       "source": "Chosunbiz",
       "publishedAt": "2026-12-11T06:01:00+00:00",
       "date": "2026-12-11T06:01:00+00:00",
@@ -1096,111 +1201,6 @@
       "member": "SEONGHYEON",
       "members": [
         "SEONGHYEON"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "01137e3d9a00925b81e0",
-      "title": "코르티스·엔시티 드림·태연, 한터 국가별 차트 1위 - 스포츠경향",
-      "description": "코르티스·엔시티 드림·태연, 한터 국가별 차트 1위 스포츠경향",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsRGt5aEp6bFpEeUg1d1JEWlB1a0FhNV9XdURhenJyYnVkdzV4cGN0ZUdLVi1SNk40aTlpdWZtTTlmRDRMQjJ4Tkx2cjJlWUJqbWFCTFktdVlmS1UxcVHSAWNBVV95cUxQaTQyQ1hlR1RmdGQ3RnRFWWNkdmNueHl0eUdmWTRLaXVGMTJEYkZQVnF3dXhNUjNuMzI2NVhWcDl5Nl9FUFVBNkNnOWUwRURoOWp5M3N2elR3Mkp0SmlNc1dfSzA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsRGt5aEp6bFpEeUg1d1JEWlB1a0FhNV9XdURhenJyYnVkdzV4cGN0ZUdLVi1SNk40aTlpdWZtTTlmRDRMQjJ4Tkx2cjJlWUJqbWFCTFktdVlmS1UxcVHSAWNBVV95cUxQaTQyQ1hlR1RmdGQ3RnRFWWNkdmNueHl0eUdmWTRLaXVGMTJEYkZQVnF3dXhNUjNuMzI2NVhWcDl5Nl9FUFVBNkNnOWUwRURoOWp5M3N2elR3Mkp0SmlNc1dfSzA?oc=5",
-      "source": "스포츠경향",
-      "publishedAt": "2026-12-10T22:50:00+00:00",
-      "date": "2026-12-10T22:50:00+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "131f72d0b511b41879a6",
-      "title": "코르티스·엔시티 드림·태연, 12월 1주 한터 국가별 차트 1위 등극 - 비욘드포스트",
-      "description": "코르티스·엔시티 드림·태연, 12월 1주 한터 국가별 차트 1위 등극 비욘드포스트",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UeTJLUEhpVTJNSUdOVnQzYWh6OHVoeGpFNWwzSWNpUnpla0VVbE9PbXhKTnN6MW43VUVRVXBMRm9uSzJwelZONVBXYlhLMVV2X3JaeFZMVkt0X09TU2xqV3VxOFdYQ19FYldNWUhXWmZxWThtdF84YzV6Yw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UeTJLUEhpVTJNSUdOVnQzYWh6OHVoeGpFNWwzSWNpUnpla0VVbE9PbXhKTnN6MW43VUVRVXBMRm9uSzJwelZONVBXYlhLMVV2X3JaeFZMVkt0X09TU2xqV3VxOFdYQ19FYldNWUhXWmZxWThtdF84YzV6Yw?oc=5",
-      "source": "비욘드포스트",
-      "publishedAt": "2026-12-10T22:41:00+00:00",
-      "date": "2026-12-10T22:41:00+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "a630ec1eaa0726b20e35",
-      "title": "코르티스·NCT DREAM·태연, 한터 국가별 차트 1위 - 싱글리스트",
-      "description": "코르티스·NCT DREAM·태연, 한터 국가별 차트 1위 싱글리스트",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOWkpMU0NFQXlRbEJFU1YwTXdvTFlpZGM1ak5tdjdkR3Q0VEVKRE1SYUMwQjBlVDZjOG4xbGVjb3loeFg1enFseDNrMDBqa0UxTXhXZWtzdmlHYWxaazF5azkyZFIwQQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOWkpMU0NFQXlRbEJFU1YwTXdvTFlpZGM1ak5tdjdkR3Q0VEVKRE1SYUMwQjBlVDZjOG4xbGVjb3loeFg1enFseDNrMDBqa0UxTXhXZWtzdmlHYWxaazF5azkyZFIwQQ?oc=5",
-      "source": "싱글리스트",
-      "publishedAt": "2026-12-10T22:23:24+00:00",
-      "date": "2026-12-10T22:23:24+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "a74508e1194c3d4910e9",
-      "title": "Seonghyeon appears in white T-shirt photos and pouty-expression clips COER are sharing today. : CORTIS - Complex",
-      "description": "Seonghyeon appears in white T-shirt photos and pouty-expression clips COER are sharing today. : CORTIS Complex",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5dDRkalFPNExYT2t5OXdQWEJsSkI2S3ZhWWhMLXEzdjA4R0Z2b0p5ZDUycjVibHFwb1VOb2YxZmNaQjQxLW5vSXhUMlduWFg3U2JlUGtwdEdqcW5CTHFrTDJtWWZ1eTY1Z0Q4?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5dDRkalFPNExYT2t5OXdQWEJsSkI2S3ZhWWhMLXEzdjA4R0Z2b0p5ZDUycjVibHFwb1VOb2YxZmNaQjQxLW5vSXhUMlduWFg3U2JlUGtwdEdqcW5CTHFrTDJtWWZ1eTY1Z0Q4?oc=5",
-      "source": "Complex",
-      "publishedAt": "2026-12-10T15:20:03+00:00",
-      "date": "2026-12-10T15:20:03+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "7ade1e9e658276305152",
-      "title": "CORTIS share new photos from their free time in Japan. : CORTIS - Complex",
-      "description": "CORTIS share new photos from their free time in Japan. : CORTIS Complex",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaYmdROGNQNFNtSmNhcnY5MEFlWHM1Q1NucXpUcE5QMWk5LW9CbnVmY2NaMmY1OTJWdmdmVTVONE1qOWw3VllsTEFNME1kOHRiN2pjMkxETFd5Zmp3OGY0SmszbGg4OE9ScnZR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBaYmdROGNQNFNtSmNhcnY5MEFlWHM1Q1NucXpUcE5QMWk5LW9CbnVmY2NaMmY1OTJWdmdmVTVONE1qOWw3VllsTEFNME1kOHRiN2pjMkxETFd5Zmp3OGY0SmszbGg4OE9ScnZR?oc=5",
-      "source": "Complex",
-      "publishedAt": "2026-12-10T14:55:04+00:00",
-      "date": "2026-12-10T14:55:04+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "ab27668064d7ebb71b4b",
-      "title": "CORTIS：きれいめアイテムにストリート感をプラス Tシャツ、サングラス、シューズで個性派スタイルに - 毎日キレイ",
-      "description": "CORTIS：きれいめアイテムにストリート感をプラス Tシャツ、サングラス、シューズで個性派スタイルに 毎日キレイ",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CbFg2Z0RteDFpTzVJUmd4WGc2NGhyeVprODlKdFVyRU1RV2FPYS1CaXBidXVPNTN6OGU5T01NSmUtSGpLSmZFRHhkZ2JJaVR2Zk92WGJBcE9DeG1CXzYtd3huVVFjMkNMSEUyaWM3SQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CbFg2Z0RteDFpTzVJUmd4WGc2NGhyeVprODlKdFVyRU1RV2FPYS1CaXBidXVPNTN6OGU5T01NSmUtSGpLSmZFRHhkZ2JJaVR2Zk92WGJBcE9DeG1CXzYtd3huVVFjMkNMSEUyaWM3SQ?oc=5",
-      "source": "毎日キレイ",
-      "publishedAt": "2026-12-10T11:10:00+00:00",
-      "date": "2026-12-10T11:10:00+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "732c7fd4d21baabc59f6",
-      "title": "코르티스, 히에우투하이 등 스타들이 출연하는 골든 디스크 어워즈의 예매 티켓이 단 42분 만에 매진됐다. - Vietnam.vn",
-      "description": "코르티스, 히에우투하이 등 스타들이 출연하는 골든 디스크 어워즈의 예매 티켓이 단 42분 만에 매진됐다. Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLVktbEtYd3V4YkkxRmExbE1zQnpUSWVsMzRtdkp3X0Fmd3hBYnBpOTd4b1BkRlFaeHB1anNjR1BsbWFtYmd5eTExUDV4bnNudWd4VlNHRjJqLXZvY2pDaEMzUDRPNV92SjN1YnVFOXhteERFeFl2NFpYbTdKMk5lRklzQ0hPSnVqQmw5YjFTUUNaUDl5V3hCVkNqcmNBREFwcmVJcFo3THVCUTVPWmc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLVktbEtYd3V4YkkxRmExbE1zQnpUSWVsMzRtdkp3X0Fmd3hBYnBpOTd4b1BkRlFaeHB1anNjR1BsbWFtYmd5eTExUDV4bnNudWd4VlNHRjJqLXZvY2pDaEMzUDRPNV92SjN1YnVFOXhteERFeFl2NFpYbTdKMk5lRklzQ0hPSnVqQmw5YjFTUUNaUDl5V3hCVkNqcmNBREFwcmVJcFo3THVCUTVPWmc?oc=5",
-      "source": "Vietnam.vn",
-      "publishedAt": "2026-12-10T09:02:21+00:00",
-      "date": "2026-12-10T09:02:21+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
       ],
       "category": "NEWS"
     }
