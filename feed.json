@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:29:47.318782+00:00",
+  "updatedAt": "2026-12-19T22:12:01.616906+00:00",
   "status": "ok",
   "count": 80,
   "items": [
@@ -12,6 +12,21 @@
       "source": "Latin Times",
       "publishedAt": "2026-12-19T15:07:57+00:00",
       "date": "2026-12-19T15:07:57+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "e0a5ebd17e68962c602c",
+      "title": "CORTIS appears in News1’s ‘Best Artist of 2026’ survey, conducted among 38 music-industry experts. - Complex",
+      "description": "CORTIS appears in News1’s ‘Best Artist of 2026’ survey, conducted among 38 music-industry experts. Complex",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEcldDd3c3NU91c0lNcUhkeExzaWNNYktpNkFGdjJnd09XR3p2azNlRndsOFlTTzlFeHNvbVZYR2FONUpia29OTVFLV2J5aS1kSWh1eG1RbUYtMnpWZXFnM01xZ3R1cUttMHcw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBEcldDd3c3NU91c0lNcUhkeExzaWNNYktpNkFGdjJnd09XR3p2azNlRndsOFlTTzlFeHNvbVZYR2FONUpia29OTVFLV2J5aS1kSWh1eG1RbUYtMnpWZXFnM01xZ3R1cUttMHcw?oc=5",
+      "source": "Complex",
+      "publishedAt": "2026-12-19T14:40:02+00:00",
+      "date": "2026-12-19T14:40:02+00:00",
       "member": "GROUP",
       "members": [
         "GROUP"
@@ -1189,21 +1204,6 @@
       "member": "MARTIN",
       "members": [
         "MARTIN"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "2d48a659c7ad1f10b89f",
-      "title": "What Happened to CORTIS's 'FaSHioN' Spirit? - L'OFFICIEL HOMME Singapore",
-      "description": "What Happened to CORTIS's 'FaSHioN' Spirit? L'OFFICIEL HOMME Singapore",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wQzdwTU5wUW1FOHFvMzM2NzhZU1NrWFh3UC1IMnpWQ2JEVS1RZ3BXczBUenhzNnRhSlJId0lYRzlpS2RkLTF5Q0c1TlRxQW5CRTk2Y3dUNEI3b2Vhd2U5ckJxd2VoSWFPcmxTSmx0YkNueW5GNmM1dkFwYWk?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wQzdwTU5wUW1FOHFvMzM2NzhZU1NrWFh3UC1IMnpWQ2JEVS1RZ3BXczBUenhzNnRhSlJId0lYRzlpS2RkLTF5Q0c1TlRxQW5CRTk2Y3dUNEI3b2Vhd2U5ckJxd2VoSWFPcmxTSmx0YkNueW5GNmM1dkFwYWk?oc=5",
-      "source": "L'OFFICIEL HOMME Singapore",
-      "publishedAt": "2026-12-16T02:38:21+00:00",
-      "date": "2026-12-16T02:38:21+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
       ],
       "category": "NEWS"
     }
