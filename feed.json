@@ -1,8 +1,23 @@
 {
-  "updatedAt": "2026-12-20T13:22:17.184581+00:00",
+  "updatedAt": "2026-12-20T18:25:39.030977+00:00",
   "status": "ok",
   "count": 80,
   "items": [
+    {
+      "id": "03313ccf48997b7f2941",
+      "title": "[TF초점] 코르티스, 누구도 가보지 않은 2026 성장 궤적 - 더팩트",
+      "description": "[TF초점] 코르티스, 누구도 가보지 않은 2026 성장 궤적 더팩트",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjdnh0RzdfQkhMUjFrc0NIWUhsOXpkUWR1UHhfX0hPTUp4NWc0NlhQQXFtbEdxcjVzVzk5TGd6ZVQzUEFjNmR4UVRQZEhPd3R1bW9hUzd3VzFfV0w50gFXQVVfeXFMTnBZVmxWY0JscVNRY1pXVVcxZmExV3lSQnAtUF9xYXhtRkNteFIxeW8zNXMzeFFJVW8tV0UxRnpucHB0cF9KeU91LWphenVReGw3SmJueE1V?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjdnh0RzdfQkhMUjFrc0NIWUhsOXpkUWR1UHhfX0hPTUp4NWc0NlhQQXFtbEdxcjVzVzk5TGd6ZVQzUEFjNmR4UVRQZEhPd3R1bW9hUzd3VzFfV0w50gFXQVVfeXFMTnBZVmxWY0JscVNRY1pXVVcxZmExV3lSQnAtUF9xYXhtRkNteFIxeW8zNXMzeFFJVW8tV0UxRnpucHB0cF9KeU91LWphenVReGw3SmJueE1V?oc=5",
+      "source": "더팩트",
+      "publishedAt": "2026-12-20T15:00:02+00:00",
+      "date": "2026-12-20T15:00:02+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
     {
       "id": "5c4dc81cafef28fc4807",
       "title": "CORTIS appears in a D'Festa The Origin in Tokyo cut. : CORTIS - Complex",
@@ -474,8 +489,8 @@
       "id": "01b805e7c49dd17b2309",
       "title": "코르티스, 美 컴플렉스 선정 '올해 최고의 K팝 앨범' 1위 - 뉴시스",
       "description": "코르티스, 美 컴플렉스 선정 '올해 최고의 K팝 앨범' 1위 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yYmx6NkZXTDhLaDA1N19KMkEtdVV0Z25Qd0t1b2ZxbXpiMS1ndXlXQlRsblB5dm9vQjg4X1FyNmNPRlZ6QmR1bUluUUx6aDIwaG1pQzJXZGZ6Z3lDU3RqQ0pmX1JpYUpZV1lEVUZSUVdpMk00M3VVMdIBeEFVX3lxTE1yYmx6NkZXTDhLaDA1N19KMkEtdVV0Z25Qd0t1b2ZxbXpiMS1ndXlXQlRsblB5dm9vQjg4X1FyNmNPRlZ6QmR1bUluUUx6aDIwaG1pQzJXZGZ6Z3lDU3RqQ0pmX1JpYUpZV1lEVUZSUVdpMk00M3VVMQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yYmx6NkZXTDhLaDA1N19KMkEtdVV0Z25Qd0t1b2ZxbXpiMS1ndXlXQlRsblB5dm9vQjg4X1FyNmNPRlZ6QmR1bUluUUx6aDIwaG1pQzJXZGZ6Z3lDU3RqQ0pmX1JpYUpZV1lEVUZSUVdpMk00M3VVMdIBeEFVX3lxTE1yYmx6NkZXTDhLaDA1N19KMkEtdVV0Z25Qd0t1b2ZxbXpiMS1ndXlXQlRsblB5dm9vQjg4X1FyNmNPRlZ6QmR1bUluUUx6aDIwaG1pQzJXZGZ6Z3lDU3RqQ0pmX1JpYUpZV1lEVUZSUVdpMk00M3VVMQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YbXdCSzBvQ3gwTjN0XzZ2TXpCdTRDS3h5cTVnMjYzRS1oUWxkWXVKNnlRYURvOUxLVEtqU3FPS0tZWW9XYm5CUm9kb3hUMFVOVHZzdlVadzRDakJuWThGcQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1YbXdCSzBvQ3gwTjN0XzZ2TXpCdTRDS3h5cTVnMjYzRS1oUWxkWXVKNnlRYURvOUxLVEtqU3FPS0tZWW9XYm5CUm9kb3hUMFVOVHZzdlVadzRDakJuWThGcQ?oc=5",
       "source": "뉴시스",
       "publishedAt": "2026-12-18T02:00:25+00:00",
       "date": "2026-12-18T02:00:25+00:00",
@@ -1189,21 +1204,6 @@
       "member": "GROUP",
       "members": [
         "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "0d3e884503cb93301575",
-      "title": "코르티스 커뮤니티 포스트 - 미드나잇 편의점 - 건호 - Weverse",
-      "description": "코르티스 커뮤니티 포스트 - 미드나잇 편의점 - 건호 Weverse",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nLXp4andSbEt4S3ZEaHNBSnZXWk5JY3dnNC1ybnNMVk14ZjdrM0U5Yl9nWTJLMGQzeFhrUmFQN0ZCT3dsUHFOTTcxY3UwUkdVaW1VSHRGcV9WVFdTX0dj?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nLXp4andSbEt4S3ZEaHNBSnZXWk5JY3dnNC1ybnNMVk14ZjdrM0U5Yl9nWTJLMGQzeFhrUmFQN0ZCT3dsUHFOTTcxY3UwUkdVaW1VSHRGcV9WVFdTX0dj?oc=5",
-      "source": "Weverse",
-      "publishedAt": "2026-12-16T10:00:25+00:00",
-      "date": "2026-12-16T10:00:25+00:00",
-      "member": "KEONHO",
-      "members": [
-        "KEONHO"
       ],
       "category": "NEWS"
     }
