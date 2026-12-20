@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:23:00.053647+00:00",
+  "updatedAt": "2026-12-20T13:22:17.184581+00:00",
   "status": "ok",
   "count": 80,
   "items": [
@@ -238,21 +238,6 @@
       "source": "Weverse",
       "publishedAt": "2026-12-18T12:00:16+00:00",
       "date": "2026-12-18T12:00:16+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "46412828097ddab56f94",
-      "title": "코르티스, 美 컴플렉스 ‘올해의 K-팝 앨범’ 1위 - JTBC",
-      "description": "코르티스, 美 컴플렉스 ‘올해의 K-팝 앨범’ 1위 JTBC",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50LWhoeWxIcTFwV1MxRDh4dXFqZHVTa3RMSnF6dzRicjdWTHNLeFZvaFlZZm9VRDlVQmZ6LUZKazktOUQ5dldNaDJXbU5FcjBDenZFaA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50LWhoeWxIcTFwV1MxRDh4dXFqZHVTa3RMSnF6dzRicjdWTHNLeFZvaFlZZm9VRDlVQmZ6LUZKazktOUQ5dldNaDJXbU5FcjBDenZFaA?oc=5",
-      "source": "JTBC",
-      "publishedAt": "2026-12-18T10:28:30+00:00",
-      "date": "2026-12-18T10:28:30+00:00",
       "member": "GROUP",
       "members": [
         "GROUP"
@@ -539,6 +524,21 @@
       "source": "뉴스1",
       "publishedAt": "2026-12-18T00:42:25+00:00",
       "date": "2026-12-18T00:42:25+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "46412828097ddab56f94",
+      "title": "코르티스, 美 컴플렉스 '올해의 K-팝 앨범' 1위 - 스타데일리뉴스",
+      "description": "코르티스, 美 컴플렉스 '올해의 K-팝 앨범' 1위 스타데일리뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2eFFOV1FCMEZxQkFNalp4bXBtYXBTem9nZWFNa19WSjFHWjByWDlPaDc4U0c1QjEyMW1TcXhSLTVIV21fOVVtdEVvTFNyQ0JTcHIxQVNTRmdSR1d1WHRlcno3QVFFd2Z5MHJwNkY4QkVlU3hB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2eFFOV1FCMEZxQkFNalp4bXBtYXBTem9nZWFNa19WSjFHWjByWDlPaDc4U0c1QjEyMW1TcXhSLTVIV21fOVVtdEVvTFNyQ0JTcHIxQVNTRmdSR1d1WHRlcno3QVFFd2Z5MHJwNkY4QkVlU3hB?oc=5",
+      "source": "스타데일리뉴스",
+      "publishedAt": "2026-12-18T00:42:19+00:00",
+      "date": "2026-12-18T00:42:19+00:00",
       "member": "GROUP",
       "members": [
         "GROUP"
