@@ -1,8 +1,23 @@
 {
-  "updatedAt": "2026-12-20T22:25:44.369967+00:00",
+  "updatedAt": "2026-12-21T02:08:56.534703+00:00",
   "status": "ok",
   "count": 80,
   "items": [
+    {
+      "id": "ac6108925898a525e178",
+      "title": "플랫폼 앨범 5년 새 21배…코르티스 1위, LP·음반은 BTS 석권 - 파이낸셜뉴스",
+      "description": "플랫폼 앨범 5년 새 21배…코르티스 1위, LP·음반은 BTS 석권 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlMW9Hb2tWQUgwRFR6Rjlxa1E4alpOblhLaFIyeTUzSmhaVy04bHpQNkoyOThHejlaZG5hWFlvdEFOcEVROFlRY3NpdlQ2eU9IOV82dU1uejA3UQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlMW9Hb2tWQUgwRFR6Rjlxa1E4alpOblhLaFIyeTUzSmhaVy04bHpQNkoyOThHejlaZG5hWFlvdEFOcEVROFlRY3NpdlQ2eU9IOV82dU1uejA3UQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-21T00:00:27+00:00",
+      "date": "2026-12-21T00:00:27+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
     {
       "id": "ffc5dd8da9a3ee775831",
       "title": "[S노트-2026 연말결산] BTS·스키즈·에이티즈에서 아일릿·리센느·코르티스·A2O LITE까지… 한 해를 증명한 K-팝의 얼굴들 - 싱글리스트",
@@ -1189,21 +1204,6 @@
       "member": "GROUP",
       "members": [
         "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "3ae2de90e17caef41600",
-      "title": "CORTIS' James airport-photo collection circulates among COER today. : CORTIS - Complex",
-      "description": "CORTIS' James airport-photo collection circulates among COER today. : CORTIS Complex",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiem1hSTkwUXM0VXZxZnA0S2dBcFFXd3ZJbzQwVW9xUkFKczB4UU5YTzJWOVlnRHkybHlhZmtvb2Z0UU90UjY2NFBEbDZpejlNT2VEV2JVNHVsM24xaExuUzJkaEo4eVhkS2dN?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiem1hSTkwUXM0VXZxZnA0S2dBcFFXd3ZJbzQwVW9xUkFKczB4UU5YTzJWOVlnRHkybHlhZmtvb2Z0UU90UjY2NFBEbDZpejlNT2VEV2JVNHVsM24xaExuUzJkaEo4eVhkS2dN?oc=5",
-      "source": "Complex",
-      "publishedAt": "2026-12-16T15:15:03+00:00",
-      "date": "2026-12-16T15:15:03+00:00",
-      "member": "JAMES",
-      "members": [
-        "JAMES"
       ],
       "category": "NEWS"
     }
