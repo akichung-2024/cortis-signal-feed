@@ -1,8 +1,638 @@
 {
-  "updatedAt": "2026-12-24T23:28:09.491383+00:00",
+  "updatedAt": "2026-12-25T06:04:47.744392+00:00",
   "status": "ok",
   "count": 80,
   "items": [
+    {
+      "id": "e7e46fc976378217bd2b",
+      "title": "[포토S] 코르티스, '비주얼이 엄지 척!' - SPOTV NEWS",
+      "description": "[포토S] 코르티스, '비주얼이 엄지 척!' SPOTV NEWS",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CZ09uTk50SjdUMDJ2YzR1d3ZHMGQxZy0zTE1SMVBXalpDd1pkQkVnT3RaTTllTUxpU2VYdDBBR1htMnBzYW9yVkJGV2JCd1htN21uNGZRNFN1YTNpX2pvYU1CU3A1dTJvLW5hc19WMno?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CZ09uTk50SjdUMDJ2YzR1d3ZHMGQxZy0zTE1SMVBXalpDd1pkQkVnT3RaTTllTUxpU2VYdDBBR1htMnBzYW9yVkJGV2JCd1htN21uNGZRNFN1YTNpX2pvYU1CU3A1dTJvLW5hc19WMno?oc=5",
+      "source": "SPOTV NEWS",
+      "publishedAt": "2026-12-25T05:59:55+00:00",
+      "date": "2026-12-25T05:59:55+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "01feaff4f247c4d68d66",
+      "title": "코르티스, 데뷔 앨범으로 스포티파이 ‘9억 스트리밍’ 달성 - 문화일보",
+      "description": "코르티스, 데뷔 앨범으로 스포티파이 ‘9억 스트리밍’ 달성 문화일보",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEdDN6WExheVhGU2Fnd1l4MmJ5TlU0VGpxWkNQczNVbUFxTE4wRG1sdnRFVHJQbU9yYjhkVy1sX3d3SnVUX0UwSWFmZkJMSE4y?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEdDN6WExheVhGU2Fnd1l4MmJ5TlU0VGpxWkNQczNVbUFxTE4wRG1sdnRFVHJQbU9yYjhkVy1sX3d3SnVUX0UwSWFmZkJMSE4y?oc=5",
+      "source": "문화일보",
+      "publishedAt": "2026-12-25T05:37:06+00:00",
+      "date": "2026-12-25T05:37:06+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "2c07dc2a6436adef46d1",
+      "title": "코르티스 '레드레드' 1억뷰… 1년 넘은 데뷔 앨범마저 9억 돌파 - 씨네플레이",
+      "description": "코르티스 '레드레드' 1억뷰… 1년 넘은 데뷔 앨범마저 9억 돌파 씨네플레이",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MamZtT0k0UUpPajlabjlZNEJVTTdhV2UzcGFVZmp2S0R0Z09ka3RTb3NEM1QweU9fMWUtMGNUWk5TX0xmTVJJV0VpQ3k3bVk3d3VRelZReFZXcEU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MamZtT0k0UUpPajlabjlZNEJVTTdhV2UzcGFVZmp2S0R0Z09ka3RTb3NEM1QweU9fMWUtMGNUWk5TX0xmTVJJV0VpQ3k3bVk3d3VRelZReFZXcEU?oc=5",
+      "source": "씨네플레이",
+      "publishedAt": "2026-12-25T05:37:00+00:00",
+      "date": "2026-12-25T05:37:00+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "95e3c7f12f37d5b17453",
+      "title": "코르티스, '영크크' 돌풍으로 채운 2026년…차트·SNS·평단 석권 - 뉴스컬처",
+      "description": "코르티스, '영크크' 돌풍으로 채운 2026년…차트·SNS·평단 석권 뉴스컬처",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HZEZHVGh2TmgtOFJzbVV0cXFZYVgyeGlQZ1RVUk5QSnExUjBvUG1IRi1qQ3l2aTBMQVFXLVB3c3A4NkFtb2xKdDhMU3RxbzRENnFmVl9SWFhEbTBMall3WFQ4V25hZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HZEZHVGh2TmgtOFJzbVV0cXFZYVgyeGlQZ1RVUk5QSnExUjBvUG1IRi1qQ3l2aTBMQVFXLVB3c3A4NkFtb2xKdDhMU3RxbzRENnFmVl9SWFhEbTBMall3WFQ4V25hZw?oc=5",
+      "source": "뉴스컬처",
+      "publishedAt": "2026-12-25T05:23:02+00:00",
+      "date": "2026-12-25T05:23:02+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "59c390b445c03e170db5",
+      "title": "코르티스, 데뷔 앨범 스포티파이 9억 스트리밍…‘레드레드’ 뮤비 1억뷰 - 이투데이",
+      "description": "코르티스, 데뷔 앨범 스포티파이 9억 스트리밍…‘레드레드’ 뮤비 1억뷰 이투데이",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CNHFMR1FjcHYwWkhDR295dUxJNGgtYUo4WFpzd0psMlBxeFRQcS1YSHkyeGR1R00xQkpMSWU1LWZhN3VQNmNJWDBKZlg1eUpyZnBlRg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CNHFMR1FjcHYwWkhDR295dUxJNGgtYUo4WFpzd0psMlBxeFRQcS1YSHkyeGR1R00xQkpMSWU1LWZhN3VQNmNJWDBKZlg1eUpyZnBlRg?oc=5",
+      "source": "이투데이",
+      "publishedAt": "2026-12-25T05:09:00+00:00",
+      "date": "2026-12-25T05:09:00+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "e904ba33c6e4ad638bf7",
+      "title": "코르티스 데뷔 앨범, 스포티파이 9억 스트리밍 돌파…’레드레드’ MV도 1억뷰 - 연합뉴스TV",
+      "description": "코르티스 데뷔 앨범, 스포티파이 9억 스트리밍 돌파…’레드레드’ MV도 1억뷰 연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nU2hkSjVkNzFqSDNKZWdjQ1ZoZDU5Z0d0ZG9kUmpZSldxSFVWdFp6WHViTjczZ1Rmam4xTGN5emNFRTZmbkFRazhwZmQ2SldWZ0o4ZFRRNmtMd1Jla1ZJS21UWl80c00?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nU2hkSjVkNzFqSDNKZWdjQ1ZoZDU5Z0d0ZG9kUmpZSldxSFVWdFp6WHViTjczZ1Rmam4xTGN5emNFRTZmbkFRazhwZmQ2SldWZ0o4ZFRRNmtMd1Jla1ZJS21UWl80c00?oc=5",
+      "source": "연합뉴스TV",
+      "publishedAt": "2026-12-25T04:54:00+00:00",
+      "date": "2026-12-25T04:54:00+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "158363ac6cb7aa325a94",
+      "title": "코르티스 데뷔 앨범 9억 스트리밍…‘레드레드’ MV는 1억뷰 - 헤럴드경제",
+      "description": "코르티스 데뷔 앨범 9억 스트리밍…‘레드레드’ MV는 1억뷰 헤럴드경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNLWd0ZWJwNzJPWWtWalJMdHRGelZVSm5ja3BFMVNtMkh4ZS1mY08zSzlQTzM5RlF5WWpjc2NlVVJWZFR1SjRybFg2cXd6MkZ1dDdpTWxn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBNLWd0ZWJwNzJPWWtWalJMdHRGelZVSm5ja3BFMVNtMkh4ZS1mY08zSzlQTzM5RlF5WWpjc2NlVVJWZFR1SjRybFg2cXd6MkZ1dDdpTWxn?oc=5",
+      "source": "헤럴드경제",
+      "publishedAt": "2026-12-25T04:50:24+00:00",
+      "date": "2026-12-25T04:50:24+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "1c2f994dc2de684ab997",
+      "title": "Cortis Debut Album Surpasses 900 Million Streams... 'Red Red' MV Hits 100 Million Views - news.sbs.co.kr",
+      "description": "Cortis Debut Album Surpasses 900 Million Streams... 'Red Red' MV Hits 100 Million Views news.sbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uY3pPbWlnMFA3VmN5TUNUaGh5TDQxUF9rTmljQ3pQSUJpOUpySlRWVUZoV0xiZTJDUEl0ZWk4YU5USmQwcDBVLXVESjNCb004a0VOMzVKcHVkanJNMTFuOW5tRjMzRTNaTUs0TEtB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9uY3pPbWlnMFA3VmN5TUNUaGh5TDQxUF9rTmljQ3pQSUJpOUpySlRWVUZoV0xiZTJDUEl0ZWk4YU5USmQwcDBVLXVESjNCb004a0VOMzVKcHVkanJNMTFuOW5tRjMzRTNaTUs0TEtB?oc=5",
+      "source": "news.sbs.co.kr",
+      "publishedAt": "2026-12-25T04:44:14+00:00",
+      "date": "2026-12-25T04:44:14+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "49dfd8f16349c3383889",
+      "title": "코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파 - 로이슈",
+      "description": "코르티스 데뷔 앨범, 스포티파이서 9억 스트리밍 돌파 로이슈",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBod1Frek9RSHRQVm51dnFJSTJtaThHUFZaWFViQUQwWDBSU2tlOEJ2bEYzc2FfVl9QM2xMdlRHXzVzVU9GR1dGdGpONDMtU0lpaUtqMVVxcVY2S2RyUTZLNHE1ekh4WVRpN3RNTkEyV0lyREMtTDdYNXBR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBod1Frek9RSHRQVm51dnFJSTJtaThHUFZaWFViQUQwWDBSU2tlOEJ2bEYzc2FfVl9QM2xMdlRHXzVzVU9GR1dGdGpONDMtU0lpaUtqMVVxcVY2S2RyUTZLNHE1ekh4WVRpN3RNTkEyV0lyREMtTDdYNXBR?oc=5",
+      "source": "로이슈",
+      "publishedAt": "2026-12-25T04:37:21+00:00",
+      "date": "2026-12-25T04:37:21+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "a47efe2c05df223db844",
+      "title": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV는 1억뷰(종합) - SBS연예뉴스",
+      "description": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV는 1억뷰(종합) SBS연예뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3MURISV9RdVNvcmhqaDF3bmkwVlRHYXduc0NDb1FGbE9ubkNya1d1cVFFN3c5YXVQOWM4NXhtZ0FDNGtFd1V1Y2lrUjA4OFpEWG9GTmVMem9PZFEyeVhxYTBEOVlnZmZSbEJHekZn0gFsQVVfeXFMUHA1RXJ3S2c2UUJCYXVSSFNBXy1VZ2VhaF9CNWxFLUpJY2xKZHlQQjNOdW5HaGFEN2tvYmw4eWhfbVQ4akd3UEZFVVRkbGVMaENvU3A4U2d2SHozMklDVEFIaEJ4UEJFUkdqRTJZ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB3MURISV9RdVNvcmhqaDF3bmkwVlRHYXduc0NDb1FGbE9ubkNya1d1cVFFN3c5YXVQOWM4NXhtZ0FDNGtFd1V1Y2lrUjA4OFpEWG9GTmVMem9PZFEyeVhxYTBEOVlnZmZSbEJHekZn0gFsQVVfeXFMUHA1RXJ3S2c2UUJCYXVSSFNBXy1VZ2VhaF9CNWxFLUpJY2xKZHlQQjNOdW5HaGFEN2tvYmw4eWhfbVQ4akd3UEZFVVRkbGVMaENvU3A4U2d2SHozMklDVEFIaEJ4UEJFUkdqRTJZ?oc=5",
+      "source": "SBS연예뉴스",
+      "publishedAt": "2026-12-25T04:27:20+00:00",
+      "date": "2026-12-25T04:27:20+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "768c68acaa54e48c131f",
+      "title": "코르티스 커뮤니티 포스트 - 코어들 드디어 기다려 온 홀리데이입니다! 다 - Weverse",
+      "description": "코르티스 커뮤니티 포스트 - 코어들 드디어 기다려 온 홀리데이입니다! 다 Weverse",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xTkRTdXowbDJuR1R1Tk5sdng5VlV6YzV6V01DQlBQUkthOGN1b2dYUEw2RHZzUnRiYWNxZWdUeHg4bkplcktmUHVFU2dlU25LSUhnbUZDZ1pVVzAzaFVj?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xTkRTdXowbDJuR1R1Tk5sdng5VlV6YzV6V01DQlBQUkthOGN1b2dYUEw2RHZzUnRiYWNxZWdUeHg4bkplcktmUHVFU2dlU25LSUhnbUZDZ1pVVzAzaFVj?oc=5",
+      "source": "Weverse",
+      "publishedAt": "2026-12-25T04:17:23+00:00",
+      "date": "2026-12-25T04:17:23+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "f52bbf457c485777f5da",
+      "title": "코르티스 ‘레드레드’ 뮤직비디오 1억뷰…전작도 9억 재생 - 재경일보",
+      "description": "코르티스 ‘레드레드’ 뮤직비디오 1억뷰…전작도 9억 재생 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tTDUyaFNQdHBRX0R5R3pZSmhVaTNPTEF4NTI2TmdnNjg5X0FkMDdVZUE0V2dWVHBPandLOVpHZjJOVjFqU2VuSGJ2RQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5tTDUyaFNQdHBRX0R5R3pZSmhVaTNPTEF4NTI2TmdnNjg5X0FkMDdVZUE0V2dWVHBPandLOVpHZjJOVjFqU2VuSGJ2RQ?oc=5",
+      "source": "재경일보",
+      "publishedAt": "2026-12-25T03:19:07+00:00",
+      "date": "2026-12-25T03:19:07+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "6622b04bfa316b0f176f",
+      "title": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV 1억뷰 - 스페셜타임스",
+      "description": "코르티스 데뷔 앨범 9억 스트리밍…'레드레드' MV 1억뷰 스페셜타임스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xOEN2TmkwSnFTdFUzNm5kWm1LYUNIUXAtTk5zUlRmLWFYak5GU3ZuR0lXT2hGdkU2eWd5Q1BoZm5IRnFEdXFYVmt5ZndYNC1xWDJQdTZoZmZqWVJTdnZERFl2UEVhdHdDaWxPV1JKaXRGSE0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xOEN2TmkwSnFTdFUzNm5kWm1LYUNIUXAtTk5zUlRmLWFYak5GU3ZuR0lXT2hGdkU2eWd5Q1BoZm5IRnFEdXFYVmt5ZndYNC1xWDJQdTZoZmZqWVJTdnZERFl2UEVhdHdDaWxPV1JKaXRGSE0?oc=5",
+      "source": "스페셜타임스",
+      "publishedAt": "2026-12-25T03:15:31+00:00",
+      "date": "2026-12-25T03:15:31+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "98ce2796a710b73b217f",
+      "title": "コルティス、また1億回再生を達成…「REDRED」で自己最短記録を更新 - 매일경제",
+      "description": "コルティス、また1億回再生を達成…「REDRED」で自己最短記録を更新 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuQS1hbGMtZGtKN2trR0pQTzZ1MEpJd01tQXloTTNYQTZJZmduQjhHbnRWaDZKWFBneW52eWtWMFQzNDhGNWVfU2VqSGhqNC1PN1dVbWNR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBuQS1hbGMtZGtKN2trR0pQTzZ1MEpJd01tQXloTTNYQTZJZmduQjhHbnRWaDZKWFBneW52eWtWMFQzNDhGNWVfU2VqSGhqNC1PN1dVbWNR?oc=5",
+      "source": "매일경제",
+      "publishedAt": "2026-12-25T03:00:07+00:00",
+      "date": "2026-12-25T03:00:07+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "6d6a88b898a0b5a2f9dc",
+      "title": "코르티스 데뷔 앨범, 스포티파이 9억 스트리밍 돌파 - 재경일보",
+      "description": "코르티스 데뷔 앨범, 스포티파이 9억 스트리밍 돌파 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IRllKS0U0UEp1UUNhR2ZlSE1QNnY2ZkdiQS1nNFh3bXgtdWhtR2hDZTJPWnBSOVpzLWt1VHEtVWtLcXNOYWZQV3lUZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IRllKS0U0UEp1UUNhR2ZlSE1QNnY2ZkdiQS1nNFh3bXgtdWhtR2hDZTJPWnBSOVpzLWt1VHEtVWtLcXNOYWZQV3lUZw?oc=5",
+      "source": "재경일보",
+      "publishedAt": "2026-12-25T02:49:40+00:00",
+      "date": "2026-12-25T02:49:40+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "09bd12ea73fd970c8092",
+      "title": "CORTIS Hits 100 Million Views on 'REDRED' Music Video - 조선일보",
+      "description": "CORTIS Hits 100 Million Views on 'REDRED' Music Video 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUGlCZmhraklKOXlXRm8xS05uOTkzNXJ2NDlscWdmZ29KY2E1Zmg5cUdJUnRZcFJlYWRGOHhNZGxEOW05REIzdlVsLWwzY1JUU010alc5SkJfWldYclJaRWQ5ZEJqbGh6Um1FYTFIaHcwTGtSWkJ4bGNYX2xCd3VTVnJyd3BOQkRKaDl4Ukh3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUGlCZmhraklKOXlXRm8xS05uOTkzNXJ2NDlscWdmZ29KY2E1Zmg5cUdJUnRZcFJlYWRGOHhNZGxEOW05REIzdlVsLWwzY1JUU010alc5SkJfWldYclJaRWQ5ZEJqbGh6Um1FYTFIaHcwTGtSWkJ4bGNYX2xCd3VTVnJyd3BOQkRKaDl4Ukh3?oc=5",
+      "source": "조선일보",
+      "publishedAt": "2026-12-25T02:46:56+00:00",
+      "date": "2026-12-25T02:46:56+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "adf4bc4df78239d79af3",
+      "title": "코르티스 데뷔작, 스포티파이 9억 재생 돌파 - 전남일보|진일보",
+      "description": "코르티스 데뷔작, 스포티파이 9억 재생 돌파 전남일보|진일보",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BcVJfRnpIZWpVOWJuSHNQeU5yMjI1QzhYZ2VHdWxodGg5UnFydEY4YjNaQW5nam9sYnhIMnhfWFU0ZlBISnpPdXl5X2pUZnNzNExjYXdKS3VjZ1NJNHdRNmlnODJPc3pjUUtIMGdraw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BcVJfRnpIZWpVOWJuSHNQeU5yMjI1QzhYZ2VHdWxodGg5UnFydEY4YjNaQW5nam9sYnhIMnhfWFU0ZlBISnpPdXl5X2pUZnNzNExjYXdKS3VjZ1NJNHdRNmlnODJPc3pjUUtIMGdraw?oc=5",
+      "source": "전남일보|진일보",
+      "publishedAt": "2026-12-25T02:43:17+00:00",
+      "date": "2026-12-25T02:43:17+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "9f1b32d194a754b821c6",
+      "title": "CORTIS REDRED — Music Video Surpasses 100 Million Views - The Korea Daily",
+      "description": "CORTIS REDRED — Music Video Surpasses 100 Million Views The Korea Daily",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Qb2Vkal91WTFEMnBhaXRtQVBlV1Z5RjdScmZYSWZvLTJWSU9OV0V2T2pCWWFEMi1QeHF0cXZKUkZJb3kta0hseHRMUjNIaTJBeVpsUlVmSS1UNDMwcWZ0YW14S2pfX2oxajBYZm1n?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Qb2Vkal91WTFEMnBhaXRtQVBlV1Z5RjdScmZYSWZvLTJWSU9OV0V2T2pCWWFEMi1QeHF0cXZKUkZJb3kta0hseHRMUjNIaTJBeVpsUlVmSS1UNDMwcWZ0YW14S2pfX2oxajBYZm1n?oc=5",
+      "source": "The Korea Daily",
+      "publishedAt": "2026-12-25T02:39:17+00:00",
+      "date": "2026-12-25T02:39:17+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "35f8579949c88cb6c6af",
+      "title": "코르티스 ‘REDRED’ MV, 유튜브 1억뷰 돌파…자체 최단기록 - 싱글리스트",
+      "description": "코르티스 ‘REDRED’ MV, 유튜브 1억뷰 돌파…자체 최단기록 싱글리스트",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9idF9vY2NtMzhMSUZ4bzRqN3NsZ1ZqSzFMQUdZYjFLeWFVd2Fhd2VGZHRfRy1IN3Q4dmpsaHZsckdKTjVNc3d5ajk0Sms2Q2pWcF9JNUVXcmxZaWQ5SHFha0w0Tmhodw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9idF9vY2NtMzhMSUZ4bzRqN3NsZ1ZqSzFMQUdZYjFLeWFVd2Fhd2VGZHRfRy1IN3Q4dmpsaHZsckdKTjVNc3d5ajk0Sms2Q2pWcF9JNUVXcmxZaWQ5SHFha0w0Tmhodw?oc=5",
+      "source": "싱글리스트",
+      "publishedAt": "2026-12-25T02:37:25+00:00",
+      "date": "2026-12-25T02:37:25+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "760950fa348a2632ecb9",
+      "title": "코르티스의 2026년 시대 - Vietnam.vn",
+      "description": "코르티스의 2026년 시대 Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HRF9LRVJ3YmNQaTRWTzlaZ0diSER4ZkRoNnM5aUVxSDRKREVVMFBCWXZoX2ZvTnRIZndfTU01OE94VDNVRTZ1RmxrbFJPbmhlXzdGT0hMdnBDRTdrZWVoWg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HRF9LRVJ3YmNQaTRWTzlaZ0diSER4ZkRoNnM5aUVxSDRKREVVMFBCWXZoX2ZvTnRIZndfTU01OE94VDNVRTZ1RmxrbFJPbmhlXzdGT0hMdnBDRTdrZWVoWg?oc=5",
+      "source": "Vietnam.vn",
+      "publishedAt": "2026-12-25T02:32:18+00:00",
+      "date": "2026-12-25T02:32:18+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "69cfa28d4af5b5c753af",
+      "title": "신보 이어 전작도 흥행…코르티스 스포티파이 9억회 - 재경일보",
+      "description": "신보 이어 전작도 흥행…코르티스 스포티파이 9억회 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvMEJFU1BrSDhjRmJoNUJ0NEFaenlVa1diTmpUVERkaTBYMUFzUXdDcmhGelg1V0dfV2JZYmZwNjBMZkVMOEx6MC1NWQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBvMEJFU1BrSDhjRmJoNUJ0NEFaenlVa1diTmpUVERkaTBYMUFzUXdDcmhGelg1V0dfV2JZYmZwNjBMZkVMOEx6MC1NWQ?oc=5",
+      "source": "재경일보",
+      "publishedAt": "2026-12-25T02:31:25+00:00",
+      "date": "2026-12-25T02:31:25+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "89255dd4636e67403aab",
+      "title": "코르티스 데뷔 앨범 스포티파이 9억회 돌파 - 재경일보",
+      "description": "코르티스 데뷔 앨범 스포티파이 9억회 돌파 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mVTZyOE1TRENLaU8yMGZsdWdJNDB1V0tlQzE5SDhYNTAwOGZyNzN5b1dyaGZSemxVNWZ4a0s5RVQ5V3VzR1lBWlBKdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1mVTZyOE1TRENLaU8yMGZsdWdJNDB1V0tlQzE5SDhYNTAwOGZyNzN5b1dyaGZSemxVNWZ4a0s5RVQ5V3VzR1lBWlBKdw?oc=5",
+      "source": "재경일보",
+      "publishedAt": "2026-12-25T02:30:20+00:00",
+      "date": "2026-12-25T02:30:20+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "4977ddd4930caca83712",
+      "title": "CORTIS Hits 100 Million Views Again... Sets Its Own Fastest Record With “REDRED” - 매일경제",
+      "description": "CORTIS Hits 100 Million Views Again... Sets Its Own Fastest Record With “REDRED” 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DbkljTS1aV2RPQXpBd0djeVZpaGRIbDc5ZGdVaExWM1pOWkNXR2FyZlpVcjNlZnRMcGJLR2hJdVpXRXI0Zm0yQWR3RUJqX1prcnhKampB?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DbkljTS1aV2RPQXpBd0djeVZpaGRIbDc5ZGdVaExWM1pOWkNXR2FyZlpVcjNlZnRMcGJLR2hJdVpXRXI0Zm0yQWR3RUJqX1prcnhKampB?oc=5",
+      "source": "매일경제",
+      "publishedAt": "2026-12-25T02:29:00+00:00",
+      "date": "2026-12-25T02:29:00+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "73c934bdf80b170a1e25",
+      "title": "코르티스, ‘REDRED’ MV 1억뷰 돌파..자체 최단 기록 - OSEN",
+      "description": "코르티스, ‘REDRED’ MV 1억뷰 돌파..자체 최단 기록 OSEN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mQ1Q4T1VydHpTRHFNb0VacEVISG9tNDd4d1BSOTJXWFdhWWJLQ0RFY2xKanlWNDNnT1pLcUJUcHhzS01aV2M2aU1mZnN5VW9mYlYyaA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mQ1Q4T1VydHpTRHFNb0VacEVISG9tNDd4d1BSOTJXWFdhWWJLQ0RFY2xKanlWNDNnT1pLcUJUcHhzS01aV2M2aU1mZnN5VW9mYlYyaA?oc=5",
+      "source": "OSEN",
+      "publishedAt": "2026-12-25T02:27:00+00:00",
+      "date": "2026-12-25T02:27:00+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "41a9b912d610710c5caa",
+      "title": "コルティス「REDRED」MV再生1億回突破…自己最短記録 - 조선일보",
+      "description": "コルティス「REDRED」MV再生1億回突破…自己最短記録 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQXJpdE1XS1FrVmpqRGE0N1oySkt6OGlnWXEzS1h4Qlh3d25KcF9oNTF3MDhWejNicmcyNUw1Mzd5U3JCLVFhMWpGcmpFUGp0dWxKQmJpRWF1Nzk3RWtVa29GTVhzdXc0YWZ6eUxMSURBYzBjaEROUlF2ZFppdGlhMXY1dXJwWk0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQXJpdE1XS1FrVmpqRGE0N1oySkt6OGlnWXEzS1h4Qlh3d25KcF9oNTF3MDhWejNicmcyNUw1Mzd5U3JCLVFhMWpGcmpFUGp0dWxKQmJpRWF1Nzk3RWtVa29GTVhzdXc0YWZ6eUxMSURBYzBjaEROUlF2ZFppdGlhMXY1dXJwWk0?oc=5",
+      "source": "조선일보",
+      "publishedAt": "2026-12-25T02:27:00+00:00",
+      "date": "2026-12-25T02:27:00+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "25611aea28deb7e0ec30",
+      "title": "코르티스 1집 스포티파이 9억 스밍…‘REDRED’ 뮤비 유튜브 1억 뷰 - 서울신문",
+      "description": "코르티스 1집 스포티파이 9억 스밍…‘REDRED’ 뮤비 유튜브 1억 뷰 서울신문",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GR3hzdDNPc0tHR3VTTS05QXVnUjRaemU3LTNXSFlZYU1DV0RlZEVEY2VmTS1pTWlMU3o2R1JTWkZBOWRyZ3BqWUZwZnhEZnZpemdZdU9wN1o0b1BqZmJoUGhJMjVYSWl6bTgxZGpOMjFsV0VQWHN0SmxUQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GR3hzdDNPc0tHR3VTTS05QXVnUjRaemU3LTNXSFlZYU1DV0RlZEVEY2VmTS1pTWlMU3o2R1JTWkZBOWRyZ3BqWUZwZnhEZnZpemdZdU9wN1o0b1BqZmJoUGhJMjVYSWl6bTgxZGpOMjFsV0VQWHN0SmxUQQ?oc=5",
+      "source": "서울신문",
+      "publishedAt": "2026-12-25T02:26:04+00:00",
+      "date": "2026-12-25T02:26:04+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "f40c4f11d840735f153b",
+      "title": "코르티스, ‘REDRED’ 뮤직비디오 조회 수 1억 회 달성…두 번째 억대 뷰 - MHN스포츠",
+      "description": "코르티스, ‘REDRED’ 뮤직비디오 조회 수 1억 회 달성…두 번째 억대 뷰 MHN스포츠",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yMURIb1ZQX3BCTUlXYVhfSFpWUDFjSWJ3R18yQWo4aUdtOTEzV3BlcXEtbFhIV3poVDJDS0llcjBIeVJLUWJ5c2dXWUFNZmNlMzg5dWMwTnVrVkItSWEybDhxNA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8yMURIb1ZQX3BCTUlXYVhfSFpWUDFjSWJ3R18yQWo4aUdtOTEzV3BlcXEtbFhIV3poVDJDS0llcjBIeVJLUWJ5c2dXWUFNZmNlMzg5dWMwTnVrVkItSWEybDhxNA?oc=5",
+      "source": "MHN스포츠",
+      "publishedAt": "2026-12-25T02:15:00+00:00",
+      "date": "2026-12-25T02:15:00+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "93a84471bd9eb25e3e5f",
+      "title": "코르티스 ‘REDRED’ MV, 1억 뷰…팀 최단 기록 - 톱스타뉴스",
+      "description": "코르티스 ‘REDRED’ MV, 1억 뷰…팀 최단 기록 톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kaVJFNkcwOXhkcXNWTkdFX28zak1NUERzZFRTWDNheWE4Sk1GME1qZkxVRkQtbEVwYVA3d2F4Ymg1THVXWTE1a1dLLXU5SzRMWkNpUFNkaWNYSGFPd1JoZm9POUN6VlN3X3psTXBVcklXUQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kaVJFNkcwOXhkcXNWTkdFX28zak1NUERzZFRTWDNheWE4Sk1GME1qZkxVRkQtbEVwYVA3d2F4Ymg1THVXWTE1a1dLLXU5SzRMWkNpUFNkaWNYSGFPd1JoZm9POUN6VlN3X3psTXBVcklXUQ?oc=5",
+      "source": "톱스타뉴스",
+      "publishedAt": "2026-12-25T02:06:07+00:00",
+      "date": "2026-12-25T02:06:07+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "b82fef1f3a83257b5e3e",
+      "title": "코르티스, 'REDRED' MV 유튜브 1억 뷰 돌파 - bnt뉴스",
+      "description": "코르티스, 'REDRED' MV 유튜브 1억 뷰 돌파 bnt뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBicVlSZ21XeU1kcnk1cENPRkEtaUdZNVpBUTE0Y2UzNnVMVGlMRUR3ZkJzOGtyLXY3U0lUNHlueDJDQ2xLVVp3ZmRuU290T3NRVGprSFQydjY3dzI4YTBZdUQ2SzM?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBicVlSZ21XeU1kcnk1cENPRkEtaUdZNVpBUTE0Y2UzNnVMVGlMRUR3ZkJzOGtyLXY3U0lUNHlueDJDQ2xLVVp3ZmRuU290T3NRVGprSFQydjY3dzI4YTBZdUQ2SzM?oc=5",
+      "source": "bnt뉴스",
+      "publishedAt": "2026-12-25T02:02:55+00:00",
+      "date": "2026-12-25T02:02:55+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "13f502f25f3eeb93986d",
+      "title": "CORTIS Surpasses 900 Million Spotify Streams - 조선일보",
+      "description": "CORTIS Surpasses 900 Million Spotify Streams 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZWdpV3ZENkN5MjVCZGtQLXNvY0hBR3pfakhkdXNFaUpKOFVYdEcwaFFLNXZSc0JlSXkwc3FLcHA4VTlZWDJ1Sy1kMmVXOW9KbDMzamZTRHpZTXlXYlpDd0RubkM1QUNtWkZEY2VNSWcydGNkSm9WX1pXR2l2bkU3NWZqM1NZdWlYY2tUUmln?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZWdpV3ZENkN5MjVCZGtQLXNvY0hBR3pfakhkdXNFaUpKOFVYdEcwaFFLNXZSc0JlSXkwc3FLcHA4VTlZWDJ1Sy1kMmVXOW9KbDMzamZTRHpZTXlXYlpDd0RubkM1QUNtWkZEY2VNSWcydGNkSm9WX1pXR2l2bkU3NWZqM1NZdWlYY2tUUmln?oc=5",
+      "source": "조선일보",
+      "publishedAt": "2026-12-25T00:17:28+00:00",
+      "date": "2026-12-25T00:17:28+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "86b6ee19d4f4a10ec0dd",
+      "title": "코르티스, 지난해 데뷔 앨범도 장기 흥행…스포티파이 9억 스트리밍 - 스포츠월드",
+      "description": "코르티스, 지난해 데뷔 앨범도 장기 흥행…스포티파이 9억 스트리밍 스포츠월드",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9odjRSQ1pHMzZ3R1Y0QzcyQ3pxWnRPclhHaFM4NVNYUFlWLWhyYnZDTEJZTkZ2cHlzOFVqM3ZENlNNbzZlMWhTZWFaREt2NHlyYzVPR1o4LUgzTDRjcHhocXV3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9odjRSQ1pHMzZ3R1Y0QzcyQ3pxWnRPclhHaFM4NVNYUFlWLWhyYnZDTEJZTkZ2cHlzOFVqM3ZENlNNbzZlMWhTZWFaREt2NHlyYzVPR1o4LUgzTDRjcHhocXV3?oc=5",
+      "source": "스포츠월드",
+      "publishedAt": "2026-12-25T00:08:03+00:00",
+      "date": "2026-12-25T00:08:03+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "1b1a87d3f17ba36fa6b7",
+      "title": "[Official] CORTIS' \"COLOR OUTSIDE THE LINES\" Tops 900 Million Spotify Streams - 스타뉴스",
+      "description": "[Official] CORTIS' \"COLOR OUTSIDE THE LINES\" Tops 900 Million Spotify Streams 스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SWmdQT0JhdjRNWERBSEhVQ21Tc0FyT1htZ09CS0diQVZMWTcyMDhhaWlFNmRQTU9VOHRaaFpTaktOSk05Wk8yWllMU05tTU5TS2NCZ1hPNXpfWjBFeS1PdVk2VHd4bFdjbTVlV1lJd1ptYVdaX3hN?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SWmdQT0JhdjRNWERBSEhVQ21Tc0FyT1htZ09CS0diQVZMWTcyMDhhaWlFNmRQTU9VOHRaaFpTaktOSk05Wk8yWllMU05tTU5TS2NCZ1hPNXpfWjBFeS1PdVk2VHd4bFdjbTVlV1lJd1ptYVdaX3hN?oc=5",
+      "source": "스타뉴스",
+      "publishedAt": "2026-12-25T00:03:43+00:00",
+      "date": "2026-12-25T00:03:43+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "f675e94494dcb40b6e9e",
+      "title": "코르티스, 스포티파이 9억 스트리밍 돌파..전작·신보 쌍끌이 흥행 - OSEN",
+      "description": "코르티스, 스포티파이 9억 스트리밍 돌파..전작·신보 쌍끌이 흥행 OSEN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lbjBZdGNxcEY5ZDNOaWl2UXlleG5ZQXdLdlotU1hPcDZ5eHdnNmxELUxJcjBtZXZTbFR1dUZfdG93TE9HZk1WYTc1OXlad1Z6dFZEVA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lbjBZdGNxcEY5ZDNOaWl2UXlleG5ZQXdLdlotU1hPcDZ5eHdnNmxELUxJcjBtZXZTbFR1dUZfdG93TE9HZk1WYTc1OXlad1Z6dFZEVA?oc=5",
+      "source": "OSEN",
+      "publishedAt": "2026-12-25T00:00:00+00:00",
+      "date": "2026-12-25T00:00:00+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "3c09218fa31df73129a6",
+      "title": "コルティス、スポティファイ9億再生突破…前作・新作そろって好調 - 조선일보",
+      "description": "コルティス、スポティファイ9億再生突破…前作・新作そろって好調 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYk9GeUE3amV3MHQ1cGVBQUl4Wm5jSFpuMDlwdmx1a3h3d0VDdU9JX1lmaVRGVkhqYWRWRmlJQ2kxODBCaTZUMW9RR1pPNlJYUVE5anpWQ3JFQ25ub2h3VlNGZmEzYXBpR1p4c01WNGVvNGstUjlLUklkUktHVWZmMXNGNVdqQVk?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYk9GeUE3amV3MHQ1cGVBQUl4Wm5jSFpuMDlwdmx1a3h3d0VDdU9JX1lmaVRGVkhqYWRWRmlJQ2kxODBCaTZUMW9RR1pPNlJYUVE5anpWQ3JFQ25ub2h3VlNGZmEzYXBpR1p4c01WNGVvNGstUjlLUklkUktHVWZmMXNGNVdqQVk?oc=5",
+      "source": "조선일보",
+      "publishedAt": "2026-12-25T00:00:00+00:00",
+      "date": "2026-12-25T00:00:00+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "3f569869548a80b03200",
+      "title": "코르티스, 데뷔 앨범의 이유 있는 롱런…스포티파이 9억 스트리밍 돌파 - https://www.frame-less.co.kr/",
+      "description": "코르티스, 데뷔 앨범의 이유 있는 롱런…스포티파이 9억 스트리밍 돌파 https://www.frame-less.co.kr/",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42R0dQZzlZSG53Y1Z0cnNhYS00OTdDYlpEenVOWEpzSmlwRVlMaFVoZEhDY2R2RnFTS1J3ZklsQ2hMc0FEeVdjVlhmS2RwZXdYQWdmUmZwUXlIRFZ0Tk8zc3NqV2NKaWo2bko3bTJn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42R0dQZzlZSG53Y1Z0cnNhYS00OTdDYlpEenVOWEpzSmlwRVlMaFVoZEhDY2R2RnFTS1J3ZklsQ2hMc0FEeVdjVlhmS2RwZXdYQWdmUmZwUXlIRFZ0Tk8zc3NqV2NKaWo2bko3bTJn?oc=5",
+      "source": "https://www.frame-less.co.kr/",
+      "publishedAt": "2026-12-24T23:50:39+00:00",
+      "date": "2026-12-24T23:50:39+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "3c5370803ea063b9c724",
+      "title": "코르티스, 스포티파이 9억 스트리밍 돌파…’1년 3개월’ 지나 가파른 상승세 - MHN스포츠",
+      "description": "코르티스, 스포티파이 9억 스트리밍 돌파…’1년 3개월’ 지나 가파른 상승세 MHN스포츠",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16M0hJYVM2SE56WWhoVlhmdE9Yano5SVlMeERmRWE4cHNTNlA5M0h2VlRFMk1POEswbWlxY2FHOTU4MVpWT3VmQnNJZC1BMHpoS1JpTTVJRVpwck1mcEZhdng5UQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16M0hJYVM2SE56WWhoVlhmdE9Yano5SVlMeERmRWE4cHNTNlA5M0h2VlRFMk1POEswbWlxY2FHOTU4MVpWT3VmQnNJZC1BMHpoS1JpTTVJRVpwck1mcEZhdng5UQ?oc=5",
+      "source": "MHN스포츠",
+      "publishedAt": "2026-12-24T23:44:59+00:00",
+      "date": "2026-12-24T23:44:59+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "76663d904f0341dc2337",
+      "title": "코르티스 데뷔 앨범, 스포티파이 9억 스트리밍 - 톱스타뉴스",
+      "description": "코르티스 데뷔 앨범, 스포티파이 9억 스트리밍 톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1TDBqNDc4Sk1veHBYOFBJYl9yRGNYdHNGUXdlaHpuMmZEaXVZMHVsbEwyLXdrNEdwd2pHaW95RWQtV2t5MW1tdEk1QU5PUUNheFd1U01aUHYxS01VYUVSZnJySWhGU04zeVZlRU9TMTVrZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1TDBqNDc4Sk1veHBYOFBJYl9yRGNYdHNGUXdlaHpuMmZEaXVZMHVsbEwyLXdrNEdwd2pHaW95RWQtV2t5MW1tdEk1QU5PUUNheFd1U01aUHYxS01VYUVSZnJySWhGU04zeVZlRU9TMTVrZw?oc=5",
+      "source": "톱스타뉴스",
+      "publishedAt": "2026-12-24T23:42:44+00:00",
+      "date": "2026-12-24T23:42:44+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "bd67bd0d99c4ba6c25f8",
+      "title": "[공식] '괴물 신인' 코르티스, 데뷔 앨범도 스포티파이 9억 스트리밍 - 스타뉴스",
+      "description": "[공식] '괴물 신인' 코르티스, 데뷔 앨범도 스포티파이 9억 스트리밍 스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzVjkxRlZNeE4xMFJ2czlMTUFnU1FTRTMxNDJYS2o2M3BFbHZMMGNxR0ZPbDhuZVo4UFVZY2Q5MHpVeU1BVXJ2QTE3eGY3eUNvX3RjRFdMMUNGdl9EaUNrbFpBcm11aXNnWmpHMkFHMXpOWU0?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzVjkxRlZNeE4xMFJ2czlMTUFnU1FTRTMxNDJYS2o2M3BFbHZMMGNxR0ZPbDhuZVo4UFVZY2Q5MHpVeU1BVXJ2QTE3eGY3eUNvX3RjRFdMMUNGdl9EaUNrbFpBcm11aXNnWmpHMkFHMXpOWU0?oc=5",
+      "source": "스타뉴스",
+      "publishedAt": "2026-12-24T23:39:30+00:00",
+      "date": "2026-12-24T23:39:30+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "19b4cf21f4a23002b582",
+      "title": "코르티스, 데뷔 앨범 9억 스트리밍 - bnt뉴스",
+      "description": "코르티스, 데뷔 앨범 9억 스트리밍 bnt뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QQjVxSmVUdWNMaENVaUM1bTJuLUNCdmVwcVdXcjZmM29PbHdYbmJtbGxIU19tNDNieWFvaUxzU2dpTlJRNmE0eE5EVkpXeFJQdFhfUklSMjNZdnFkLUZfSW5EdlQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QQjVxSmVUdWNMaENVaUM1bTJuLUNCdmVwcVdXcjZmM29PbHdYbmJtbGxIU19tNDNieWFvaUxzU2dpTlJRNmE0eE5EVkpXeFJQdFhfUklSMjNZdnFkLUZfSW5EdlQ?oc=5",
+      "source": "bnt뉴스",
+      "publishedAt": "2026-12-24T23:37:50+00:00",
+      "date": "2026-12-24T23:37:50+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "6acaf138af61bae493c4",
+      "title": "코르티스, 데뷔 앨범 스포티파이 9억 스트리밍 돌파...퀄리티 스타트 - 싱글리스트",
+      "description": "코르티스, 데뷔 앨범 스포티파이 9억 스트리밍 돌파...퀄리티 스타트 싱글리스트",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oNjM1SUg4M1dTVTdhdS1iUkk2Qi13Sm02V204ODYwV1N4YW5xa2FPeVJzUF9FM1ZFdDZ6eEI4SGE0NGFJSWt5U1NvWFdxaVFKWHJ5RWN3QzlvUi0wdHNQT3dINGN2dw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oNjM1SUg4M1dTVTdhdS1iUkk2Qi13Sm02V204ODYwV1N4YW5xa2FPeVJzUF9FM1ZFdDZ6eEI4SGE0NGFJSWt5U1NvWFdxaVFKWHJ5RWN3QzlvUi0wdHNQT3dINGN2dw?oc=5",
+      "source": "싱글리스트",
+      "publishedAt": "2026-12-24T23:35:49+00:00",
+      "date": "2026-12-24T23:35:49+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "89e1f89c1d789bbfacea",
+      "title": "코르티스, 데뷔 앨범 스포티파이 9억 스트리밍 돌파… 식지 않는 장기 흥행 - 뉴스버즈",
+      "description": "코르티스, 데뷔 앨범 스포티파이 9억 스트리밍 돌파… 식지 않는 장기 흥행 뉴스버즈",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pYU1vYXZxMVhpT0Q2ek5ENW5nSXFmcmdBaXFhN0pveGMxdld4RXdKUXVwNmJVNjU5SmxZM2FKTEhaT2VsTTNRX3JqcElpVkRjVmdmaVpjR1J2V2RJbTU3c0h1SHQxOTA1SHR6SA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pYU1vYXZxMVhpT0Q2ek5ENW5nSXFmcmdBaXFhN0pveGMxdld4RXdKUXVwNmJVNjU5SmxZM2FKTEhaT2VsTTNRX3JqcElpVkRjVmdmaVpjR1J2V2RJbTU3c0h1SHQxOTA1SHR6SA?oc=5",
+      "source": "뉴스버즈",
+      "publishedAt": "2026-12-24T23:35:20+00:00",
+      "date": "2026-12-24T23:35:20+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "e900b671e0fe8e0643b7",
+      "title": "코르티스, 데뷔 2년 차에 해외 평단 사로잡았다 - 스포츠경향",
+      "description": "코르티스, 데뷔 2년 차에 해외 평단 사로잡았다 스포츠경향",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfZFhTRXRlcWk0VmlSNzdVcVpxUW11MzZnMDJDZ0F1Ump4bEVJX25IVXUyN2hWYXBXQm5uN2dvcHZSaGVjeWVmUU4zbW9ESWlsWmNqSjlid1RpSDFoZHfSAWNBVV95cUxPNFB4dHR5bGcxVEJhUktGaFR1bnRoNjh5NmRJaGgyLTh2Znlkek1EQTlHaUxXcnFuMkd5QjVlc0QxTTdBemlZODFURURyZXpJblNKTDRrT3dyS3pWMVp6VUhsZnc?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfZFhTRXRlcWk0VmlSNzdVcVpxUW11MzZnMDJDZ0F1Ump4bEVJX25IVXUyN2hWYXBXQm5uN2dvcHZSaGVjeWVmUU4zbW9ESWlsWmNqSjlid1RpSDFoZHfSAWNBVV95cUxPNFB4dHR5bGcxVEJhUktGaFR1bnRoNjh5NmRJaGgyLTh2Znlkek1EQTlHaUxXcnFuMkd5QjVlc0QxTTdBemlZODFURURyZXpJblNKTDRrT3dyS3pWMVp6VUhsZnc?oc=5",
+      "source": "스포츠경향",
+      "publishedAt": "2026-12-24T22:22:00+00:00",
+      "date": "2026-12-24T22:22:00+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
     {
       "id": "adc5ca5f69222e8af0db",
       "title": "위버스 코르티스 이미지 - CORTIS home alone: 24k co - Weverse",
@@ -201,7 +831,7 @@
     {
       "id": "bf78d1b43a3489cc859d",
       "title": "코르티스, 해외 평단 사로잡았다…‘REDRED’ 3개 매체 ‘톱 10’ - 매일경제",
-      "description": "코르티스, 해외 평단 사로잡았다…‘REDRED’ 3개 매체 ‘톱 10’ 매일경제 '데뷔 2년차' 코르티스, 해외 평단 사로잡았다..'REDREDE' 3개 매체 '톱 10' 조선일보 확신의 대세..코르티스, 데뷔 1년 4개월만 해외 평단 접수 머니투데이 코르티스 ‘GREENGREEN’, 美 ‘빌보드 200’ 재진입 뉴스타운 코르티스 '그린그린' 발매 7개월째 美 '빌보드 200' 재진입 뉴스1 코르티스, 2년차 '영크크'의 저력…해외 평단 'REDRED' 주목 비즈엔터 코르티스, 글로벌 평단 주목…'레드레드', 올해의 K팝 톱10 디스패치 코르티스 ‘REDRED’, NME·롤링스톤 인디아·할리우드 리포터 연말결산 톱10 ",
+      "description": "코르티스, 해외 평단 사로잡았다…‘REDRED’ 3개 매체 ‘톱 10’ 매일경제",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nUGdvUGUtVl9fcWFadjR3dURMcXZFc3MwQWVXTzRVbXBIRnpDNUxWQ0VCVjJacEgzOXhYVGY5Rkt5MzVKR3JmeHhTLXBnbm0tcUxF?oc=5",
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nUGdvUGUtVl9fcWFadjR3dURMcXZFc3MwQWVXTzRVbXBIRnpDNUxWQ0VCVjJacEgzOXhYVGY5Rkt5MzVKR3JmeHhTLXBnbm0tcUxF?oc=5",
       "source": "매일경제",
@@ -570,636 +1200,6 @@
       "member": "GROUP",
       "members": [
         "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "b2292a707d6774abd4b3",
-      "title": "코르티스 건호, 방탄소년단 ‘상남자’ 재해석…소년미와 강렬함 사이 [연말 결선] - CBC뉴스",
-      "description": "코르티스 건호, 방탄소년단 ‘상남자’ 재해석…소년미와 강렬함 사이 [연말 결선] CBC뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtRjJQN2dabWtETDZYTDkxTWNsdGRyZGNoR0ZvejBoZmNoQmFST05JcDBvRjVJY29IQ081VjM3VDEtVkVnY0Z0SWh3bGttUnhZVnFLa3NWVUFCUlRFNHBQTlIwamVFdkdV?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBtRjJQN2dabWtETDZYTDkxTWNsdGRyZGNoR0ZvejBoZmNoQmFST05JcDBvRjVJY29IQ081VjM3VDEtVkVnY0Z0SWh3bGttUnhZVnFLa3NWVUFCUlRFNHBQTlIwamVFdkdV?oc=5",
-      "source": "CBC뉴스",
-      "publishedAt": "2026-12-23T09:30:44+00:00",
-      "date": "2026-12-23T09:30:44+00:00",
-      "member": "KEONHO",
-      "members": [
-        "KEONHO"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "9a5bd5174c6cae4a5865",
-      "title": "CORTIS' GREENGREEN Reenters U.S. Billboard 200 Seven Months After Its Release - 뉴스1",
-      "description": "CORTIS' GREENGREEN Reenters U.S. Billboard 200 Seven Months After Its Release 뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MdUVmZFBZOXRzb2d4Z3FsQzZZMG01aUh6ZHUyUFR0clVJVF9GYTV2WU5qMHRxSjhlNUZId0tzQjJkeDdVcFhIdXRJSENjdzRQZXRFazM3UVc1dGpI?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MdUVmZFBZOXRzb2d4Z3FsQzZZMG01aUh6ZHUyUFR0clVJVF9GYTV2WU5qMHRxSjhlNUZId0tzQjJkeDdVcFhIdXRJSENjdzRQZXRFazM3UVc1dGpI?oc=5",
-      "source": "뉴스1",
-      "publishedAt": "2026-12-23T09:04:01+00:00",
-      "date": "2026-12-23T09:04:01+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "c897c4e2eafde73c4494",
-      "title": "CORTIS' Seonghyeon to Limit Performances After Knee Injury Ahead of Year-End Shows - International Business Times, Singapore Edition",
-      "description": "CORTIS' Seonghyeon to Limit Performances After Knee Injury Ahead of Year-End Shows International Business Times, Singapore Edition",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSGx2eFU0MXNEdlE5R1hkYS1nX2hNS2IxQVVwcXlVVFU5LXVEY2duYUxCRWxzU2I0cV9EM0c3cC1VX0wzWWszTnVTV0c3WVBrcGduY2ZKRzFDaVlVaEQyWG1ZWkFtNm9yMzhPSWdBZnlGdTBUWUJ2eWJhXzFYalRLa0JzZV9zRFNrTmc1SHoySjlXT19EVVpKenNEYUYtUlI2SVBHSkk4OWNUNzZqVmotTmIwQXdXblNBSjMtTF8xWQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSGx2eFU0MXNEdlE5R1hkYS1nX2hNS2IxQVVwcXlVVFU5LXVEY2duYUxCRWxzU2I0cV9EM0c3cC1VX0wzWWszTnVTV0c3WVBrcGduY2ZKRzFDaVlVaEQyWG1ZWkFtNm9yMzhPSWdBZnlGdTBUWUJ2eWJhXzFYalRLa0JzZV9zRFNrTmc1SHoySjlXT19EVVpKenNEYUYtUlI2SVBHSkk4OWNUNzZqVmotTmIwQXdXblNBSjMtTF8xWQ?oc=5",
-      "source": "International Business Times, Singapore Edition",
-      "publishedAt": "2026-12-23T08:04:01+00:00",
-      "date": "2026-12-23T08:04:01+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "b82270f931826e390afb",
-      "title": "코르티스부터 롱샷까지, 요즘 남자 아이돌이 힙합에 빠진 이유 - 하퍼스 바자 코리아",
-      "description": "코르티스부터 롱샷까지, 요즘 남자 아이돌이 힙합에 빠진 이유 하퍼스 바자 코리아",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OTkxZeldITWxxS29UaGdPdDBTVk9uRXFYck5MelpNMzk5R1NSc1J5YWRkaS10YVlMWE9xR21oNlhLWmZaMEVDdVUyMVlMc2hQQ1FCbHE3Yk02eEE?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OTkxZeldITWxxS29UaGdPdDBTVk9uRXFYck5MelpNMzk5R1NSc1J5YWRkaS10YVlMWE9xR21oNlhLWmZaMEVDdVUyMVlMc2hQQ1FCbHE3Yk02eEE?oc=5",
-      "source": "하퍼스 바자 코리아",
-      "publishedAt": "2026-12-23T06:58:19+00:00",
-      "date": "2026-12-23T06:58:19+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "ecd7c73f54e7d0b85103",
-      "title": "코르티스, '팬앤스타 X 아이돌챔프' 이달의 뉴스타 2개월 연속 1위 - 더팩트",
-      "description": "코르티스, '팬앤스타 X 아이돌챔프' 이달의 뉴스타 2개월 연속 1위 더팩트",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OdnBRcGg5SGRYaEJDcUg4QXo0b3p5LVNfMFExTmFraXc5bi1pZGN5MjFPTndNQkEzT2wwZ3dnbWljTV9Pd0tPZVFSNkxoOHpxaDNxcTJwa0FSd3VScHMzZjJ0TQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OdnBRcGg5SGRYaEJDcUg4QXo0b3p5LVNfMFExTmFraXc5bi1pZGN5MjFPTndNQkEzT2wwZ3dnbWljTV9Pd0tPZVFSNkxoOHpxaDNxcTJwa0FSd3VScHMzZjJ0TQ?oc=5",
-      "source": "더팩트",
-      "publishedAt": "2026-12-23T06:43:01+00:00",
-      "date": "2026-12-23T06:43:01+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "c2c1ca34fe7f7526346d",
-      "title": "코르티스, 'GREENGREEN' 빌보드 200 재입성…22주 연속 차트 기록 경신 - EPN엔피나우",
-      "description": "코르티스, 'GREENGREEN' 빌보드 200 재입성…22주 연속 차트 기록 경신 EPN엔피나우",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnaHpIalRPQ3ZmMFNYUGF2RVhFVzhuTkRmbXZSZHVrckNfaElqTWFSclRFYzNUaXFnbmNiNDJQT2k5Z2E2SEVwU0NCR1RYMXo0VkJJMDR6MVExaUpYQXJLTFRCSm9rdkNP0gFsQVVfeXFMTUtWWWJPc3ItNHhhMmVKM1VVQ2JWd0ZnQklIajh5OGdkVzhTSWZoQ25Ra24zLUprUmFaLWhOS0lIV1cyMTFiX2hkdExCQTZZT1Fac2dtME9vM2NzRGVIV05SS0ZvZkVvYjQwZVY2?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnaHpIalRPQ3ZmMFNYUGF2RVhFVzhuTkRmbXZSZHVrckNfaElqTWFSclRFYzNUaXFnbmNiNDJQT2k5Z2E2SEVwU0NCR1RYMXo0VkJJMDR6MVExaUpYQXJLTFRCSm9rdkNP0gFsQVVfeXFMTUtWWWJPc3ItNHhhMmVKM1VVQ2JWd0ZnQklIajh5OGdkVzhTSWZoQ25Ra24zLUprUmFaLWhOS0lIV1cyMTFiX2hkdExCQTZZT1Fac2dtME9vM2NzRGVIV05SS0ZvZkVvYjQwZVY2?oc=5",
-      "source": "EPN엔피나우",
-      "publishedAt": "2026-12-23T06:14:54+00:00",
-      "date": "2026-12-23T06:14:54+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "8fd853423c2cc53dade9",
-      "title": "코르티스 ‘GREENGREEN’, 빌보드 200 재진입…통산 22주 차트인 - https://www.ppss.kr/",
-      "description": "코르티스 ‘GREENGREEN’, 빌보드 200 재진입…통산 22주 차트인 https://www.ppss.kr/",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iTUJodjBRUVJFMWdDbkZKTEdScXBzdzRZei1velJyNnJKdHFSYThHczlaOU1IZTZ5dmZfNUZtU0M4WG42Qi01OUFaRlcxOTNGZWxkTnFzX0F6UV93cC1hU2dsNHI?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iTUJodjBRUVJFMWdDbkZKTEdScXBzdzRZei1velJyNnJKdHFSYThHczlaOU1IZTZ5dmZfNUZtU0M4WG42Qi01OUFaRlcxOTNGZWxkTnFzX0F6UV93cC1hU2dsNHI?oc=5",
-      "source": "https://www.ppss.kr/",
-      "publishedAt": "2026-12-23T05:51:54+00:00",
-      "date": "2026-12-23T05:51:54+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "38d4432613cd71fb5ee1",
-      "title": "방탄소년단·TXT·캣츠아이·코르티스, 캐럴 뚫고 美 빌보드 강세 - 뉴스컬처",
-      "description": "방탄소년단·TXT·캣츠아이·코르티스, 캐럴 뚫고 美 빌보드 강세 뉴스컬처",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tczlSVm5PaXlYdG10SENVX0hsMmdIUWJBLWN3SlM0RGl0RVNpa2tIYWQ1MGdycjVfNVFLY0t4U0xLWkpmY09LM25TdmxHZmVyV2tJcVdtWnNQa2pHekh2UkRzemV2UQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tczlSVm5PaXlYdG10SENVX0hsMmdIUWJBLWN3SlM0RGl0RVNpa2tIYWQ1MGdycjVfNVFLY0t4U0xLWkpmY09LM25TdmxHZmVyV2tJcVdtWnNQa2pHekh2UkRzemV2UQ?oc=5",
-      "source": "뉴스컬처",
-      "publishedAt": "2026-12-23T04:36:04+00:00",
-      "date": "2026-12-23T04:36:04+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "e9d91dc156421c767c8a",
-      "title": "Member Cortis suffers knee injury, group has to adjust year-end performance schedule - Laodong.vn",
-      "description": "Member Cortis suffers knee injury, group has to adjust year-end performance schedule Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN2lYS0M3aEZfT3ZwcEx1YVlXUjktQ2hMeGl5YnRxeDVWdS1COXJwWGw1ODcyNk9YWGZNUHQ4LU9TVVJld2RUYXVLWmkzZUs1VDRUcG93a2wxS0FzY2kySFB1dUZsLVlPMGFmR3o0SEhlY2NrU2tuSE1pRmhJck5SN3dxckNJNWd6RHZHNnZIQXBBaFk4NW83ZExhZFhHQ1FMU0RNbmMzWXgtLXVnYUwzSUZGOHdYcE1HWXU5el9pSHVGUWM?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPN2lYS0M3aEZfT3ZwcEx1YVlXUjktQ2hMeGl5YnRxeDVWdS1COXJwWGw1ODcyNk9YWGZNUHQ4LU9TVVJld2RUYXVLWmkzZUs1VDRUcG93a2wxS0FzY2kySFB1dUZsLVlPMGFmR3o0SEhlY2NrU2tuSE1pRmhJck5SN3dxckNJNWd6RHZHNnZIQXBBaFk4NW83ZExhZFhHQ1FMU0RNbmMzWXgtLXVnYUwzSUZGOHdYcE1HWXU5el9pSHVGUWM?oc=5",
-      "source": "Laodong.vn",
-      "publishedAt": "2026-12-23T04:13:20+00:00",
-      "date": "2026-12-23T04:13:20+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "74710f447c7c69c1e4b4",
-      "title": "Cortis’ Seonghyeon suffers knee injury - The Korea Herald",
-      "description": "Cortis’ Seonghyeon suffers knee injury The Korea Herald",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XTkl6c0lJRkRlWDNGUFU5bUdIN0E3UjVLeTRwT3g2WDBxQ2tFMmZudXBkOEFzeGI4T3l0d252d0JvSldVMVhScW81WjZ0WHBhU1ktRnRWOA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XTkl6c0lJRkRlWDNGUFU5bUdIN0E3UjVLeTRwT3g2WDBxQ2tFMmZudXBkOEFzeGI4T3l0d252d0JvSldVMVhScW81WjZ0WHBhU1ktRnRWOA?oc=5",
-      "source": "The Korea Herald",
-      "publishedAt": "2026-12-23T01:31:41+00:00",
-      "date": "2026-12-23T01:31:41+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "6ab8b45810c407967664",
-      "title": "코르티스, 美 ‘빌보드 200’ 재진입..발매 7개월에도 통산 22주 차트인 - 브레이크뉴스",
-      "description": "코르티스, 美 ‘빌보드 200’ 재진입..발매 7개월에도 통산 22주 차트인 브레이크뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE80SG9mamRoWGVvY0xWUWIwRVpENkpicVhMcHdwTGwzUV94NDE1clpfODZBNzN5NFBkek56ZmZ0RWVlQQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE80SG9mamRoWGVvY0xWUWIwRVpENkpicVhMcHdwTGwzUV94NDE1clpfODZBNzN5NFBkek56ZmZ0RWVlQQ?oc=5",
-      "source": "브레이크뉴스",
-      "publishedAt": "2026-12-23T01:11:00+00:00",
-      "date": "2026-12-23T01:11:00+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "7095b743164014a76027",
-      "title": "코르티스 ‘그린그린’ 발매 7개월째 美 ‘빌보드 200’ 재진입 - 동아일보",
-      "description": "코르티스 ‘그린그린’ 발매 7개월째 美 ‘빌보드 200’ 재진입 동아일보",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xZUNFaTlxZ0d0UnpMc0g2R1d5amdqa1JBdnBlT0hMbFRRUHZfZmNaM0VXc1NqbmpqVEpsZGgtbE5fZ0JWcF9fTzktbzk5dEVVaUVXa0JHVUM4Q2ZXVUFRTGtDazl3MThrNUpONTBQVHdlZDlRLVozRVVUQThGUdIBZkFVX3lxTE5GQ2hZdTVfYXpleHJmaWVWb2ZSOU8xNHFlN3p5V3Z5TkxkMlZLN1ZaZms1MkVnZlZPWHphakdKSnpoUGFrdTlkbEVJWjRuclF3VUpzUUNCWEh1MGR6RGRTWHlfM283UQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1xZUNFaTlxZ0d0UnpMc0g2R1d5amdqa1JBdnBlT0hMbFRRUHZfZmNaM0VXc1NqbmpqVEpsZGgtbE5fZ0JWcF9fTzktbzk5dEVVaUVXa0JHVUM4Q2ZXVUFRTGtDazl3MThrNUpONTBQVHdlZDlRLVozRVVUQThGUdIBZkFVX3lxTE5GQ2hZdTVfYXpleHJmaWVWb2ZSOU8xNHFlN3p5V3Z5TkxkMlZLN1ZaZms1MkVnZlZPWHphakdKSnpoUGFrdTlkbEVJWjRuclF3VUpzUUNCWEh1MGR6RGRTWHlfM283UQ?oc=5",
-      "source": "동아일보",
-      "publishedAt": "2026-12-23T00:59:54+00:00",
-      "date": "2026-12-23T00:59:54+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "a10974e55b68284ee487",
-      "title": "CORTIS's GREENGREEN Re-enters Billboard 200 After 7 Months - 조선일보",
-      "description": "CORTIS's GREENGREEN Re-enters Billboard 200 After 7 Months 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLW1xSFF6ZEw0VkV1Z0lRLTVzUTF4XzJBUU9OS2JJQzBIejBEMHdHZ2sxbl9YUzRBNU5TamU3OWFoYlRJOU14YTVPMXhXUWJYR3YtSU1iTlhzX0Vic0E0UFJFS0lzVGlEOVJBMGVqZ1drNFFnUzcxMnhwOVhaS2FmVzdKY2haZlplYW5LNUdR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQLW1xSFF6ZEw0VkV1Z0lRLTVzUTF4XzJBUU9OS2JJQzBIejBEMHdHZ2sxbl9YUzRBNU5TamU3OWFoYlRJOU14YTVPMXhXUWJYR3YtSU1iTlhzX0Vic0E0UFJFS0lzVGlEOVJBMGVqZ1drNFFnUzcxMnhwOVhaS2FmVzdKY2haZlplYW5LNUdR?oc=5",
-      "source": "조선일보",
-      "publishedAt": "2026-12-23T00:55:09+00:00",
-      "date": "2026-12-23T00:55:09+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "bc28cddc330053c5c62f",
-      "title": "코르티스 '그린그린', 美 '빌보드 200' 재진입…177위 랭크 - 뉴스핌",
-      "description": "코르티스 '그린그린', 美 '빌보드 200' 재진입…177위 랭크 뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QTEtNcWpiUXhlcklJTVlWV0RBOUF2M0lmYy1QOFV2Y3RfYjBZZnptUlJGQ3B0OXgyaERWQnVsMVAxcG96RmV2aTlwcnNGMHVNTVd4Wk1qaXc2QThF?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9QTEtNcWpiUXhlcklJTVlWV0RBOUF2M0lmYy1QOFV2Y3RfYjBZZnptUlJGQ3B0OXgyaERWQnVsMVAxcG96RmV2aTlwcnNGMHVNTVd4Wk1qaXc2QThF?oc=5",
-      "source": "뉴스핌",
-      "publishedAt": "2026-12-23T00:50:00+00:00",
-      "date": "2026-12-23T00:50:00+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "b55ad750482761fa4e93",
-      "title": "코르티스, 'GREENGREEN' 발매 7개월 지났는데 美 '빌보드 200' 재진입 - OSEN",
-      "description": "코르티스, 'GREENGREEN' 발매 7개월 지났는데 美 '빌보드 200' 재진입 OSEN",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjQUxLNVhpYzRRV0MtQnV0SWJOeTJFVzhpLTlkYmwwQlRkUnEwNDZxVmsyWGgxYkpXQm9jMERBeDZjNWRMSW4tRUNuSXNrT2NnakVvcg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBjQUxLNVhpYzRRV0MtQnV0SWJOeTJFVzhpLTlkYmwwQlRkUnEwNDZxVmsyWGgxYkpXQm9jMERBeDZjNWRMSW4tRUNuSXNrT2NnakVvcg?oc=5",
-      "source": "OSEN",
-      "publishedAt": "2026-12-23T00:40:00+00:00",
-      "date": "2026-12-23T00:40:00+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "42e43ba0ab99a86d3ad6",
-      "title": "CORTIS' \"GREENGREEN\" Returns to Billboard 200 for 22nd Week - 스타뉴스",
-      "description": "CORTIS' \"GREENGREEN\" Returns to Billboard 200 for 22nd Week 스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50RTZqNEE3QzRkbkdFVW0xT3oyUUk2VU9rSVBFS2FzSnFXNXBJMXZ6YlRwYXFpWUdWNldvWkhzVkd5MjZsMDRhMTNaVTBpNDhETTVlaFZXS1ZjeUhyXzE3OVBLYWxHd015WnVXaXBCNTY4ZFpzTklNdw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50RTZqNEE3QzRkbkdFVW0xT3oyUUk2VU9rSVBFS2FzSnFXNXBJMXZ6YlRwYXFpWUdWNldvWkhzVkd5MjZsMDRhMTNaVTBpNDhETTVlaFZXS1ZjeUhyXzE3OVBLYWxHd015WnVXaXBCNTY4ZFpzTklNdw?oc=5",
-      "source": "스타뉴스",
-      "publishedAt": "2026-12-23T00:27:14+00:00",
-      "date": "2026-12-23T00:27:14+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "f9132636c882769de88c",
-      "title": "CORTISのSEONGHYEONが膝を負傷…25日の年末ステージは振り付けなしで出演 - 씨네플레이",
-      "description": "CORTISのSEONGHYEONが膝を負傷…25日の年末ステージは振り付けなしで出演 씨네플레이",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4a2MxXzliNl9sM2I4alNsMF84YmJ6amlzM1J1dnMxQWszSEh1bWtabjVLM0xyWU9PTjA4T1VUM1BVZV94cE1RdVlvNzBQcm9FOW1OemdzVWdIVHc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4a2MxXzliNl9sM2I4alNsMF84YmJ6amlzM1J1dnMxQWszSEh1bWtabjVLM0xyWU9PTjA4T1VUM1BVZV94cE1RdVlvNzBQcm9FOW1OemdzVWdIVHc?oc=5",
-      "source": "씨네플레이",
-      "publishedAt": "2026-12-23T00:16:06+00:00",
-      "date": "2026-12-23T00:16:06+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "cff8b81bc1cb768bcb6d",
-      "title": "CORTIS’ SEONGHYEON Injures Knee, to Perform Without Choreography at Year-End Shows - 씨네플레이",
-      "description": "CORTIS’ SEONGHYEON Injures Knee, to Perform Without Choreography at Year-End Shows 씨네플레이",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KVFVRdjIyZTEtX1FMZFAtNW4wdHJldTNfSVc1dDNmelItNy15NVViUDE0QUtpM3ZpWk9QZFYzcTdDTElmQUxzVTJxaXFNSDZmeHhwRUxJVlFTQTA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KVFVRdjIyZTEtX1FMZFAtNW4wdHJldTNfSVc1dDNmelItNy15NVViUDE0QUtpM3ZpWk9QZFYzcTdDTElmQUxzVTJxaXFNSDZmeHhwRUxJVlFTQTA?oc=5",
-      "source": "씨네플레이",
-      "publishedAt": "2026-12-23T00:16:06+00:00",
-      "date": "2026-12-23T00:16:06+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "decb11a30c93550f2608",
-      "title": "코르티스 성현 무릎 부상…25일 안무 없이 연말 무대 선다 - 씨네플레이",
-      "description": "코르티스 성현 무릎 부상…25일 안무 없이 연말 무대 선다 씨네플레이",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPNWlsYkIzTWxXOXNORl9TZEtGTkF3TmdaNnlvLUt4TVpxNE1zVHZLeTcyUkJUTlZRa01RN1RrY09NbmowbjMwQ0NDMHBlcHpXeE5pbHo3ajdtY1k?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPNWlsYkIzTWxXOXNORl9TZEtGTkF3TmdaNnlvLUt4TVpxNE1zVHZLeTcyUkJUTlZRa01RN1RrY09NbmowbjMwQ0NDMHBlcHpXeE5pbHo3ajdtY1k?oc=5",
-      "source": "씨네플레이",
-      "publishedAt": "2026-12-23T00:16:06+00:00",
-      "date": "2026-12-23T00:16:06+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "69814a9e5bc1701d2cda",
-      "title": "코르티스, 캐럴 인기도 뚫었다..美 '빌보드 200' 재진입 - 스타뉴스",
-      "description": "코르티스, 캐럴 인기도 뚫었다..美 '빌보드 200' 재진입 스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zZ1VfXzJNdzVqUkFiRkEtQ1FFVHZNdEJ3YWlZTFVlVVg5d1dvNlJrY0JjS290ZFFkaEZZMmJZX2FZQjRJOUc5M0lSaEIzdGY5a3lsTndmLUtwd0VaQ29rZXZUUlczbGpkQmpkSG44NTV1UWxK?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zZ1VfXzJNdzVqUkFiRkEtQ1FFVHZNdEJ3YWlZTFVlVVg5d1dvNlJrY0JjS290ZFFkaEZZMmJZX2FZQjRJOUc5M0lSaEIzdGY5a3lsTndmLUtwd0VaQ29rZXZUUlczbGpkQmpkSG44NTV1UWxK?oc=5",
-      "source": "스타뉴스",
-      "publishedAt": "2026-12-23T00:00:24+00:00",
-      "date": "2026-12-23T00:00:24+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "699b25b6ae282c65b167",
-      "title": "코르티스 `그린그린, 美 `빌보드 200` 재진입…통산 22주 차트인 - 마이데일리",
-      "description": "코르티스 `그린그린, 美 `빌보드 200` 재진입…통산 22주 차트인 마이데일리",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05SWVNWUlwSV8tdkUzSklacUFzRktBbHMzQXpydXF1R19WS1JuTTk1Y1NmME41WGlqZ3pLbGxKTklTb21tTDlfeDIyWmVtWWhWQVNVVnhOdnNFQm1OdENULQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05SWVNWUlwSV8tdkUzSklacUFzRktBbHMzQXpydXF1R19WS1JuTTk1Y1NmME41WGlqZ3pLbGxKTklTb21tTDlfeDIyWmVtWWhWQVNVVnhOdnNFQm1OdENULQ?oc=5",
-      "source": "마이데일리",
-      "publishedAt": "2026-12-22T23:54:32+00:00",
-      "date": "2026-12-22T23:54:32+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "fc949d411b944b4642db",
-      "title": "사라졌다 또 돌아왔다···코르티스의 빌보드 - 스포츠경향",
-      "description": "사라졌다 또 돌아왔다···코르티스의 빌보드 스포츠경향",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZMjBsdnlrT09OYUR5SDNOa0VTOTZqQ3gtN2d5NUpmU1pkZUw1WDVDOUhQbTBFS3dXUEpQRnY1TFpianBUcDVqVEQ3azZMV04zdEh4YmpFVzd0YnM5VGfSAWNBVV95cUxNaERSU3RxWHZobDZmNjZFSzlPMXFqeWsyRGZzM2lFSG1ZTGhPcG1hRzFPU3RqNWJJQ1NKcS1MMzhfWU1QZVhWTjB2aGpRcnNhMF9xWHpsMkE4QlBFTG1vRW5pUDA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZMjBsdnlrT09OYUR5SDNOa0VTOTZqQ3gtN2d5NUpmU1pkZUw1WDVDOUhQbTBFS3dXUEpQRnY1TFpianBUcDVqVEQ3azZMV04zdEh4YmpFVzd0YnM5VGfSAWNBVV95cUxNaERSU3RxWHZobDZmNjZFSzlPMXFqeWsyRGZzM2lFSG1ZTGhPcG1hRzFPU3RqNWJJQ1NKcS1MMzhfWU1QZVhWTjB2aGpRcnNhMF9xWHpsMkE4QlBFTG1vRW5pUDA?oc=5",
-      "source": "스포츠경향",
-      "publishedAt": "2026-12-22T23:52:00+00:00",
-      "date": "2026-12-22T23:52:00+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "6b88e4d1cb99284f4f16",
-      "title": "코르티스 ‘GREENGREEN’ 빌보드 200 재진입 - 톱스타뉴스",
-      "description": "코르티스 ‘GREENGREEN’ 빌보드 200 재진입 톱스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wNU9ZRFhqQWt6ZHFTZWx3RHA3dW83c3laeUYtemdzNy00a2Fqa2trNHdDOE5OdmFTWTFPNDMxbXBZbXJLSTc2OHBmMk45UktLbUtBTUN6RURnSnh6TDNYZGJld0dNM0NFQzhSVHE1bnBaZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wNU9ZRFhqQWt6ZHFTZWx3RHA3dW83c3laeUYtemdzNy00a2Fqa2trNHdDOE5OdmFTWTFPNDMxbXBZbXJLSTc2OHBmMk45UktLbUtBTUN6RURnSnh6TDNYZGJld0dNM0NFQzhSVHE1bnBaZw?oc=5",
-      "source": "톱스타뉴스",
-      "publishedAt": "2026-12-22T23:41:09+00:00",
-      "date": "2026-12-22T23:41:09+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "22e0437c7ed47aa55f24",
-      "title": "코르티스, ‘빌보드 200’ 177위 재진입…합산 판매량 500만 장 돌파 - MHN스포츠",
-      "description": "코르티스, ‘빌보드 200’ 177위 재진입…합산 판매량 500만 장 돌파 MHN스포츠",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54M01wYkhyN2VOYkxsR2hPUkFJQUk2NVJhNE56TVRtQ1phdWh0Rm1tSnNDdmpUWGM2bE03MjVkRlhSMHZtWmZNZ3hLNUxYOU8weGRPdlRiVS1HbEY0UnNOdk1JRQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54M01wYkhyN2VOYkxsR2hPUkFJQUk2NVJhNE56TVRtQ1phdWh0Rm1tSnNDdmpUWGM2bE03MjVkRlhSMHZtWmZNZ3hLNUxYOU8weGRPdlRiVS1HbEY0UnNOdk1JRQ?oc=5",
-      "source": "MHN스포츠",
-      "publishedAt": "2026-12-22T23:41:06+00:00",
-      "date": "2026-12-22T23:41:06+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "e86d924a0a86383dbafd",
-      "title": "코르티스, 美 ‘빌보드 200’ 재진입…‘GREENGREEN’ 통산 22주 차트인 - 싱글리스트",
-      "description": "코르티스, 美 ‘빌보드 200’ 재진입…‘GREENGREEN’ 통산 22주 차트인 싱글리스트",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54YjhPN2hBRlYtZmhhYUFkOFdYOE11Z2lPV1RqRWIzTFJhWG1hQl95QnpTUUY1bnFPa1lDSGlVd3dwZThVaHY4UjRYWDlaU09hajRUWldqZ1ZXLWx3bmhpVFRTaXZydw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54YjhPN2hBRlYtZmhhYUFkOFdYOE11Z2lPV1RqRWIzTFJhWG1hQl95QnpTUUY1bnFPa1lDSGlVd3dwZThVaHY4UjRYWDlaU09hajRUWldqZ1ZXLWx3bmhpVFRTaXZydw?oc=5",
-      "source": "싱글리스트",
-      "publishedAt": "2026-12-22T23:35:19+00:00",
-      "date": "2026-12-22T23:35:19+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "059b6e06e1590f6d73f5",
-      "title": "코르티스, 빌보드 200 재진입 - bnt뉴스",
-      "description": "코르티스, 빌보드 200 재진입 bnt뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JWVhGRHl3Z2sxd3ZrYlhuWmVqMkgxOWM4MHZXZGZ6bGx1OFZQYkt5UHJkTzBtTktSUGFVT3M2S2l1bjNKaDR0QURQREFZVXIxWm9wVDByeXZqYzNxYy1PbmZndmo?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JWVhGRHl3Z2sxd3ZrYlhuWmVqMkgxOWM4MHZXZGZ6bGx1OFZQYkt5UHJkTzBtTktSUGFVT3M2S2l1bjNKaDR0QURQREFZVXIxWm9wVDByeXZqYzNxYy1PbmZndmo?oc=5",
-      "source": "bnt뉴스",
-      "publishedAt": "2026-12-22T23:32:37+00:00",
-      "date": "2026-12-22T23:32:37+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "fcb06e99cdc84f4cfb19",
-      "title": "코르티스 성현, 무릎 인대 손상에도 연말 무대 참여…퍼포먼스 조정 - 메디컬투데이",
-      "description": "코르티스 성현, 무릎 인대 손상에도 연말 무대 참여…퍼포먼스 조정 메디컬투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZY3d5RmJDeDdYUEEtc3E5aDM3bkhyb3NKLWFLYkhrSnNlQ0EzQ0Z2UDNQcVV2Yk5Zb3FKZ0wwZHBBczB5YXFiUDNRenR1TktZVXpFcEw5NEdIME05S0xzNVl2OUV1YjV0SlF3QQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZY3d5RmJDeDdYUEEtc3E5aDM3bkhyb3NKLWFLYkhrSnNlQ0EzQ0Z2UDNQcVV2Yk5Zb3FKZ0wwZHBBczB5YXFiUDNRenR1TktZVXpFcEw5NEdIME05S0xzNVl2OUV1YjV0SlF3QQ?oc=5",
-      "source": "메디컬투데이",
-      "publishedAt": "2026-12-22T23:18:22+00:00",
-      "date": "2026-12-22T23:18:22+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "0c1fd176c56f2e7dcf85",
-      "title": "2026년을 즐겁게 한 K-팝│멋 부리지 않아 더 신나는 코르티스 '레드레드' - 머니투데이",
-      "description": "2026년을 즐겁게 한 K-팝│멋 부리지 않아 더 신나는 코르티스 '레드레드' 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DbEZoS2VQRl9YaDZEdjRXcVZkdWc5b1FEMURCeHp6NXc2aFJwTmY5VlZ2SEljemlGQ3EzT2lKbWE1bHlBQ1J1bHdweU9IZzNLZnVvR1RjX2xocHRsNlVGRU4yWkFwRUhBN3k4UEJzMk5fNFXSAXhBVV95cUxPM1lIb2lQMmtoajlFejlQTERSMGpXUVo2b0pVb2tOM0VUUnVxV01CSVgzM3dablV3Q2Rtd0xBZWFBSnFPMkN2YldSM2w4TTRXNnFMekxVeno1eWlqZ0ZSVVVrUVNOSTlpMmthNjdOQ1lyQUZMWV81RTA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DbEZoS2VQRl9YaDZEdjRXcVZkdWc5b1FEMURCeHp6NXc2aFJwTmY5VlZ2SEljemlGQ3EzT2lKbWE1bHlBQ1J1bHdweU9IZzNLZnVvR1RjX2xocHRsNlVGRU4yWkFwRUhBN3k4UEJzMk5fNFXSAXhBVV95cUxPM1lIb2lQMmtoajlFejlQTERSMGpXUVo2b0pVb2tOM0VUUnVxV01CSVgzM3dablV3Q2Rtd0xBZWFBSnFPMkN2YldSM2w4TTRXNnFMekxVeno1eWlqZ0ZSVVVrUVNOSTlpMmthNjdOQ1lyQUZMWV81RTA?oc=5",
-      "source": "머니투데이",
-      "publishedAt": "2026-12-22T22:30:00+00:00",
-      "date": "2026-12-22T22:30:00+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "e76d9dd49f294b9ef22f",
-      "title": "CORTIS Maintains Strong Momentum Through Year-End, Tops Hanteo's World and Album Charts - Hanteo News",
-      "description": "CORTIS Maintains Strong Momentum Through Year-End, Tops Hanteo's World and Album Charts Hanteo News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoRW1OdFNTQmNQaG9ibkt4UU82T2FDYVBWWTY4SHpyNDkzQzN4cXhoM1RULUE5TnFwQTdFVldqTktNVHlQXzA2cGZhQXp3ZFcwejBlSVZR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoRW1OdFNTQmNQaG9ibkt4UU82T2FDYVBWWTY4SHpyNDkzQzN4cXhoM1RULUE5TnFwQTdFVldqTktNVHlQXzA2cGZhQXp3ZFcwejBlSVZR?oc=5",
-      "source": "Hanteo News",
-      "publishedAt": "2026-12-22T17:33:41+00:00",
-      "date": "2026-12-22T17:33:41+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "cbe78d9b62d4c4cecb69",
-      "title": "CORTIS' Seonghyeon Will Skip Choreography on Christmas Day After Knee Injury - NewsBreak: Local News & Alerts",
-      "description": "CORTIS' Seonghyeon Will Skip Choreography on Christmas Day After Knee Injury NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcjNoa285cWJCaTk2VlFWRkQwcENVX1llWEQ0LUNyNVlLUHlGdHpINWhSZl9EcDlzNXh5NE9weWM5QmtDNHVyS3JDenpicm9vS0VxNU81N3VjWlRUMHFFTDlkZTNLUk5rNi1zTE9ibWNDcU1RVnJCLXhwLUR0aUo3a19oaDl5cHZCSmNzY2ozelFUbV9oMWl4UGZvMXFfMjlZR0RGb2RhMEJRSWpEZmFrbGR2eTFyNHhfRERVV3VpNWMyanJBNmswanE3X0o?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcjNoa285cWJCaTk2VlFWRkQwcENVX1llWEQ0LUNyNVlLUHlGdHpINWhSZl9EcDlzNXh5NE9weWM5QmtDNHVyS3JDenpicm9vS0VxNU81N3VjWlRUMHFFTDlkZTNLUk5rNi1zTE9ibWNDcU1RVnJCLXhwLUR0aUo3a19oaDl5cHZCSmNzY2ozelFUbV9oMWl4UGZvMXFfMjlZR0RGb2RhMEJRSWpEZmFrbGR2eTFyNHhfRERVV3VpNWMyanJBNmswanE3X0o?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "publishedAt": "2026-12-22T17:19:28+00:00",
-      "date": "2026-12-22T17:19:28+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "6114236de11742c1e848",
-      "title": "CORTIS’s “GREENGREEN” Re-Enters Billboard 200 7 Months After Release - Soompi",
-      "description": "CORTIS’s “GREENGREEN” Re-Enters Billboard 200 7 Months After Release Soompi",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnpJUHN3bWowYTg2dko0YjYyNDlkSW1fUEFadkJpX2hNeXlMV19lVUJjN0xUSlIyVEFyNGpEYlV2d0RtclVJdlJtMzJTVms4aHBVeElWcTRJM0lBMDNCZElrN1hGZGYtRm1uc1V2dTQtWTVObE1HeDZvOV9jVFlyeVhEUlZHOTlZWUFtUzQ5aDZjNkpVSndlaTZSS3RDeEZOTThLd2J1dzR3emc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcnpJUHN3bWowYTg2dko0YjYyNDlkSW1fUEFadkJpX2hNeXlMV19lVUJjN0xUSlIyVEFyNGpEYlV2d0RtclVJdlJtMzJTVms4aHBVeElWcTRJM0lBMDNCZElrN1hGZGYtRm1uc1V2dTQtWTVObE1HeDZvOV9jVFlyeVhEUlZHOTlZWUFtUzQ5aDZjNkpVSndlaTZSS3RDeEZOTThLd2J1dzR3emc?oc=5",
-      "source": "Soompi",
-      "publishedAt": "2026-12-22T17:14:03+00:00",
-      "date": "2026-12-22T17:14:03+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "246983d2121a98542c5b",
-      "title": "CORTIS' Seonghyeon suffers knee injury, group to minimize choreography during year-end performances - allkpop",
-      "description": "CORTIS' Seonghyeon suffers knee injury, group to minimize choreography during year-end performances allkpop",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbHhPTWlkcUpyWDZrVERUSzE2Mk9iTUVyeXZ5SXNhWnJYUVRaWmJtZWdxSm40b2VCSlpuRUJwRmpFZGFjTy14UTZZemJhRHpRbzNHZTlzTWhSYU9NMVlZaDNvUHVlMVZSNm91NnBLa251bXVuQzJtS2lKX2V0X0ZkbWFfX1JlNTdSSXVSMTcyVURWZWU4WHpRWVVZeTlpeUhsd0FacloyZmpBODBKQWJrZEZwRE1RaWVCdloybVRmVlllRXNKa1d4VVR3UUVXRXR2UmtR?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbHhPTWlkcUpyWDZrVERUSzE2Mk9iTUVyeXZ5SXNhWnJYUVRaWmJtZWdxSm40b2VCSlpuRUJwRmpFZGFjTy14UTZZemJhRHpRbzNHZTlzTWhSYU9NMVlZaDNvUHVlMVZSNm91NnBLa251bXVuQzJtS2lKX2V0X0ZkbWFfX1JlNTdSSXVSMTcyVURWZWU4WHpRWVVZeTlpeUhsd0FacloyZmpBODBKQWJrZEZwRE1RaWVCdloybVRmVlllRXNKa1d4VVR3UUVXRXR2UmtR?oc=5",
-      "source": "allkpop",
-      "publishedAt": "2026-12-22T17:06:28+00:00",
-      "date": "2026-12-22T17:06:28+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "0ed28416c396e5e08ee6",
-      "title": "CORTIS' new behind-the-scenes video with MAMA backstage moments is out. : CORTIS - Complex",
-      "description": "CORTIS' new behind-the-scenes video with MAMA backstage moments is out. : CORTIS Complex",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIRE1LSzg3Ylh4RG5UNkVRUWJUcmwxbk40N0lsLUJOT3FVckdZYVRNeGF5ZHZsdWZGUy1QTC1JWVVvZGtGdC05RTdDTGViYloxUFE0ajQwcFkwZFlTWGE5ZEZmX2YwNDV6VjYw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBIRE1LSzg3Ylh4RG5UNkVRUWJUcmwxbk40N0lsLUJOT3FVckdZYVRNeGF5ZHZsdWZGUy1QTC1JWVVvZGtGdC05RTdDTGViYloxUFE0ajQwcFkwZFlTWGE5ZEZmX2YwNDV6VjYw?oc=5",
-      "source": "Complex",
-      "publishedAt": "2026-12-22T17:05:02+00:00",
-      "date": "2026-12-22T17:05:02+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "e7797325ed7b565eaf34",
-      "title": "코르티스 성현, 무릎 부상...'가요대전' 안무 없이 무대 - 아시아뉴스통신",
-      "description": "코르티스 성현, 무릎 부상...'가요대전' 안무 없이 무대 아시아뉴스통신",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYSW1aUVBpTzJCTXVXOUZXaXkzVFNWd3Exa0c0cURDSkl6UGZfVklIQkx4cW5TbGxGN3cxaE9ZY0syUTg2UVRVU3V2R2FIQUpQLWFMVmRhRUczWHhEYjFvOU92cXlIazRXaVBmMjQ4eE9mZndZ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYSW1aUVBpTzJCTXVXOUZXaXkzVFNWd3Exa0c0cURDSkl6UGZfVklIQkx4cW5TbGxGN3cxaE9ZY0syUTg2UVRVU3V2R2FIQUpQLWFMVmRhRUczWHhEYjFvOU92cXlIazRXaVBmMjQ4eE9mZndZ?oc=5",
-      "source": "아시아뉴스통신",
-      "publishedAt": "2026-12-22T15:01:09+00:00",
-      "date": "2026-12-22T15:01:09+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "b78d07a3d96db8c473d7",
-      "title": "코르티스 성현 무릎 부상, 직접 전한 심경…“코어에 소식 전하려\" - CBC뉴스",
-      "description": "코르티스 성현 무릎 부상, 직접 전한 심경…“코어에 소식 전하려\" CBC뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tWjhHdzh6ZlRLQlZrdGk5TTQ0cC1ZMnJYcXRUcWtrdjNRTUZTSF9TWi1Xb1FJRFpkOEFrVERFczZaamxWMlhrVDQxT202QmgtbXA2ZFJmQzBBd3Jua3hVMVZSa281bzVl?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5tWjhHdzh6ZlRLQlZrdGk5TTQ0cC1ZMnJYcXRUcWtrdjNRTUZTSF9TWi1Xb1FJRFpkOEFrVERFczZaamxWMlhrVDQxT202QmgtbXA2ZFJmQzBBd3Jua3hVMVZSa281bzVl?oc=5",
-      "source": "CBC뉴스",
-      "publishedAt": "2026-12-22T14:55:00+00:00",
-      "date": "2026-12-22T14:55:00+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "94107377d0ac44e5f23c",
-      "title": "코르티스 성현, 무릎 부상에 팬들 걱정하자 직접 안심…“너무 걱정하지 마” - 일간스포츠",
-      "description": "코르티스 성현, 무릎 부상에 팬들 걱정하자 직접 안심…“너무 걱정하지 마” 일간스포츠",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xWDJDLW9WRVpRQzZHLTAwbWs4XzhzNzIyMmtCcndHeHZVVTF3VmtsWjVGazRkT0o4WHZQUndmcVFxLUlMbEJCSkZiblNuU2FDY0xZdkxpMW13bTQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xWDJDLW9WRVpRQzZHLTAwbWs4XzhzNzIyMmtCcndHeHZVVTF3VmtsWjVGazRkT0o4WHZQUndmcVFxLUlMbEJCSkZiblNuU2FDY0xZdkxpMW13bTQ?oc=5",
-      "source": "일간스포츠",
-      "publishedAt": "2026-12-22T14:16:00+00:00",
-      "date": "2026-12-22T14:16:00+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "ad0f1db278d2e27b5805",
-      "title": "코르티스 성현, 왼쪽 무릎 인대 손상…팬들에 “조금만 기다려” - 스포츠서울",
-      "description": "코르티스 성현, 왼쪽 무릎 인대 손상…팬들에 “조금만 기다려” 스포츠서울",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmVlBMaS1LRHpMNlhSZ0prYmNVbWxPMjZRMTNDTHc4TExBNEx6NnVmVE9vTVNJajZUVmRLUi1YX2NIV3h0bmpRaUlkUHZpeFBJRGpQdUdVTkU?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBmVlBMaS1LRHpMNlhSZ0prYmNVbWxPMjZRMTNDTHc4TExBNEx6NnVmVE9vTVNJajZUVmRLUi1YX2NIV3h0bmpRaUlkUHZpeFBJRGpQdUdVTkU?oc=5",
-      "source": "스포츠서울",
-      "publishedAt": "2026-12-22T14:08:14+00:00",
-      "date": "2026-12-22T14:08:14+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "358c6de63bc7e46a69b5",
-      "title": "코르티스 성현, 안무 연습 중 무릎 부상…연말 무대 참여 조정 - 스페셜타임스",
-      "description": "코르티스 성현, 안무 연습 중 무릎 부상…연말 무대 참여 조정 스페셜타임스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VRzNMcEZMX0txdk5LZ2NUYlN3MDZueVZuWjRSZEl0SmJtVnAwWjJPMWZOdmZZU2dSaVVwRGFKYURnYVVWX3BHSmVsdUpIdVdSdXpuSjY3VndyWjNfRFNCMDNpc0VKMmJwa2hqOXRMcUdHSzQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VRzNMcEZMX0txdk5LZ2NUYlN3MDZueVZuWjRSZEl0SmJtVnAwWjJPMWZOdmZZU2dSaVVwRGFKYURnYVVWX3BHSmVsdUpIdVdSdXpuSjY3VndyWjNfRFNCMDNpc0VKMmJwa2hqOXRMcUdHSzQ?oc=5",
-      "source": "스페셜타임스",
-      "publishedAt": "2026-12-22T13:10:00+00:00",
-      "date": "2026-12-22T13:10:00+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "cf24fb6a488f47d441d8",
-      "title": "코르티스 성현 무릎 부상 - 톱스타뉴스",
-      "description": "코르티스 성현 무릎 부상 톱스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYcXpELTluV2ozbWxVWVk5X29pd3lwVWdPOWxoUEhKN3ZJVUtTUXU2TEJzQzZXU01jOGNVc1RiM2NVTE8wenlzY3NqTWV2X1hXeWdob1c4aW9od0hWM1hLWEpJcGI1bS1SYzhXOTh4R3NVUQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYcXpELTluV2ozbWxVWVk5X29pd3lwVWdPOWxoUEhKN3ZJVUtTUXU2TEJzQzZXU01jOGNVc1RiM2NVTE8wenlzY3NqTWV2X1hXeWdob1c4aW9od0hWM1hLWEpJcGI1bS1SYzhXOTh4R3NVUQ?oc=5",
-      "source": "톱스타뉴스",
-      "publishedAt": "2026-12-22T12:09:18+00:00",
-      "date": "2026-12-22T12:09:18+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "99172b8074583a0f2cc2",
-      "title": "코르티스 성현, 무릎 부상에 ‘가요대전’ 안무 없이 출연..“조금만 기다려” - 브레이크뉴스",
-      "description": "코르티스 성현, 무릎 부상에 ‘가요대전’ 안무 없이 출연..“조금만 기다려” 브레이크뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1sN05PdGVPQWNONFJXS0JoUVhCV3gwZFpDZ1o4T1lZNWtVV3NJYVJLT2tDUmN5ZlZxZ2h1aTUyR3g5dw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1sN05PdGVPQWNONFJXS0JoUVhCV3gwZFpDZ1o4T1lZNWtVV3NJYVJLT2tDUmN5ZlZxZ2h1aTUyR3g5dw?oc=5",
-      "source": "브레이크뉴스",
-      "publishedAt": "2026-12-22T10:52:00+00:00",
-      "date": "2026-12-22T10:52:00+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "13de9ca1baa7a560c875",
-      "title": "코르티스 성현, 안무 연습中 무릎 부상 \"스케줄 유동적 참여\" - JTBC",
-      "description": "코르티스 성현, 안무 연습中 무릎 부상 \"스케줄 유동적 참여\" JTBC",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yQVA0QVdNYkItbnJoX0h6S2JBcl9jX0FFU1RyRHJ5b1BFYXM1VDNLS0dlc2VLZlREVkZGazJfV09TZkdGS1hWT2FlSlloQ0VnanJxUw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1yQVA0QVdNYkItbnJoX0h6S2JBcl9jX0FFU1RyRHJ5b1BFYXM1VDNLS0dlc2VLZlREVkZGazJfV09TZkdGS1hWT2FlSlloQ0VnanJxUw?oc=5",
-      "source": "JTBC",
-      "publishedAt": "2026-12-22T10:48:00+00:00",
-      "date": "2026-12-22T10:48:00+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "32349ccb10abdc82cb45",
-      "title": "연말 무대 앞두고 ＇빨간불＇…코르티스 성현, 무릎 인대 부상 - 한국경제TV",
-      "description": "연말 무대 앞두고 ＇빨간불＇…코르티스 성현, 무릎 인대 부상 한국경제TV",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DLUJDNjlvWjZQRm1pVms1ZUpmaDRlUGFHcjYybnNlU19IYmRUaS1TeGJpUTF2UElUQjRvVDlOM284Y0V0Z1VzLXBSNkpKN2wxZ3N6VGxCYl8xcW85NEFPQWJ2REJBbkpLRnNpUDJ0Wm5XNTFsRFE4?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DLUJDNjlvWjZQRm1pVms1ZUpmaDRlUGFHcjYybnNlU19IYmRUaS1TeGJpUTF2UElUQjRvVDlOM284Y0V0Z1VzLXBSNkpKN2wxZ3N6VGxCYl8xcW85NEFPQWJ2REJBbkpLRnNpUDJ0Wm5XNTFsRFE4?oc=5",
-      "source": "한국경제TV",
-      "publishedAt": "2026-12-22T10:41:00+00:00",
-      "date": "2026-12-22T10:41:00+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
       ],
       "category": "NEWS"
     }
