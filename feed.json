@@ -1,8 +1,23 @@
 {
-  "updatedAt": "2026-12-26T13:08:58.006680+00:00",
+  "updatedAt": "2026-12-26T18:06:23.192723+00:00",
   "status": "ok",
   "count": 80,
   "items": [
+    {
+      "id": "c54a2a236f10caec401b",
+      "title": "코르티스 커뮤니티 포스트 - ☃️ - 마틴 - Weverse",
+      "description": "코르티스 커뮤니티 포스트 - ☃️ - 마틴 Weverse",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YWW9xV3RpTGFXNlF2d1VaRHNMakZhVF94M2tlb2hzYlVQM2Y2MXd5UnZ5NG9UOHZBYmtBcktsWl9GSlV5ZWNTM3RreTVGazdqMnhtS19SbWQ0WUNVOXVn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YWW9xV3RpTGFXNlF2d1VaRHNMakZhVF94M2tlb2hzYlVQM2Y2MXd5UnZ5NG9UOHZBYmtBcktsWl9GSlV5ZWNTM3RreTVGazdqMnhtS19SbWQ0WUNVOXVn?oc=5",
+      "source": "Weverse",
+      "publishedAt": "2026-12-26T14:31:14+00:00",
+      "date": "2026-12-26T14:31:14+00:00",
+      "member": "MARTIN",
+      "members": [
+        "MARTIN"
+      ],
+      "category": "NEWS"
+    },
     {
       "id": "698e35a7cd5aa874f1ff",
       "title": "위버스 코르티스 Media - 형 집에 가자 - Weverse",
@@ -140,13 +155,13 @@
     },
     {
       "id": "8c0041320493a7f784cf",
-      "title": "코르티스, ‘가요대전’ 스페셜 무대+'뮤뱅' 깜짝 1위까지..대세 활약 - 미주중앙일보",
-      "description": "코르티스, ‘가요대전’ 스페셜 무대+'뮤뱅' 깜짝 1위까지..대세 활약 미주중앙일보",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50Q3U4N1dMODlhb2VTUDBfRWRSNlVZSEk3eG5SVk1HbG1qVTdBb1U1SXhub3ljN0EyRGxnbmQxaGtlOVFzUTBBenpiR1NraERzOTkyWjN1c3FNNHFoUXJDLVN3?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50Q3U4N1dMODlhb2VTUDBfRWRSNlVZSEk3eG5SVk1HbG1qVTdBb1U1SXhub3ljN0EyRGxnbmQxaGtlOVFzUTBBenpiR1NraERzOTkyWjN1c3FNNHFoUXJDLVN3?oc=5",
-      "source": "미주중앙일보",
-      "publishedAt": "2026-12-26T02:25:00+00:00",
-      "date": "2026-12-26T02:25:00+00:00",
+      "title": "코르티스, ‘가요대전’ 스페셜 무대+'뮤뱅' 깜짝 1위까지..대세 활약 - Chosunbiz",
+      "description": "코르티스, ‘가요대전’ 스페셜 무대+'뮤뱅' 깜짝 1위까지..대세 활약 Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONG1hcmc0ZFJyQXR2MlhXQ2VmeC1LUGlXaU1FNnJoNUpCZUdWWEdTcTM3aFBiUURVdkRUV2NJODBielhhLTQxQTlpQnI3SnQ3eGY1d0JmRUhxaHp6UmQySFBMQ3U4bEVfSFRxUEkxM0pNOF9yOWt1MTN3ZXVzM1FvQW1DbVBHci00cWE4RHhVY054SFHSAacBQVVfeXFMTmZLNE1NaXZyQ244WmlWRzRtbm9kSGNWLW9FRk11TkxTTy1UMzAtY3I5TTBlS1ZEcEZpR3hHYUN3UjRfbzZxWmM4R09UTmFtLWFnbHpyV1o3OHNNemV1TVFUbklWR0h4UUFTaEVwOVBFeHhxNmxINnl2Q0RqX2pzU1BZQnZXT1V2R05SSXBRUWdoOFJiYmdFaWN3NTl4UzM4WnpiZndUXzQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONG1hcmc0ZFJyQXR2MlhXQ2VmeC1LUGlXaU1FNnJoNUpCZUdWWEdTcTM3aFBiUURVdkRUV2NJODBielhhLTQxQTlpQnI3SnQ3eGY1d0JmRUhxaHp6UmQySFBMQ3U4bEVfSFRxUEkxM0pNOF9yOWt1MTN3ZXVzM1FvQW1DbVBHci00cWE4RHhVY054SFHSAacBQVVfeXFMTmZLNE1NaXZyQ244WmlWRzRtbm9kSGNWLW9FRk11TkxTTy1UMzAtY3I5TTBlS1ZEcEZpR3hHYUN3UjRfbzZxWmM4R09UTmFtLWFnbHpyV1o3OHNNemV1TVFUbklWR0h4UUFTaEVwOVBFeHhxNmxINnl2Q0RqX2pzU1BZQnZXT1V2R05SSXBRUWdoOFJiYmdFaWN3NTl4UzM4WnpiZndUXzQ?oc=5",
+      "source": "Chosunbiz",
+      "publishedAt": "2026-12-26T02:26:00+00:00",
+      "date": "2026-12-26T02:26:00+00:00",
       "member": "GROUP",
       "members": [
         "GROUP"
@@ -402,6 +417,36 @@
       "source": "news.sbs.co.kr",
       "publishedAt": "2026-12-25T11:46:17+00:00",
       "date": "2026-12-25T11:46:17+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "6d1bcbe0fc50b87486a2",
+      "title": "[E포토] 코르티스, '자유분방한 멋에 하트 한 스푼' - SBS연예뉴스",
+      "description": "[E포토] 코르티스, '자유분방한 멋에 하트 한 스푼' SBS연예뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DVGN4U0lHTl9wZHF6QWp2VVVuYlIxeXFSLTBqYVp4N3lDbGxhRXBpU3o0cGJiQlIwM1BFZllNbzctN0ZvQUFiTERKRzY0dXZ0X3p1RzNUYjg3TUZMRWgzdW1iSnlxWW44OVhvVzFn0gFsQVVfeXFMUC1ISldrUS1kaS1BWHBTMTlfSzNtd1hMbnpFakE5SFRDYWlIV0VMdWE4VVlGYXdFdDVmellXM1d4VElub0NYdnVsOG95bWxjcGZzMUZlODZ4T3JRVHdjZnVLTk1NSXNLUXJLeDNp?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DVGN4U0lHTl9wZHF6QWp2VVVuYlIxeXFSLTBqYVp4N3lDbGxhRXBpU3o0cGJiQlIwM1BFZllNbzctN0ZvQUFiTERKRzY0dXZ0X3p1RzNUYjg3TUZMRWgzdW1iSnlxWW44OVhvVzFn0gFsQVVfeXFMUC1ISldrUS1kaS1BWHBTMTlfSzNtd1hMbnpFakE5SFRDYWlIV0VMdWE4VVlGYXdFdDVmellXM1d4VElub0NYdnVsOG95bWxjcGZzMUZlODZ4T3JRVHdjZnVLTk1NSXNLUXJLeDNp?oc=5",
+      "source": "SBS연예뉴스",
+      "publishedAt": "2026-12-25T11:44:41+00:00",
+      "date": "2026-12-25T11:44:41+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "4bc575d025212320bcf7",
+      "title": "CORTIS Takes 13th Win For “REDRED” On “Music Bank” - Howl.link",
+      "description": "CORTIS Takes 13th Win For “REDRED” On “Music Bank” Howl.link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8yeUtZZG96ZnhwOXVWQ2dDY1lnMnlUaTU3eV9wWWxWYzA4THo3by1CVUxkS0pvSlJjZFVr?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE8yeUtZZG96ZnhwOXVWQ2dDY1lnMnlUaTU3eV9wWWxWYzA4THo3by1CVUxkS0pvSlJjZFVr?oc=5",
+      "source": "Howl.link",
+      "publishedAt": "2026-12-25T11:05:59+00:00",
+      "date": "2026-12-25T11:05:59+00:00",
       "member": "GROUP",
       "members": [
         "GROUP"
@@ -1029,6 +1074,21 @@
       "category": "NEWS"
     },
     {
+      "id": "4a1221e9c80cb41dc4ac",
+      "title": "[Photo] CORTIS' Martin strikes a pose with style - Chosunbiz",
+      "description": "[Photo] CORTIS' Martin strikes a pose with style Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTWFaWHhDOUJSanQ4a2IzUHVuWF9yZksxbDRpbk1Danl0UkR4Zm5icEFIenJMOWsxSjVYekxCNlluSEJTRXVNR0NfUFkwUC1JQ29tb0pPR01xT2lXcFZ5X1Jnam5hb1J6dVlUV2dzQ3g1SVlUUlJQcGJIZEZ1UVNWNjYwd9IBlwFBVV95cUxPTlVQTmpIS0x1V1k3SmVldFlsOElFU05VMkNWOEJnOUVzbmtGeThIS1NhYUxWSXNpZVExNzFhMEpjWXNndWwtRS1RQ1lVeWhHZ1hVYUI4Z0M5X0ZIX3BFOXA5Yk1xcW5udGw5OVlOSWlfdDF5MU5haEhjZnJiMl81ZGhCbW9pY29vNk4weGJvNjI0XzZsVXVR?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTWFaWHhDOUJSanQ4a2IzUHVuWF9yZksxbDRpbk1Danl0UkR4Zm5icEFIenJMOWsxSjVYekxCNlluSEJTRXVNR0NfUFkwUC1JQ29tb0pPR01xT2lXcFZ5X1Jnam5hb1J6dVlUV2dzQ3g1SVlUUlJQcGJIZEZ1UVNWNjYwd9IBlwFBVV95cUxPTlVQTmpIS0x1V1k3SmVldFlsOElFU05VMkNWOEJnOUVzbmtGeThIS1NhYUxWSXNpZVExNzFhMEpjWXNndWwtRS1RQ1lVeWhHZ1hVYUI4Z0M5X0ZIX3BFOXA5Yk1xcW5udGw5OVlOSWlfdDF5MU5haEhjZnJiMl81ZGhCbW9pY29vNk4weGJvNjI0XzZsVXVR?oc=5",
+      "source": "Chosunbiz",
+      "publishedAt": "2026-12-25T07:38:00+00:00",
+      "date": "2026-12-25T07:38:00+00:00",
+      "member": "MARTIN",
+      "members": [
+        "MARTIN"
+      ],
+      "category": "NEWS"
+    },
+    {
       "id": "668c0be29698de3eac21",
       "title": "[Photo] CORTIS James, 'the trend of trends' - Chosunbiz",
       "description": "[Photo] CORTIS James, 'the trend of trends' Chosunbiz",
@@ -1037,6 +1097,21 @@
       "source": "Chosunbiz",
       "publishedAt": "2026-12-25T07:36:00+00:00",
       "date": "2026-12-25T07:36:00+00:00",
+      "member": "JAMES",
+      "members": [
+        "JAMES"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "7b4b716cf9548b674100",
+      "title": "[사진]코르티스 제임스 '대세 of 대세' - OSEN",
+      "description": "[사진]코르티스 제임스 '대세 of 대세' OSEN",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kMkVsdV9zTjlzN01HZTM5U2o5RFNvSHc0MXlXOFVXeTdEOGVZWFdTOVZnS0lKZHd3NVhfcHgwaVc5VzBTamhyTkJqYkNVQ0ZGeEww?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kMkVsdV9zTjlzN01HZTM5U2o5RFNvSHc0MXlXOFVXeTdEOGVZWFdTOVZnS0lKZHd3NVhfcHgwaVc5VzBTamhyTkJqYkNVQ0ZGeEww?oc=5",
+      "source": "OSEN",
+      "publishedAt": "2026-12-25T07:31:00+00:00",
+      "date": "2026-12-25T07:31:00+00:00",
       "member": "JAMES",
       "members": [
         "JAMES"
@@ -1127,81 +1202,6 @@
       "source": "mhnse.com",
       "publishedAt": "2026-12-25T06:32:13+00:00",
       "date": "2026-12-25T06:32:13+00:00",
-      "member": "KEONHO",
-      "members": [
-        "KEONHO"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "57346f368563db5d73a3",
-      "title": "[포토] 코르티스 ‘하트도 힙하게’ - mhnse.com",
-      "description": "[포토] 코르티스 ‘하트도 힙하게’ mhnse.com",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMl83YThLTDgwSHNxV3ZnODVZNGpaT0VZZFBILUcxV290REl1enFZdVA1akU3Ym1vRnhGYWNNZG1wd1RLLWNJUEl0ZE00eEtFb1ZaSXozYXAtYS1jeW1kSnh2ZWM5ZU5SYVJWX19ic0R4ZDZLQ1hTcE8zYnRhdTNxTDl4M2Nld25DdXc0eU55clRWN3ZsejQ1eFlyRFY5em01a2p0a2ZnV1RpSFdjSVpuOTN6QXVYYVM2MENN?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMl83YThLTDgwSHNxV3ZnODVZNGpaT0VZZFBILUcxV290REl1enFZdVA1akU3Ym1vRnhGYWNNZG1wd1RLLWNJUEl0ZE00eEtFb1ZaSXozYXAtYS1jeW1kSnh2ZWM5ZU5SYVJWX19ic0R4ZDZLQ1hTcE8zYnRhdTNxTDl4M2Nld25DdXc0eU55clRWN3ZsejQ1eFlyRFY5em01a2p0a2ZnV1RpSFdjSVpuOTN6QXVYYVM2MENN?oc=5",
-      "source": "mhnse.com",
-      "publishedAt": "2026-12-25T06:32:12+00:00",
-      "date": "2026-12-25T06:32:12+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "4787636407031b16cdcf",
-      "title": "[포토] 코르티스 성현 ‘부상 투혼’ - mhnse.com",
-      "description": "[포토] 코르티스 성현 ‘부상 투혼’ mhnse.com",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBORFVnSWNVOWNFcGpuamFjVDZtTTA1NE11RjYzb0pLeFFQM0lNNVlMTEtCR3c1d05HMWhRYjB2c1pQcDl4SEotbndSd28tTWFwTEUyUG81c1FFNTVLTlF1Z2l4MA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBORFVnSWNVOWNFcGpuamFjVDZtTTA1NE11RjYzb0pLeFFQM0lNNVlMTEtCR3c1d05HMWhRYjB2c1pQcDl4SEotbndSd28tTWFwTEUyUG81c1FFNTVLTlF1Z2l4MA?oc=5",
-      "source": "mhnse.com",
-      "publishedAt": "2026-12-25T06:32:12+00:00",
-      "date": "2026-12-25T06:32:12+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "1abd2848efccf63a9443",
-      "title": "SBS歌謠大戰／CORTIS登紅毯尖叫聲震天！趙雨凡秀流利英文 5人瘋狂飯撒 - TVBS新聞",
-      "description": "SBS歌謠大戰／CORTIS登紅毯尖叫聲震天！趙雨凡秀流利英文 5人瘋狂飯撒 TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16U2ZXbEV0U3NoTVc0emY2RU1yRXhOQWk4d3hEdzgzU0xvbkl6ZnM3eEwyQ084TjVCRlhrS1lGa1VUT01FVXZSMWVfQU9zSmNFcFV6bUQ0OXlTWUF6NS05WWNwWQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16U2ZXbEV0U3NoTVc0emY2RU1yRXhOQWk4d3hEdzgzU0xvbkl6ZnM3eEwyQ084TjVCRlhrS1lGa1VUT01FVXZSMWVfQU9zSmNFcFV6bUQ0OXlTWUF6NS05WWNwWQ?oc=5",
-      "source": "TVBS新聞",
-      "publishedAt": "2026-12-25T06:18:00+00:00",
-      "date": "2026-12-25T06:18:00+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "988d2b9d733936ffa5a4",
-      "title": "CORTIS’s James, Hip-Hop - 스포츠조선",
-      "description": "CORTIS’s James, Hip-Hop 스포츠조선",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSUtGMjdYaXlGcWszcHN3Z1BsdkR6Z3V0cktpczJOdTF3dmZmdExsYXd3NkVZYU0tMW0ydVp1MHQtVlUxS1ZldzdlY0p0Z0FidzZHOUxWbWZPQnhLUWNBeUFid3hPZGM4Zm02UjBhSFRSQmpRYzgwUFRUdjBqZmdyRmZmZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSUtGMjdYaXlGcWszcHN3Z1BsdkR6Z3V0cktpczJOdTF3dmZmdExsYXd3NkVZYU0tMW0ydVp1MHQtVlUxS1ZldzdlY0p0Z0FidzZHOUxWbWZPQnhLUWNBeUFid3hPZGM4Zm02UjBhSFRSQmpRYzgwUFRUdjBqZmdyRmZmZw?oc=5",
-      "source": "스포츠조선",
-      "publishedAt": "2026-12-25T06:10:27+00:00",
-      "date": "2026-12-25T06:10:27+00:00",
-      "member": "JAMES",
-      "members": [
-        "JAMES"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "794c3e4b4e408790c6d9",
-      "title": "[포토] 코르티스(CORTIS) 건호, 시크한 눈빛 - 스포츠조선",
-      "description": "[포토] 코르티스(CORTIS) 건호, 시크한 눈빛 스포츠조선",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbEpReHAyNFBSNFg3QlRDS19qZU5rQWdJYnRwYmw2N3BnUDl0ZkRSengxQlRwd2drdHFwRnlrRzl0TUV5NS01TGdicmhMZGU0M0FOYndCLWt6OXB1QnZ1aTBYSFFmUEpkQUlYME5OcXlWOVFSSkNfYXNqNnltNVVnN3pISWI?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbEpReHAyNFBSNFg3QlRDS19qZU5rQWdJYnRwYmw2N3BnUDl0ZkRSengxQlRwd2drdHFwRnlrRzl0TUV5NS01TGdicmhMZGU0M0FOYndCLWt6OXB1QnZ1aTBYSFFmUEpkQUlYME5OcXlWOVFSSkNfYXNqNnltNVVnN3pISWI?oc=5",
-      "source": "스포츠조선",
-      "publishedAt": "2026-12-25T06:07:08+00:00",
-      "date": "2026-12-25T06:07:08+00:00",
       "member": "KEONHO",
       "members": [
         "KEONHO"
