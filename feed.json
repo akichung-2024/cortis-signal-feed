@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:09:41.392230+00:00",
+  "updatedAt": "2026-12-28T19:04:23.092806+00:00",
   "status": "ok",
   "count": 80,
   "items": [
@@ -196,6 +196,21 @@
       "member": "GROUP",
       "members": [
         "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "519c0d57439abaaf6190",
+      "title": "코르티스 커뮤니티 포스트 - - 성현 - Weverse",
+      "description": "코르티스 커뮤니티 포스트 - - 성현 Weverse",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RWHZVSW93QWdBdUV5RjBIeW5WSVVJeU53Rm9pM09wWF9pN0NTdXBRQy1pMU95YlNTdjFOTTdyM2tDLTNCb25jZTdkZ2ttdmVWa19ucktUYmZfc2ZjY1d3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RWHZVSW93QWdBdUV5RjBIeW5WSVVJeU53Rm9pM09wWF9pN0NTdXBRQy1pMU95YlNTdjFOTTdyM2tDLTNCb25jZTdkZ2ttdmVWa19ucktUYmZfc2ZjY1d3?oc=5",
+      "source": "Weverse",
+      "publishedAt": "2026-12-27T07:26:42+00:00",
+      "date": "2026-12-27T07:26:42+00:00",
+      "member": "SEONGHYEON",
+      "members": [
+        "SEONGHYEON"
       ],
       "category": "NEWS"
     },
@@ -1190,21 +1205,6 @@
       "member": "JAMES",
       "members": [
         "JAMES"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "04344eb6c6ce662a4bd0",
-      "title": "[포토] 코르티스 성현 '청량 소년미' - 싱글리스트",
-      "description": "[포토] 코르티스 성현 '청량 소년미' 싱글리스트",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ucUUyRVlJM1dqaDdlc1J5QVpIZGZBbkRKakh2TUdiVEZGSkVfZWFTVUx0WmIwdWVOYnNCcE02U1RPZXZ6dTZmbWNwYnJzcWs5Y3VNaG54T2d3dTB0YmpnZGtIRTVHZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ucUUyRVlJM1dqaDdlc1J5QVpIZGZBbkRKakh2TUdiVEZGSkVfZWFTVUx0WmIwdWVOYnNCcE02U1RPZXZ6dTZmbWNwYnJzcWs5Y3VNaG54T2d3dTB0YmpnZGtIRTVHZw?oc=5",
-      "source": "싱글리스트",
-      "publishedAt": "2026-12-25T09:07:17+00:00",
-      "date": "2026-12-25T09:07:17+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
       ],
       "category": "NEWS"
     }
