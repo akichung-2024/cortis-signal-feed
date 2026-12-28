@@ -1,8 +1,38 @@
 {
-  "updatedAt": "2026-12-27T20:41:50.546307+00:00",
+  "updatedAt": "2026-12-28T01:08:52.229191+00:00",
   "status": "ok",
   "count": 80,
   "items": [
+    {
+      "id": "2848a3559d420b00ada8",
+      "title": "CORTIS' James appears in Vogue Korea’s 'Best of Vogue 2026: September' retrospective. - Complex",
+      "description": "CORTIS' James appears in Vogue Korea’s 'Best of Vogue 2026: September' retrospective. Complex",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rZjhnZkVDd0pGSkoxNEtlT0l1MVRmQWVkTkNhZzUyUFRNRm9EWlFMb1VjUW1FWHJjTW0wdFB2LVo2NmZITGREUDh6dURzVVFmbVd4VUJOcFlDWFpXQlZybzZBeUZBM2FSeHpN?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rZjhnZkVDd0pGSkoxNEtlT0l1MVRmQWVkTkNhZzUyUFRNRm9EWlFMb1VjUW1FWHJjTW0wdFB2LVo2NmZITGREUDh6dURzVVFmbVd4VUJOcFlDWFpXQlZybzZBeUZBM2FSeHpN?oc=5",
+      "source": "Complex",
+      "publishedAt": "2026-12-27T17:15:02+00:00",
+      "date": "2026-12-27T17:15:02+00:00",
+      "member": "JAMES",
+      "members": [
+        "JAMES"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "b031e13bdb34b9fc50bc",
+      "title": "Martin shares new photos from 2026 SBS Gayo Daejeon. : CORTIS - Complex",
+      "description": "Martin shares new photos from 2026 SBS Gayo Daejeon. : CORTIS Complex",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DQ2dhbExRbkRwM0JuRFZaN1ZEQTZCb3VJcmhOeTBwNVZYU0R1Qm1fLWM1UHExajU3Q1BIb2JERzRDYlB1SVBSbk13eDdfUTcwR1VqbVJoNm1mSGVJR294RVdKVkpDVktIQkUw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9DQ2dhbExRbkRwM0JuRFZaN1ZEQTZCb3VJcmhOeTBwNVZYU0R1Qm1fLWM1UHExajU3Q1BIb2JERzRDYlB1SVBSbk13eDdfUTcwR1VqbVJoNm1mSGVJR294RVdKVkpDVktIQkUw?oc=5",
+      "source": "Complex",
+      "publishedAt": "2026-12-27T16:40:03+00:00",
+      "date": "2026-12-27T16:40:03+00:00",
+      "member": "MARTIN",
+      "members": [
+        "MARTIN"
+      ],
+      "category": "NEWS"
+    },
     {
       "id": "00fd6ad10f8c0b9a1fe2",
       "title": "코르티스부터 악뮤까지, 연말에 다시 듣는 가사가 좋은 노래 9 - 엘르 코리아 │ ELLE KOREA",
@@ -774,11 +804,11 @@
     },
     {
       "id": "00adb8b20cf6e7fe8ee7",
-      "title": "[포토] 코르티스 주훈, 훈훈주훈 - iMBC 연예",
-      "description": "[포토] 코르티스 주훈, 훈훈주훈 iMBC 연예",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YeDBibk0tejctSGFYbW5RUmVhSFB6b1pwMlJ1SUN3SHhkeFJ5dU9OUkh2NkNHcU83dldrdERZOHgyREZSQmd0elkxTlpKRzduYmg3OGRwejRCV2VjQ3VkTA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9YeDBibk0tejctSGFYbW5RUmVhSFB6b1pwMlJ1SUN3SHhkeFJ5dU9OUkh2NkNHcU83dldrdERZOHgyREZSQmd0elkxTlpKRzduYmg3OGRwejRCV2VjQ3VkTA?oc=5",
-      "source": "iMBC 연예",
+      "title": "[포토] 코르티스 주훈, 훈훈주훈 - 파이낸셜포스트",
+      "description": "[포토] 코르티스 주훈, 훈훈주훈 파이낸셜포스트",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zRWFJY1RTc2dqcTlsVXNOcldPNnJIRTlfMEI0cnRDdWpfcFRrV0tPZF8zRWRVQXBXUF9YWnNDcmE3cmYxdDIwck1YNmZmcmU4VUg1d05reThrU0pZbVJwVUFBbE5nN2ZpQklvcW43LVdTUG9V?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0zRWFJY1RTc2dqcTlsVXNOcldPNnJIRTlfMEI0cnRDdWpfcFRrV0tPZF8zRWRVQXBXUF9YWnNDcmE3cmYxdDIwck1YNmZmcmU4VUg1d05reThrU0pZbVJwVUFBbE5nN2ZpQklvcW43LVdTUG9V?oc=5",
+      "source": "파이낸셜포스트",
       "publishedAt": "2026-12-25T10:15:00+00:00",
       "date": "2026-12-25T10:15:00+00:00",
       "member": "JUHOON",
@@ -1175,36 +1205,6 @@
       "member": "GROUP",
       "members": [
         "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "d4673ff9ea2d43fc59bd",
-      "title": "SBS歌謡大祭典2026：ソンヒョン・コルティスは怪我で足を引きずっているが、A2O LITEはとてもかわいい。 - Vietnam.vn",
-      "description": "SBS歌謡大祭典2026：ソンヒョン・コルティスは怪我で足を引きずっているが、A2O LITEはとてもかわいい。 Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSDB0cTVQMERFS3pvbk5tQmNNcDUwRkpXbU9pYURBR0MxY3RYY3Fvd2Q1c2tNS3dBQnNvV0c2cGxBZE1sTk1DRWhfd21ISFpndFBqbGpzS25zUW9vR3FKTG5pQ1hkZFlPdkMwQk9wZS1LamxnNlRISzJYNWNiTFQtMm9pN0poLVZodkxxMUZDY0RIWGlNMnhFQU1QdVd1djhza3E0clpBLUc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSDB0cTVQMERFS3pvbk5tQmNNcDUwRkpXbU9pYURBR0MxY3RYY3Fvd2Q1c2tNS3dBQnNvV0c2cGxBZE1sTk1DRWhfd21ISFpndFBqbGpzS25zUW9vR3FKTG5pQ1hkZFlPdkMwQk9wZS1LamxnNlRISzJYNWNiTFQtMm9pN0poLVZodkxxMUZDY0RIWGlNMnhFQU1QdVd1djhza3E0clpBLUc?oc=5",
-      "source": "Vietnam.vn",
-      "publishedAt": "2026-12-25T08:27:31+00:00",
-      "date": "2026-12-25T08:27:31+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "f764002b84f115590cb9",
-      "title": "[포토] 코르티스 주훈 ‘남다른 분위기’ - mhnse.com",
-      "description": "[포토] 코르티스 주훈 ‘남다른 분위기’ mhnse.com",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43Tll4bHdPZ3ZaV1VJcHJqZEVLMXJGc1VidGlOZHRiS1ZxNk4wQll2WTJBcWVITDFjTTJFeXlhZnFKNEFTQjQxWEZSQVBvbmRCRnNKd3BSWk1Xb0JBRkUtMW03MA?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE43Tll4bHdPZ3ZaV1VJcHJqZEVLMXJGc1VidGlOZHRiS1ZxNk4wQll2WTJBcWVITDFjTTJFeXlhZnFKNEFTQjQxWEZSQVBvbmRCRnNKd3BSWk1Xb0JBRkUtMW03MA?oc=5",
-      "source": "mhnse.com",
-      "publishedAt": "2026-12-25T08:23:22+00:00",
-      "date": "2026-12-25T08:23:22+00:00",
-      "member": "JUHOON",
-      "members": [
-        "JUHOON"
       ],
       "category": "NEWS"
     }
