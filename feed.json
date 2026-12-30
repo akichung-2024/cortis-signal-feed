@@ -1,8 +1,38 @@
 {
-  "updatedAt": "2026-12-30T00:40:40.899888+00:00",
+  "updatedAt": "2026-12-30T07:56:00.215544+00:00",
   "status": "ok",
   "count": 80,
   "items": [
+    {
+      "id": "ecd7c73f54e7d0b85103",
+      "title": "코르티스, '팬앤스타 X 아이돌챔프' 이달의 뉴스타 2개월 연속 1위 - 더팩트",
+      "description": "코르티스, '팬앤스타 X 아이돌챔프' 이달의 뉴스타 2개월 연속 1위 더팩트",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NX29PbmF2eERodzcyMWNWQ1BVY2J3bmlTbGh5RXZpT1FNMElXZ0VtVVJYTE9Jd2l0TmJxMmNwbTVGX3UtLVVzZ1ZVTWs1eTlVU1dqcF90UTNUdFBKeU1pd1kxZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NX29PbmF2eERodzcyMWNWQ1BVY2J3bmlTbGh5RXZpT1FNMElXZ0VtVVJYTE9Jd2l0TmJxMmNwbTVGX3UtLVVzZ1ZVTWs1eTlVU1dqcF90UTNUdFBKeU1pd1kxZw?oc=5",
+      "source": "더팩트",
+      "publishedAt": "2026-12-30T01:20:04+00:00",
+      "date": "2026-12-30T01:20:04+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "d75890e1ad7ffb95c4b6",
+      "title": "코르티스 건호·엔하이픈 정원·방탄소년단 제이홉, 유픽 ‘2월 생일 아이돌’ 선두권 3파전 - 아시아뉴스통신",
+      "description": "코르티스 건호·엔하이픈 정원·방탄소년단 제이홉, 유픽 ‘2월 생일 아이돌’ 선두권 3파전 아시아뉴스통신",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wazNQRHVYeTN1NkptaU11NW5abzMxcDJGQXZzR1Q1ZXdhRXNETHQwUlFuc1Fzc1RBWGhRSnM2TkNpMERYSE9QaTdOS0xmWjlheFEwNnVHX1otbjBT?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wazNQRHVYeTN1NkptaU11NW5abzMxcDJGQXZzR1Q1ZXdhRXNETHQwUlFuc1Fzc1RBWGhRSnM2TkNpMERYSE9QaTdOS0xmWjlheFEwNnVHX1otbjBT?oc=5",
+      "source": "아시아뉴스통신",
+      "publishedAt": "2026-12-30T00:37:34+00:00",
+      "date": "2026-12-30T00:37:34+00:00",
+      "member": "KEONHO",
+      "members": [
+        "KEONHO"
+      ],
+      "category": "NEWS"
+    },
     {
       "id": "be1643fdf1d7f14e1c94",
       "title": "코르티스건호·정원·제이홉, 2월생 아이돌 1위 각축 - 톱스타뉴스",
@@ -375,6 +405,21 @@
       "member": "MARTIN",
       "members": [
         "MARTIN"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "e3d6e09be5376d914a8e",
+      "title": "코르티스 성현, 무릎 부상 딛고 출국 [포토엔HD] - 뉴스엔",
+      "description": "코르티스 성현, 무릎 부상 딛고 출국 [포토엔HD] 뉴스엔",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10OHBOelJHVzBab2g2c01qbmQ5QWZBM21DcnNYRUFLUFY1Wm5nVW5CVHN2em01WDRZb3pFY09Sa0JNUFVjZVZHdFZoZU5ER0xPM01OQ0cxZkxhUHNWeTBleEdYWV9ocHlF?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10OHBOelJHVzBab2g2c01qbmQ5QWZBM21DcnNYRUFLUFY1Wm5nVW5CVHN2em01WDRZb3pFY09Sa0JNUFVjZVZHdFZoZU5ER0xPM01OQ0cxZkxhUHNWeTBleEdYWV9ocHlF?oc=5",
+      "source": "뉴스엔",
+      "publishedAt": "2026-12-29T06:25:41+00:00",
+      "date": "2026-12-29T06:25:41+00:00",
+      "member": "SEONGHYEON",
+      "members": [
+        "SEONGHYEON"
       ],
       "category": "NEWS"
     },
@@ -816,11 +861,11 @@
     },
     {
       "id": "7700bde1572ea843a3b6",
-      "title": "아일릿부터 코르티스까지 '2027 쇼! 음악중심 in JAPAN', 1차 선예매 응모 폭주 - 미주중앙일보",
-      "description": "아일릿부터 코르티스까지 '2027 쇼! 음악중심 in JAPAN', 1차 선예매 응모 폭주 미주중앙일보",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DTnFHU1YxV2h1N3kxRmtFaHRqa2hxRnhISkZhRHZkVEo0aWJHY0ZiaHoxTVNUdlJVdVJYTzhEQV80eW9PNEx4R3hzU3Z3UEw0ZThsZGYtdXFncllkMjBzY1dB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DTnFHU1YxV2h1N3kxRmtFaHRqa2hxRnhISkZhRHZkVEo0aWJHY0ZiaHoxTVNUdlJVdVJYTzhEQV80eW9PNEx4R3hzU3Z3UEw0ZThsZGYtdXFncllkMjBzY1dB?oc=5",
-      "source": "미주중앙일보",
+      "title": "아일릿부터 코르티스까지 '2027 쇼! 음악중심 in JAPAN', 1차 선예매 응모 폭주 - OSEN",
+      "description": "아일릿부터 코르티스까지 '2027 쇼! 음악중심 in JAPAN', 1차 선예매 응모 폭주 OSEN",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDWlZNWV9KWlk3SlNBSUpnVUJMRjc0Y2I2UUM5cFhLMERscWs4TWw5bFM1ckNpaXZWYzVtUV9aWU1mdk14cVN5anZqNW9CV2lTUHVVRA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDWlZNWV9KWlk3SlNBSUpnVUJMRjc0Y2I2UUM5cFhLMERscWs4TWw5bFM1ckNpaXZWYzVtUV9aWU1mdk14cVN5anZqNW9CV2lTUHVVRA?oc=5",
+      "source": "OSEN",
       "publishedAt": "2026-12-28T05:06:00+00:00",
       "date": "2026-12-28T05:06:00+00:00",
       "member": "GROUP",
@@ -1157,51 +1202,6 @@
       "member": "JUHOON",
       "members": [
         "JUHOON"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "6d6a88b898a0b5a2f9dc",
-      "title": "코르티스, 데뷔 앨범 스포티파이 9억 스트리밍 돌파 - 톱스타뉴스",
-      "description": "코르티스, 데뷔 앨범 스포티파이 9억 스트리밍 돌파 톱스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kMlZnRlFSUWZyUU44R3ZKemtQNm84bXY3QTQ0T0JwaGhNbHZKVlpCVE1lS2dXZmJLMk91LU9ka2JvQVhyVUtzcEc0d1JWaVROSGNYcnZJY1R5UGVudHNXMW82WjMycGp4RzZ0VXlLWGNZdw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kMlZnRlFSUWZyUU44R3ZKemtQNm84bXY3QTQ0T0JwaGhNbHZKVlpCVE1lS2dXZmJLMk91LU9ka2JvQVhyVUtzcEc0d1JWaVROSGNYcnZJY1R5UGVudHNXMW82WjMycGp4RzZ0VXlLWGNZdw?oc=5",
-      "source": "톱스타뉴스",
-      "publishedAt": "2026-12-26T07:27:41+00:00",
-      "date": "2026-12-26T07:27:41+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "f5e04d6d8756f463c06d",
-      "title": "코르티스 ‘COLOR OUTSIDE THE LINES’ 9억 회 재생 - 재경일보",
-      "description": "코르티스 ‘COLOR OUTSIDE THE LINES’ 9억 회 재생 재경일보",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5adWlrbFdtaS1qNkJQRDlhN0o0NG5SVTJjRXltb1lISGdmRmcyMDNXUFpTUC1aekRfTWMtTzAwOVRNd0VsaEU4aVU1TQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5adWlrbFdtaS1qNkJQRDlhN0o0NG5SVTJjRXltb1lISGdmRmcyMDNXUFpTUC1aekRfTWMtTzAwOVRNd0VsaEU4aVU1TQ?oc=5",
-      "source": "재경일보",
-      "publishedAt": "2026-12-26T06:50:51+00:00",
-      "date": "2026-12-26T06:50:51+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "4fae28dcf411dee04420",
-      "title": "코르티스 성현, 부상 투혼…무릎 인대 손상에도 ‘가요대전’ 무대 - 뉴스엔",
-      "description": "코르티스 성현, 부상 투혼…무릎 인대 손상에도 ‘가요대전’ 무대 뉴스엔",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LbkZzR252OVVlalJoMGMyQU1DcFNUb3NoaEwxTWVQZER2VUV1bGowcG02c003SVk1elBRZS02akRfWFJVY29SWE1RbEUyWkg2YWRPNmlGcm1aY0lmelRMNVU4TGNmUFY0U1pB?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9LbkZzR252OVVlalJoMGMyQU1DcFNUb3NoaEwxTWVQZER2VUV1bGowcG02c003SVk1elBRZS02akRfWFJVY29SWE1RbEUyWkg2YWRPNmlGcm1aY0lmelRMNVU4TGNmUFY0U1pB?oc=5",
-      "source": "뉴스엔",
-      "publishedAt": "2026-12-26T06:29:45+00:00",
-      "date": "2026-12-26T06:29:45+00:00",
-      "member": "SEONGHYEON",
-      "members": [
-        "SEONGHYEON"
       ],
       "category": "NEWS"
     }
