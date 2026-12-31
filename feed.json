@@ -1,8 +1,83 @@
 {
-  "updatedAt": "2026-12-31T10:59:46.916044+00:00",
+  "updatedAt": "2026-12-31T18:48:00.423517+00:00",
   "status": "ok",
   "count": 80,
   "items": [
+    {
+      "id": "04545b0fa6fcf7a5ddc0",
+      "title": "CORTIS Community Post - happy new year😚 - Weverse",
+      "description": "CORTIS Community Post - happy new year😚 Weverse",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pVUhGdzBNWnpPb0p6Z2JwOUtOYzhmNm9DVGhDdjJfN3E2QklKOUhabXRtVEdtVmxYYzBOTjRvazBiT0E4SVVYZnVTNnhFbldSRnQ0cHp5MA?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1pVUhGdzBNWnpPb0p6Z2JwOUtOYzhmNm9DVGhDdjJfN3E2QklKOUhabXRtVEdtVmxYYzBOTjRvazBiT0E4SVVYZnVTNnhFbldSRnQ0cHp5MA?oc=5",
+      "source": "Weverse",
+      "publishedAt": "2026-12-31T18:01:09+00:00",
+      "date": "2026-12-31T18:01:09+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "3052d6f09fbf21c9de82",
+      "title": "CORTIS Community Post - 코어들 새해 복 많이 받으세요 - Weverse",
+      "description": "CORTIS Community Post - 코어들 새해 복 많이 받으세요 Weverse",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmSHZPcUZjZTJEcEpveTN6N1M1WGdyeFoyNGpfanR5c3QtcTQ0clhnRGJVNVMzbTE2WnJ5aUNpa2h5cmpQNkNZcnhROUVlcEgyRUJnUVlKTQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBmSHZPcUZjZTJEcEpveTN6N1M1WGdyeFoyNGpfanR5c3QtcTQ0clhnRGJVNVMzbTE2WnJ5aUNpa2h5cmpQNkNZcnhROUVlcEgyRUJnUVlKTQ?oc=5",
+      "source": "Weverse",
+      "publishedAt": "2026-12-31T16:05:39+00:00",
+      "date": "2026-12-31T16:05:39+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "9bcb0ad9859adf261c18",
+      "title": "CORTIS' Seonghyeon Performs Seated After Knee Ligament Injury, Joins All Five Members to Close Part 1 - VOCO News",
+      "description": "CORTIS' Seonghyeon Performs Seated After Knee Ligament Injury, Joins All Five Members to Close Part 1 VOCO News",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QTWZINEdNLUVzNXBJb2FhOGRTek5KYmRHMFVKRVk5a3NHN1p4RTQtOTFUZVplbWRzWDZJdXpUNGppcms4dnZPVFJtemFVaUFVSE5TMm85Tlc3TVZ1QlNVY2N4OENLRnNFMVJ5cDhJN0ZZd3VfR2psZUlmTQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QTWZINEdNLUVzNXBJb2FhOGRTek5KYmRHMFVKRVk5a3NHN1p4RTQtOTFUZVplbWRzWDZJdXpUNGppcms4dnZPVFJtemFVaUFVSE5TMm85Tlc3TVZ1QlNVY2N4OENLRnNFMVJ5cDhJN0ZZd3VfR2psZUlmTQ?oc=5",
+      "source": "VOCO News",
+      "publishedAt": "2026-12-31T14:07:33+00:00",
+      "date": "2026-12-31T14:07:33+00:00",
+      "member": "SEONGHYEON",
+      "members": [
+        "SEONGHYEON"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "62749a57fc35acf35221",
+      "title": "코르티스 성현, 무릎 인대 부상에도 무대 올랐다…의자에 앉아 1부 피날레 (가요대제전) - MHN스포츠",
+      "description": "코르티스 성현, 무릎 인대 부상에도 무대 올랐다…의자에 앉아 1부 피날레 (가요대제전) MHN스포츠",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9yUnNiRHR2Y25IeHozZEt0RU1vRGppOEdOS2cwUVU2X2hmMjNaV1hlUU8wZDNSaURlWTZuNldoQXNTdU5yLVUzbE5KdWZtUnlicUNVa1c1cVR5X2V5WG1WTmhyZw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9yUnNiRHR2Y25IeHozZEt0RU1vRGppOEdOS2cwUVU2X2hmMjNaV1hlUU8wZDNSaURlWTZuNldoQXNTdU5yLVUzbE5KdWZtUnlicUNVa1c1cVR5X2V5WG1WTmhyZw?oc=5",
+      "source": "MHN스포츠",
+      "publishedAt": "2026-12-31T14:02:14+00:00",
+      "date": "2026-12-31T14:02:14+00:00",
+      "member": "SEONGHYEON",
+      "members": [
+        "SEONGHYEON"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "f491d25c9397291f9a2e",
+      "title": "K-POPファンは、CORTISやaespaの楽曲、そしてチャン・ウォニョンのミームを通して、新年の幸運を祈願している。 - Vietnam.vn",
+      "description": "K-POPファンは、CORTISやaespaの楽曲、そしてチャン・ウォニョンのミームを通して、新年の幸運を祈願している。 Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbGhpWGh4NFA0UExySUZxTUZiWi1DQ0M1V3R4TmI2ZEhTaUJheFJxS3VWcmdmUER6UUVUZk04QkFCMEc1Q25EZGk0WE43M2Mwc2pHTC1HeXgtRE9YR0dBQmtkenMzUGpXejFvZFh3ZUNzWXBoT25xMmQxNHdLdnBrdWxZSmNQY25ZTkxSUFZaREJzNElJZ01kTVM3TzQtOUMwUjlxTGhSQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbGhpWGh4NFA0UExySUZxTUZiWi1DQ0M1V3R4TmI2ZEhTaUJheFJxS3VWcmdmUER6UUVUZk04QkFCMEc1Q25EZGk0WE43M2Mwc2pHTC1HeXgtRE9YR0dBQmtkenMzUGpXejFvZFh3ZUNzWXBoT25xMmQxNHdLdnBrdWxZSmNQY25ZTkxSUFZaREJzNElJZ01kTVM3TzQtOUMwUjlxTGhSQQ?oc=5",
+      "source": "Vietnam.vn",
+      "publishedAt": "2026-12-31T10:56:46+00:00",
+      "date": "2026-12-31T10:56:46+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
     {
       "id": "8fdb6ef9b18a8041717e",
       "title": "코르티스, 日 연말 무대서 ‘REDRED’ 열창...도쿄 국립경기장도 누볐다 - https://www.ppss.kr/",
@@ -325,8 +400,8 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUFZDeElFTGV1YVBiMUVfWWt0VGllREZEWVptc1J4WGlYZ3Bob1dPUUVfdHhRb0V0VHJMSlFQbXNDbWdpeV9Fc1o0LWFMWV80Z0NXVm41RTBxN2FzQjF3WTYzb2M3OWpLdWl6elJqYWk4X3d5a2tlUEJsdjdQZlQtZndJdGFENlozT0E?oc=5",
       "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUFZDeElFTGV1YVBiMUVfWWt0VGllREZEWVptc1J4WGlYZ3Bob1dPUUVfdHhRb0V0VHJMSlFQbXNDbWdpeV9Fc1o0LWFMWV80Z0NXVm41RTBxN2FzQjF3WTYzb2M3OWpLdWl6elJqYWk4X3d5a2tlUEJsdjdQZlQtZndJdGFENlozT0E?oc=5",
       "source": "조선일보",
-      "publishedAt": "2026-12-30T23:38:00+00:00",
-      "date": "2026-12-30T23:38:00+00:00",
+      "publishedAt": "2026-12-30T23:42:00+00:00",
+      "date": "2026-12-30T23:42:00+00:00",
       "member": "GROUP",
       "members": [
         "GROUP"
@@ -387,21 +462,6 @@
       "source": "bnt뉴스",
       "publishedAt": "2026-12-30T23:12:09+00:00",
       "date": "2026-12-30T23:12:09+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "301a032e49e129c44871",
-      "title": "코르티스, 日 레코드 대상 특별국제음악상…BTS ‘상남자’ 커버까지 - 싱글리스트",
-      "description": "코르티스, 日 레코드 대상 특별국제음악상…BTS ‘상남자’ 커버까지 싱글리스트",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qTDJGRWZlMkpVWGNJZU5kWktFM1RreThtUzdWbzN0X3RGeFFIcDJ0WHRza2hCN3RLN3owY1FBYzJBak9iREV1NTVhR2NKX3luX3RXMTN5eXpDNnV6YW9BZFpuNEM4QQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qTDJGRWZlMkpVWGNJZU5kWktFM1RreThtUzdWbzN0X3RGeFFIcDJ0WHRza2hCN3RLN3owY1FBYzJBak9iREV1NTVhR2NKX3luX3RXMTN5eXpDNnV6YW9BZFpuNEM4QQ?oc=5",
-      "source": "싱글리스트",
-      "publishedAt": "2026-12-30T23:08:01+00:00",
-      "date": "2026-12-30T23:08:01+00:00",
       "member": "GROUP",
       "members": [
         "GROUP"
@@ -582,6 +642,21 @@
       "source": "톱스타뉴스",
       "publishedAt": "2026-12-30T09:35:33+00:00",
       "date": "2026-12-30T09:35:33+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "d4d57fb0089dd95f77b6",
+      "title": "2026全球百大帥哥出爐！BTS金泰亨拿下韓星第一、于朦朧奪冠，CORTIS安乾鎬擠進前20名 - Marie Claire 美麗佳人",
+      "description": "2026全球百大帥哥出爐！BTS金泰亨拿下韓星第一、于朦朧奪冠，CORTIS安乾鎬擠進前20名 Marie Claire 美麗佳人",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HbDJsdHlhY3RSNDR0bnh3Rjc4TGoySjhvU1ZuVWVNR2RCVDZFenduVEd1MFZyT2FxaFd4SEFreW1CRkdMZ09HWFFtcURxcWN0OThoNVkzZlFNV3NJ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HbDJsdHlhY3RSNDR0bnh3Rjc4TGoySjhvU1ZuVWVNR2RCVDZFenduVEd1MFZyT2FxaFd4SEFreW1CRkdMZ09HWFFtcURxcWN0OThoNVkzZlFNV3NJ?oc=5",
+      "source": "Marie Claire 美麗佳人",
+      "publishedAt": "2026-12-30T08:40:25+00:00",
+      "date": "2026-12-30T08:40:25+00:00",
       "member": "GROUP",
       "members": [
         "GROUP"
@@ -772,8 +847,8 @@
       "id": "cc113ec22e3f95fd6727",
       "title": "빅히트 뮤직, 코르티스 권익 침해 무관용 대응…\"항공권 판매자 공소청 송치\" - 뉴시스",
       "description": "빅히트 뮤직, 코르티스 권익 침해 무관용 대응…\"항공권 판매자 공소청 송치\" 뉴시스",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DY1F5Z0FyVHY2aDdaODh5WnMxU1VOam9yWHItQ3BZZFU3QkFlNzd6ZUpGeXR6VHFOWTFndEdCTTVnak5PN09fZ1B2RjVuWFFyaHV3Qk13MmNLSmVHNXNiWWU4YmlFTEZvS0N0ZUw1OEYxNE5vcVZLQtIBeEFVX3lxTE5DY1F5Z0FyVHY2aDdaODh5WnMxU1VOam9yWHItQ3BZZFU3QkFlNzd6ZUpGeXR6VHFOWTFndEdCTTVnak5PN09fZ1B2RjVuWFFyaHV3Qk13MmNLSmVHNXNiWWU4YmlFTEZvS0N0ZUw1OEYxNE5vcVZLQg?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5DY1F5Z0FyVHY2aDdaODh5WnMxU1VOam9yWHItQ3BZZFU3QkFlNzd6ZUpGeXR6VHFOWTFndEdCTTVnak5PN09fZ1B2RjVuWFFyaHV3Qk13MmNLSmVHNXNiWWU4YmlFTEZvS0N0ZUw1OEYxNE5vcVZLQtIBeEFVX3lxTE5DY1F5Z0FyVHY2aDdaODh5WnMxU1VOam9yWHItQ3BZZFU3QkFlNzd6ZUpGeXR6VHFOWTFndEdCTTVnak5PN09fZ1B2RjVuWFFyaHV3Qk13MmNLSmVHNXNiWWU4YmlFTEZvS0N0ZUw1OEYxNE5vcVZLQg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UckxNb1p0cHotb3pGMk9NMF9RRzNfQTZ4UHBmLTZKUEh0a2hnMWpNbDZDUWpZanUxdTR6ZEsyNlYzcDBxRmZMdUpaa0NzbEM1Zy05cnJvZWV0bUx2Z1g1UdIBeEFVX3lxTE5DY1F5Z0FyVHY2aDdaODh5WnMxU1VOam9yWHItQ3BZZFU3QkFlNzd6ZUpGeXR6VHFOWTFndEdCTTVnak5PN09fZ1B2RjVuWFFyaHV3Qk13MmNLSmVHNXNiWWU4YmlFTEZvS0N0ZUw1OEYxNE5vcVZLQg?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UckxNb1p0cHotb3pGMk9NMF9RRzNfQTZ4UHBmLTZKUEh0a2hnMWpNbDZDUWpZanUxdTR6ZEsyNlYzcDBxRmZMdUpaa0NzbEM1Zy05cnJvZWV0bUx2Z1g1UdIBeEFVX3lxTE5DY1F5Z0FyVHY2aDdaODh5WnMxU1VOam9yWHItQ3BZZFU3QkFlNzd6ZUpGeXR6VHFOWTFndEdCTTVnak5PN09fZ1B2RjVuWFFyaHV3Qk13MmNLSmVHNXNiWWU4YmlFTEZvS0N0ZUw1OEYxNE5vcVZLQg?oc=5",
       "source": "뉴시스",
       "publishedAt": "2026-12-29T12:35:40+00:00",
       "date": "2026-12-29T12:35:40+00:00",
@@ -912,6 +987,21 @@
       "source": "뉴스1",
       "publishedAt": "2026-12-29T08:33:22+00:00",
       "date": "2026-12-29T08:33:22+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "301a032e49e129c44871",
+      "title": "코르티스, 日 레코드 대상 특별국제음악상…BTS ‘상남자’ 커버까지 - 싱글리스트",
+      "description": "코르티스, 日 레코드 대상 특별국제음악상…BTS ‘상남자’ 커버까지 싱글리스트",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qTDJGRWZlMkpVWGNJZU5kWktFM1RreThtUzdWbzN0X3RGeFFIcDJ0WHRza2hCN3RLN3owY1FBYzJBak9iREV1NTVhR2NKX3luX3RXMTN5eXpDNnV6YW9BZFpuNEM4QQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qTDJGRWZlMkpVWGNJZU5kWktFM1RreThtUzdWbzN0X3RGeFFIcDJ0WHRza2hCN3RLN3owY1FBYzJBak9iREV1NTVhR2NKX3luX3RXMTN5eXpDNnV6YW9BZFpuNEM4QQ?oc=5",
+      "source": "싱글리스트",
+      "publishedAt": "2026-12-29T08:00:00+00:00",
+      "date": "2026-12-29T08:00:00+00:00",
       "member": "GROUP",
       "members": [
         "GROUP"
@@ -1108,96 +1198,6 @@
       "source": "Howl.Link",
       "publishedAt": "2026-12-29T05:55:33+00:00",
       "date": "2026-12-29T05:55:33+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "70476be520894c6ffdbc",
-      "title": "코르티스 건호 '일상이 화보~'[★포토] - 스타뉴스",
-      "description": "코르티스 건호 '일상이 화보~'[★포토] 스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLSFdmSklST3ZzcUxCQTlyMWhsNWM0emFDV1ZmcDIzVjJQcy0zU0RtZUxTSWs3Rlo4ckJibzhwNzNId05MbEpDbjRhSUxXd3BJVW9VWE9BakJ4YXIzaDA4RFVPMS1qOVJ1aGMxV0tCbDBheUJW?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLSFdmSklST3ZzcUxCQTlyMWhsNWM0emFDV1ZmcDIzVjJQcy0zU0RtZUxTSWs3Rlo4ckJibzhwNzNId05MbEpDbjRhSUxXd3BJVW9VWE9BakJ4YXIzaDA4RFVPMS1qOVJ1aGMxV0tCbDBheUJW?oc=5",
-      "source": "스타뉴스",
-      "publishedAt": "2026-12-29T05:48:36+00:00",
-      "date": "2026-12-29T05:48:36+00:00",
-      "member": "KEONHO",
-      "members": [
-        "KEONHO"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "465367afd54a59c8cdc3",
-      "title": "코르티스 '언제나 멋진 코르티스~!' [★영상] - 스타뉴스",
-      "description": "코르티스 '언제나 멋진 코르티스~!' [★영상] 스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jYkN6SDUzWk5feVVFOHQ3QnFKVVRSdXlrc016MmJ4TF9fMEE4MEIzRGdpdnBLS1V4V1JIdUw1Mjk2cFd4SldjNS1fYWMzR1RlU3diVmtycGM4UDJnMGpYUEI0LTZNM25POGY0Mk1PelJLTWo0?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jYkN6SDUzWk5feVVFOHQ3QnFKVVRSdXlrc016MmJ4TF9fMEE4MEIzRGdpdnBLS1V4V1JIdUw1Mjk2cFd4SldjNS1fYWMzR1RlU3diVmtycGM4UDJnMGpYUEI0LTZNM25POGY0Mk1PelJLTWo0?oc=5",
-      "source": "스타뉴스",
-      "publishedAt": "2026-12-29T05:46:31+00:00",
-      "date": "2026-12-29T05:46:31+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "00d39bd7b625103184cf",
-      "title": "[영상] 코르티스, ‘가려도 비주얼은 그린그린’…공항은 아수라장 레드레드 - 일간스포츠",
-      "description": "[영상] 코르티스, ‘가려도 비주얼은 그린그린’…공항은 아수라장 레드레드 일간스포츠",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XcGNKOFEzYWpLZzQwVERGYVBZWVZNSTBVMTRONlRrS1BwdVRSZzBuN0ZDcUg4MHl1Z2lCR3J2SndGZGVHb2RJZ3loQ1BnREFRT0pCMUtPXzVxbHc?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XcGNKOFEzYWpLZzQwVERGYVBZWVZNSTBVMTRONlRrS1BwdVRSZzBuN0ZDcUg4MHl1Z2lCR3J2SndGZGVHb2RJZ3loQ1BnREFRT0pCMUtPXzVxbHc?oc=5",
-      "source": "일간스포츠",
-      "publishedAt": "2026-12-29T05:45:00+00:00",
-      "date": "2026-12-29T05:45:00+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "e4bcced4c090b87c13db",
-      "title": "코르티스, 한터 주간차트 2주 연속 2관왕…음반·글로벌 차트 석권 - entersia.net",
-      "description": "코르티스, 한터 주간차트 2주 연속 2관왕…음반·글로벌 차트 석권 entersia.net",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHdUxKbnE0RGFNMl9wOFNtQ2xtYXg4NGdXWHk2LTZyT0pYeXNnb3ZGUFhqQk1MUTE2enNnYkJHckJaOEZzX2IwTWxHYUUySV9oVHEw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHdUxKbnE0RGFNMl9wOFNtQ2xtYXg4NGdXWHk2LTZyT0pYeXNnb3ZGUFhqQk1MUTE2enNnYkJHckJaOEZzX2IwTWxHYUUySV9oVHEw?oc=5",
-      "source": "entersia.net",
-      "publishedAt": "2026-12-29T05:20:46+00:00",
-      "date": "2026-12-29T05:20:46+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "8cc7cd5f70a655cbf48b",
-      "title": "코르티스 측 \"출입국 정보 판매한 업로더 공소청 송치, 합의는 없다\" 경고 [전문] - iMBC 연예",
-      "description": "코르티스 측 \"출입국 정보 판매한 업로더 공소청 송치, 합의는 없다\" 경고 [전문] iMBC 연예",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1paF9Ebllid1ZNekxIekJraDMxZ0pwTDgzOHYzSnhpYUY1eW13V3ZkclROakJxSjNZNUcycEl2RWl2NXU3bktqZ2VlMmhNdlFhNUI2U2E4a3kyY2JacHZxZQ?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1paF9Ebllid1ZNekxIekJraDMxZ0pwTDgzOHYzSnhpYUY1eW13V3ZkclROakJxSjNZNUcycEl2RWl2NXU3bktqZ2VlMmhNdlFhNUI2U2E4a3kyY2JacHZxZQ?oc=5",
-      "source": "iMBC 연예",
-      "publishedAt": "2026-12-29T04:41:00+00:00",
-      "date": "2026-12-29T04:41:00+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "cce03d33ef5c1fc97b6c",
-      "title": "CORTIS Tops Hanteo's World and Album Charts for Two Consecutive Weeks, Maintaining Steady Popularity - Hanteo News",
-      "description": "CORTIS Tops Hanteo's World and Album Charts for Two Consecutive Weeks, Maintaining Steady Popularity Hanteo News",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aRXVEMk44VUhvUTM0Y3N6WkRiYXVpdDFBdDM0X1ktaHF3TXh3Y2txcWtvT1I4Yk9NZmlqQ29WYnFvTzMwS2FvZ3FaYWMwVVRQOEFvc0Fn?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aRXVEMk44VUhvUTM0Y3N6WkRiYXVpdDFBdDM0X1ktaHF3TXh3Y2txcWtvT1I4Yk9NZmlqQ29WYnFvTzMwS2FvZ3FaYWMwVVRQOEFvc0Fn?oc=5",
-      "source": "Hanteo News",
-      "publishedAt": "2026-12-29T03:39:01+00:00",
-      "date": "2026-12-29T03:39:01+00:00",
       "member": "GROUP",
       "members": [
         "GROUP"
