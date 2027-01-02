@@ -1,8 +1,38 @@
 {
-  "updatedAt": "2027-01-01T23:41:05.232055+00:00",
+  "updatedAt": "2027-01-02T06:23:42.566720+00:00",
   "status": "ok",
   "count": 80,
   "items": [
+    {
+      "id": "1e156af95ce940816d83",
+      "title": "Post de la Comunidad CORTIS - - JUHOON - Weverse",
+      "description": "Post de la Comunidad CORTIS - - JUHOON Weverse",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Uc29Ob0dicWZFc1NoYlpCd1E0QzRKVUtVRWRrTlZXU2RjZ3NsNVZMSHNLS211WHZSaE9zYUZyVWRjTDNyNGVNY0dIU1JMV0ZGVzJpNGQtQTVUekRuamhn?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Uc29Ob0dicWZFc1NoYlpCd1E0QzRKVUtVRWRrTlZXU2RjZ3NsNVZMSHNLS211WHZSaE9zYUZyVWRjTDNyNGVNY0dIU1JMV0ZGVzJpNGQtQTVUekRuamhn?oc=5",
+      "source": "Weverse",
+      "publishedAt": "2027-01-02T05:02:32+00:00",
+      "date": "2027-01-02T05:02:32+00:00",
+      "member": "JUHOON",
+      "members": [
+        "JUHOON"
+      ],
+      "category": "NEWS"
+    },
+    {
+      "id": "5a5dc128541fe2866434",
+      "title": "코르티스 새해에도 계속될 영크크 돌풍 브레이크 없다 - 뉴스엔",
+      "description": "코르티스 새해에도 계속될 영크크 돌풍 브레이크 없다 뉴스엔",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56WjNqUzdyYTN1WTB5V0ljcTdHRlJ6WkN2MkxfWGdQNE1jbEtuakd5Z3JSbjEwU251UDJuQmZkTTVFRDB3RTZDQlRFbzFtaDRlOEcweDBnVk9SaDFQMzJlZ19qOVBOQQ?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE56WjNqUzdyYTN1WTB5V0ljcTdHRlJ6WkN2MkxfWGdQNE1jbEtuakd5Z3JSbjEwU251UDJuQmZkTTVFRDB3RTZDQlRFbzFtaDRlOEcweDBnVk9SaDFQMzJlZ19qOVBOQQ?oc=5",
+      "source": "뉴스엔",
+      "publishedAt": "2027-01-02T02:50:32+00:00",
+      "date": "2027-01-02T02:50:32+00:00",
+      "member": "GROUP",
+      "members": [
+        "GROUP"
+      ],
+      "category": "NEWS"
+    },
     {
       "id": "9c337a2b3c6bca0827cb",
       "title": "위버스 코르티스 이미지 - CORTIS 2026_cartalk Photo Dump - Weverse",
@@ -1041,9 +1071,9 @@
       "category": "NEWS"
     },
     {
-      "id": "c38e0289b3ecb4de0f79",
-      "title": "Best K-Pop Songs Of 2026 On Critics Lists: KiiiKiii, BTS, CORTIS - Forbes",
-      "description": "Best K-Pop Songs Of 2026 On Critics Lists: KiiiKiii, BTS, CORTIS Forbes",
+      "id": "f18444ec5532f9162fbc",
+      "title": "The Most Acclaimed K-Pop Songs Of 2026: KiiiKiii, BTS, CORTIS, Hearts2Hearts & More - Forbes",
+      "description": "The Most Acclaimed K-Pop Songs Of 2026: KiiiKiii, BTS, CORTIS, Hearts2Hearts & More Forbes",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdk84LXNmMDFsQkxTREZIekNheVh6SHRfTHJxc1F3WnhHTHVkdVZwR1RBWnc0NUNEMFNtaDkycWZwTkM0NnhLMlpaaEtUYjlybzZWdUQ2T2NSWHViV21JR3NZUTd2LV93U1lNS081Y2d0VEFnOUhqTngzNWdkamFZeWtuX3AyNV95cDNxVVVpeXdoNDM3OGp2aXF6eTBSV04zUUc1dTRQQWFlUjREMEU1dDRqWDRRS2hrdkdFNFhza0FnaFEwYVJaTnFKZU0?oc=5",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdk84LXNmMDFsQkxTREZIekNheVh6SHRfTHJxc1F3WnhHTHVkdVZwR1RBWnc0NUNEMFNtaDkycWZwTkM0NnhLMlpaaEtUYjlybzZWdUQ2T2NSWHViV21JR3NZUTd2LV93U1lNS081Y2d0VEFnOUhqTngzNWdkamFZeWtuX3AyNV95cDNxVVVpeXdoNDM3OGp2aXF6eTBSV04zUUc1dTRQQWFlUjREMEU1dDRqWDRRS2hrdkdFNFhza0FnaFEwYVJaTnFKZU0?oc=5",
       "source": "Forbes",
@@ -1056,9 +1086,9 @@
       "category": "NEWS"
     },
     {
-      "id": "f18444ec5532f9162fbc",
-      "title": "The Most Acclaimed K-Pop Songs Of 2026: KiiiKiii, BTS, CORTIS, Hearts2Hearts & More - Forbes",
-      "description": "The Most Acclaimed K-Pop Songs Of 2026: KiiiKiii, BTS, CORTIS, Hearts2Hearts & More Forbes",
+      "id": "c38e0289b3ecb4de0f79",
+      "title": "Best K-Pop Songs Of 2026 On Critics Lists: KiiiKiii, BTS, CORTIS - Forbes",
+      "description": "Best K-Pop Songs Of 2026 On Critics Lists: KiiiKiii, BTS, CORTIS Forbes",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdk84LXNmMDFsQkxTREZIekNheVh6SHRfTHJxc1F3WnhHTHVkdVZwR1RBWnc0NUNEMFNtaDkycWZwTkM0NnhLMlpaaEtUYjlybzZWdUQ2T2NSWHViV21JR3NZUTd2LV93U1lNS081Y2d0VEFnOUhqTngzNWdkamFZeWtuX3AyNV95cDNxVVVpeXdoNDM3OGp2aXF6eTBSV04zUUc1dTRQQWFlUjREMEU1dDRqWDRRS2hrdkdFNFhza0FnaFEwYVJaTnFKZU0?oc=5",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdk84LXNmMDFsQkxTREZIekNheVh6SHRfTHJxc1F3WnhHTHVkdVZwR1RBWnc0NUNEMFNtaDkycWZwTkM0NnhLMlpaaEtUYjlybzZWdUQ2T2NSWHViV21JR3NZUTd2LV93U1lNS081Y2d0VEFnOUhqTngzNWdkamFZeWtuX3AyNV95cDNxVVVpeXdoNDM3OGp2aXF6eTBSV04zUUc1dTRQQWFlUjREMEU1dDRqWDRRS2hrdkdFNFhza0FnaFEwYVJaTnFKZU0?oc=5",
       "source": "Forbes",
@@ -1169,36 +1199,6 @@
       "source": "Marie Claire 美麗佳人",
       "publishedAt": "2026-12-30T08:40:25+00:00",
       "date": "2026-12-30T08:40:25+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "a5098abbdeb5e1b168bb",
-      "title": "CORTIS, BTS, Stray Kids, aespa, and more set to release BE@RBRICK and Tamagotchi capsule - Lifestyle Asia Hong Kong",
-      "description": "CORTIS, BTS, Stray Kids, aespa, and more set to release BE@RBRICK and Tamagotchi capsule Lifestyle Asia Hong Kong",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ0h2SU5FZXVzN215eGx3MDVJMTBoeVJSYmJuZ0RiZkZxRGdoZ1cydktMdGJIcmRKdk9reHVkOTJhNTBDc0RxaVZxZHdVeWRzc2xZSGw4MEVOWFNxdnJzclBuNnNESWpBVkZfNlZQRHQtdDZ3TGZid29ELWtPOENmMVR3R1ZuVVBKZFl1WG85QkVmaDVDTG5yU0hwQWVRTDdHcmg1TFU0RHV3R0IzeWpQREdIYXNKYnV2?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ0h2SU5FZXVzN215eGx3MDVJMTBoeVJSYmJuZ0RiZkZxRGdoZ1cydktMdGJIcmRKdk9reHVkOTJhNTBDc0RxaVZxZHdVeWRzc2xZSGw4MEVOWFNxdnJzclBuNnNESWpBVkZfNlZQRHQtdDZ3TGZid29ELWtPOENmMVR3R1ZuVVBKZFl1WG85QkVmaDVDTG5yU0hwQWVRTDdHcmg1TFU0RHV3R0IzeWpQREdIYXNKYnV2?oc=5",
-      "source": "Lifestyle Asia Hong Kong",
-      "publishedAt": "2026-12-30T07:20:00+00:00",
-      "date": "2026-12-30T07:20:00+00:00",
-      "member": "GROUP",
-      "members": [
-        "GROUP"
-      ],
-      "category": "NEWS"
-    },
-    {
-      "id": "ecd7c73f54e7d0b85103",
-      "title": "코르티스, '팬앤스타 X 아이돌챔프' 이달의 뉴스타 2개월 연속 1위 - 더팩트",
-      "description": "코르티스, '팬앤스타 X 아이돌챔프' 이달의 뉴스타 2개월 연속 1위 더팩트",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NX29PbmF2eERodzcyMWNWQ1BVY2J3bmlTbGh5RXZpT1FNMElXZ0VtVVJYTE9Jd2l0TmJxMmNwbTVGX3UtLVVzZ1ZVTWs1eTlVU1dqcF90UTNUdFBKeU1pd1kxZw?oc=5",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NX29PbmF2eERodzcyMWNWQ1BVY2J3bmlTbGh5RXZpT1FNMElXZ0VtVVJYTE9Jd2l0TmJxMmNwbTVGX3UtLVVzZ1ZVTWs1eTlVU1dqcF90UTNUdFBKeU1pd1kxZw?oc=5",
-      "source": "더팩트",
-      "publishedAt": "2026-12-30T01:20:04+00:00",
-      "date": "2026-12-30T01:20:04+00:00",
       "member": "GROUP",
       "members": [
         "GROUP"
